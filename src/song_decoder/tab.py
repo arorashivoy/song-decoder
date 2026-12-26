@@ -1,0 +1,73 @@
+"""Read a tab file and compare its notes with the recording."""
+
+from pathlib import Path
+
+import numpy as np
+import yaml
+
+from .analyze import NAMES, note_name
+
+
+def note_to_midi(name: str) -> int:
+    pitch = name.rstrip("0123456789")
+    return NAMES.index(pitch) + 12 * (int(name[len(pitch):]) + 1)
+
+
+def load(path: Path) -> dict:
+    """Load song.yaml and add the MIDI pitch, the length and the beat of each note."""
+    song = yaml.safe_load(path.read_text())
+    strings = [note_to_midi(n) for n in song["tuning"]]
+    beat = 60 / song["bpm"]
+    notes = [n for section in song["sections"] for n in section["notes"]]
+    for note, following in zip(notes, notes[1:] + [None]):
+        note["midi"] = strings[note["s"] - 1] + note["f"]
+        note["sounds"] = note["midi"] + note.get("bend", 0)
+        note["dur"] = round((following["t"] if following else note["t"] + 0.7) - note["t"], 3)
+        if note["dur"] <= 0:
+            raise ValueError(f"Notes are out of order at {note['t']} s")
+        beats = (note["t"] - song["bar_one"]) / beat
+        bar = int((beats + 0.1) // song["beats_per_bar"])
+        note["bar"] = bar + 1
+        note["beat"] = round(beats - bar * song["beats_per_bar"] + 1, 2)
+    return song
+
+
+def check(path: Path, folder: Path) -> list:
+    """Fit harmonic templates to the lead stem and find each tab note in the result.
+
+    A note passes if its pitch is one of the two strongest pitches at some moment while it sounds.
+    This finds wrong pitches. It cannot find a wrong string, because two strings can give one pitch.
+    """
+    import librosa
+    from scipy.optimize import nnls
+
+    song = load(path)
+    y, sr = librosa.load(folder / "stems/lead.wav", sr=22050)
+    hop, size = 441, 2048
+    spectrum = np.abs(librosa.stft(y, n_fft=size, hop_length=hop))
+    freqs = librosa.fft_frequencies(sr=sr, n_fft=size)
+    keep = (freqs > 140) & (freqs < 4000)
+    pitches = list(range(48, 90))
+    templates = []
+    for midi in pitches:
+        f0 = librosa.midi_to_hz(midi)
+        shape = sum(np.exp(-0.5 * ((freqs - h * f0) / 14) ** 2) * 0.75 ** (h - 1) for h in range(1, 7))
+        templates.append(shape / np.linalg.norm(shape))
+    matrix = np.array(templates).T[keep]
+    failed = []
+    total = 0
+    for section in song["sections"]:
+        for note in section["notes"]:
+            if note.get("tech") == "dive":
+                continue
+            total += 1
+            first = int((note["t"] + 0.01) * sr / hop)
+            last = max(first + 2, int((note["t"] + min(note["dur"], 0.9)) * sr / hop))
+            frames = [nnls(matrix, spectrum[keep, i])[0] for i in range(first, last)]
+            hits = sum(note["sounds"] in [pitches[k] for k in np.argsort(-f)[:2]] for f in frames)
+            if hits < max(1, 0.2 * len(frames)):
+                heard = note_name(pitches[int(np.argmax(np.sum(frames, axis=0)))])
+                failed.append(note)
+                print(f"{note['t']:6.2f} s  tab {note_name(note['sounds'])}, recording {heard}")
+    print(f"{total - len(failed)} of {total} notes agree with the recording.")
+    return failed

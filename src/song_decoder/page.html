@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<meta name="claude:search" content="Guitar practice page for one lead part. A large fretboard lights up each note while a plucked-string player runs at a chosen speed, with looped sections, tab, fingering notes and Zoom multi-effects settings. Also known as an interactive guitar tab or song breakdown.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eff1f5,#1e1e2e);--deep:light-dark(#dce0e8,#11111b);--ink:light-dark(#4c4f69,#cdd6f4);--soft:light-dark(#5c5f77,#a6adc8);--line:light-dark(#acb0be,#585b70);--hot:light-dark(#d20f39,#f38ba8);--on:light-dark(#fff,#11111b);--wood:light-dark(#ccd0da,#313244);--inlay:light-dark(#eff1f5,#6c7086);--maybe:light-dark(#8839ef,#cba6f7)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 "Alegreya Sans",Optima,Candara,sans-serif;overflow-x:clip;font-variant-numeric:lining-nums}
+.band{padding:clamp(24px,4vw,52px) max(4vw,16px)}.in{max-width:1180px;margin:auto}
+.deep{background:var(--deep)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 6px;font-weight:800}
+h2{font-size:28px;line-height:1.1;margin:0 0 14px;font-weight:800}h3{font-size:21px;margin:0;font-weight:800}
+p{margin:0 0 10px;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.scroll{overflow-x:auto}
+.facts{display:flex;flex-wrap:wrap;gap:8px 36px;margin:16px 0 20px}.facts div{font-size:15px;color:var(--soft)}.facts b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
+#neck{display:block;width:100%;min-width:680px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+button,select{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+#play{background:var(--hot);border-color:var(--hot);color:var(--on);min-width:92px}
+:focus-visible{outline:3px solid var(--maybe);outline-offset:2px}
+label{display:flex;gap:8px;align-items:center;font-size:16px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--hot)}
+#now{font-size:16px;color:var(--soft);min-height:1.5em;margin:10px 0 0}
+section.part{padding:22px 0;border-top:1.5px solid var(--line)}section.part:first-of-type{border-top:0}
+.head{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;margin-bottom:8px}.head span{color:var(--soft);font-size:16px}
+.part .bar{margin:0 0 6px}.part button{min-height:44px}
+svg text{font-variant-numeric:lining-nums;font-family:"Alegreya Sans",Optima,Candara,sans-serif}
+.fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fx>div{background:var(--bg);border-radius:8px;padding:16px}
+.fx dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:10px 0;font-size:17px}.fx dd{margin:0;font-weight:800}.fx p{font-size:15px;color:var(--soft);line-height:1.4;margin:0}.fx small{font-size:15px;color:var(--soft)}
+ul{margin:0;padding-left:20px;max-width:72ch}li{margin-bottom:6px}
+</style></head><body>
+<div class="band"><div class="in">
+<h1 id="title"></h1><p id="sub"></p>
+<div class="facts" id="facts"></div>
+<div class="scroll"><svg id="neck" role="img" aria-label="Fretboard that shows the note that plays now"></svg></div>
+<div class="bar"><button id="play">Play</button>
+<select id="part" aria-label="Section"></select>
+<select id="speed" aria-label="Speed"><option value=".35">35% speed</option><option value=".5" selected>50% speed</option><option value=".75">75% speed</option><option value="1">Full speed</option></select>
+<label><input type="checkbox" id="loop" checked>Loop</label></div>
+<p id="now" aria-live="off"></p>
+</div></div>
+<div class="band deep"><div class="in"><h2 id="fxh"></h2><p id="fxn"></p><div class="fx" id="fx"></div></div></div>
+<div class="band"><div class="in"><h2>Tab, section by section</h2>
+<p>The top line is the thin E string. The spacing shows the time between notes. A dashed purple ring marks a note that I am less sure of.</p>
+<p>/ and \ are slides, h is a hammer-on, p is a pull-off, T is a tap with the picking hand, a curved arrow is a bend, and a wave is vibrato.</p>
+<div id="parts"></div></div></div>
+<div class="band deep"><div class="in"><h2>Chords behind the lead</h2><ul id="chords"></ul></div></div>
+<script>
+{
+const S=__SONG__;
+const $=i=>document.getElementById(i),esc=x=>String(x).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const NAMES=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'],nm=m=>NAMES[m%12];
+const all=S.sections.flatMap((s,i)=>s.notes.map(n=>(n.sec=i,n)));
+const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+$('title').textContent=S.title+', '+S.artist;
+$('sub').innerHTML=esc(S.version)+'. <a href="'+esc(S.url)+'">Watch the video</a>.';
+$('facts').innerHTML=[['Tuning',S.tuning_name],['Key',S.key],['Tempo',S.bpm+' BPM'],['Pickup',S.pickup_short]].map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('');
+$('fxh').textContent=S.patch.device.replace(/ \(.*/,'')+' patch';
+$('fxn').textContent=S.patch.note+' '+S.pickup;
+$('fx').innerHTML=S.patch.effects.map(e=>`<div><h3>${esc(e.name)}</h3><small>${esc(e.type)}</small><dl>${Object.entries(e.set).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p>${esc(e.why)}</p></div>`).join('');
+$('chords').innerHTML=S.chords.map(c=>`<li>${esc(c)}</li>`).join('');
+$('part').innerHTML='<option value="-1">All sections</option>'+S.sections.map((s,i)=>`<option value="${i}">${esc(s.name)}</option>`).join('');
+
+// Fretboard, thin E at the top, to match the tab.
+const F=20,W=1180,H=210,X=f=>50+(W-70)*(1-2**(-f/12))/(1-2**(-F/12)),Y=s=>24+(s-1)*29;
+const mid=f=>f?(X(f-1)+X(f))/2:32;
+let g=`<rect x="50" y="12" width="${W-70}" height="169" fill="var(--wood)"/>`;
+for(const f of[1,3,5,7,9,12,15,17,19])g+=`<rect x="${X(f-1)+(X(f)-X(f-1))*.22}" y="42" width="${(X(f)-X(f-1))*.56}" height="109" fill="var(--inlay)"/><text x="${mid(f)}" y="203" text-anchor="middle" font-size="17" fill="var(--soft)">${f}</text>`;
+for(let f=0;f<=F;f++)g+=`<line x1="${X(f)}" x2="${X(f)}" y1="12" y2="181" stroke="var(--line)" stroke-width="${f?2.5:8}"/>`;
+for(let s=1;s<=6;s++)g+=`<line x1="50" x2="${W-20}" y1="${Y(s)}" y2="${Y(s)}" stroke="var(--soft)" stroke-width="${.8+s*.4}"/>`;
+$('neck').setAttribute('viewBox',`0 0 ${W} ${H}`);
+const paint=(sec,n)=>{
+ const seen=new Map();for(const a of all)if((sec<0||a.sec==sec)&&a.tech!='dive')seen.set(a.s+'-'+a.f,a);
+ let d='';for(const a of seen.values())d+=`<circle cx="${mid(a.f)}" cy="${Y(a.s)}" r="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="${mid(a.f)}" y="${Y(a.s)+5}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">${nm(a.midi)}</text>`;
+ if(n)d+=`<circle cx="${mid(n.f)}" cy="${Y(n.s)}" r="15" fill="var(--hot)"/><text x="${mid(n.f)}" y="${Y(n.s)+6}" text-anchor="middle" font-size="16" font-weight="800" fill="var(--on)">${nm(n.midi)}</text>`;
+ $('neck').innerHTML=g+d};
+
+// Tab. Width follows time, with a minimum gap so that fast notes stay readable.
+const tab=(s,i)=>{
+ let x=40;const pos=s.notes.map((n,k)=>{const at=x;x+=Math.max(34,Math.min(150,n.dur*90));return at});
+ const w=x+20,y=k=>52+(k-1)*20;
+ let o='';for(let k=1;k<=6;k++)o+=`<line x1="12" x2="${w-6}" y1="${y(k)}" y2="${y(k)}" stroke="var(--line)"/>`;
+ s.notes.forEach((n,k)=>{const p=pos[k],q=y(n.s),prev=s.notes[k-1];
+  if(k==0||n.bar!=prev.bar)o+=(k?`<line x1="${p-19}" x2="${p-19}" y1="52" y2="152" stroke="var(--soft)" stroke-width="2"/>`:'')+`<text x="${p}" y="176" font-size="14" text-anchor="middle" fill="var(--soft)">bar ${n.bar}</text>`;
+  if(n.tech=='dive'){o+=`<path d="M${p-8} ${q}L${p+14} ${q+18}" stroke="var(--ink)" stroke-width="2.5"/><text x="${p+4}" y="${q-10}" font-size="14" text-anchor="middle" fill="var(--soft)">slide off</text>`;return}
+  const t=(n.from?n.from+'/':'')+n.f,bw=t.length*9+6;
+  o+=`<g id="n${i}-${k}"><rect x="${p-bw/2}" y="${q-10}" width="${bw}" height="20" rx="5" fill="var(--bg)" ${n.sure=='medium'?'stroke="var(--maybe)" stroke-width="2" stroke-dasharray="3 2"':''}/><text x="${p}" y="${q+6}" text-anchor="middle" font-size="17" font-weight="800" fill="var(--ink)">${t}</text></g>`;
+  if(n.tech&&!n.from){const a=(n.tech=='T')?p:prev?(pos[k-1]+p)/2:p-14;o+=`<text x="${a}" y="${n.tech=='T'?q-14:q-6}" text-anchor="middle" font-size="15" font-weight="700" fill="var(--hot)">${esc(n.tech)}</text>`}
+  if(n.bend)o+=`<path d="M${p+10} ${q-3}Q${p+20} ${q-4} ${p+20} 30" fill="none" stroke="var(--hot)" stroke-width="2"/><path d="M${p+16} 32l4-7 4 7z" fill="var(--hot)"/><text x="${p+20}" y="18" font-size="14" fill="var(--hot)" text-anchor="${k==0?'start':'middle'}">${esc(n.bend==2?'full':'½')}</text>`;
+  if(n.vib)o+=`<path d="M${p-4} 38q4-7 8 0t8 0 8 0 8 0" fill="none" stroke="var(--ink)" stroke-width="2" transform="translate(${n.bend?26:-6} 0)"/>`;
+ });
+ return `<svg width="${w}" height="184" viewBox="0 0 ${w} 184" role="img" aria-label="Tab for ${esc(s.name)}">${o}</svg>`};
+$('parts').innerHTML=S.sections.map((s,i)=>{const a=s.notes[0],b=s.notes[s.notes.length-1],sep=S.url.includes('?')?'&':'?';
+ return `<section class="part"><div class="head"><h3>${esc(s.name)}</h3><span>${esc(s.position)}</span><span><a href="${esc(S.url.replace('/shorts/','/watch?v=')+(S.url.includes('/shorts/')?'&':sep)+'t='+Math.floor(a.t))}">Video at ${clock(a.t)}</a></span></div><p>${esc(s.how)}</p><div class="bar"><button data-p="${i}">Practice this section</button></div><div class="scroll">${tab(s,i)}</div></section>`}).join('');
+
+// Player: a plucked string (Karplus-Strong) with pitch moves for bends, slides and vibrato.
+let ctx,timer,cur=null,nodes=[],lit;
+const pluck=(m)=>{const sr=ctx.sampleRate,f=440*2**((m-69)/12),N=sr/f,L=Math.floor(N),len=Math.floor(sr*3.2),b=ctx.createBuffer(1,len,sr),d=b.getChannelData(0);
+ for(let i=0;i<L;i++)d[i]=Math.random()*2-1;for(let i=L;i<len;i++)d[i]=.9985*.5*(d[i-L]+d[i-L+1<i?i-L+1:i-L]);
+ return[b,f/(sr/(L-.5))]};
+const sound=(n,at,sp)=>{const[b,r]=pluck(n.midi),src=ctx.createBufferSource(),v=ctx.createGain(),p=src.playbackRate,d=n.dur/sp,k=x=>r*2**(x/12);
+ src.buffer=b;const from=n.from?n.from-n.f:0;p.setValueAtTime(k(from),at);if(from)p.linearRampToValueAtTime(r,at+Math.min(.12,d/3));
+ let top=0;if(n.bend){top=n.bend;p.setValueAtTime(r,at+.02);p.linearRampToValueAtTime(k(top),at+Math.min(.14/sp,d/3));if((n.hold||0)+.2<n.dur){const h=at+((n.hold||0)+.14)/sp;p.setValueAtTime(k(top),h);p.linearRampToValueAtTime(r,Math.min(h+(n.dur>2?1:.12)/sp,at+d))}}
+ if(n.vib&&!(n.bend&&n.hold+.2<n.dur))for(let t=.3;t<d-.05;t+=.045)p.setValueAtTime(k(top+.35*Math.max(0,Math.sin(t*34))),at+t);
+ const soft=n.tech&&n.tech!='T'?.3:.42;v.gain.setValueAtTime(soft,at);v.gain.setValueAtTime(soft,at+Math.max(.02,d-.02));v.gain.linearRampToValueAtTime(0,at+d+.03);
+ src.connect(v).connect(ctx.destination);src.start(at);src.stop(at+d+.05);nodes.push(src)};
+const light=n=>{if(lit)lit.style.outline='';document.querySelectorAll('g[data-on]').forEach(e=>{e.removeAttribute('data-on');e.firstChild.setAttribute('fill','var(--bg)');e.lastChild.setAttribute('fill','var(--ink)')});
+ paint(+$('part').value,n);if(!n){$('now').textContent='';return}
+ const k=S.sections[n.sec].notes.indexOf(n),e=$('n'+n.sec+'-'+k);if(e){e.setAttribute('data-on','');e.firstChild.setAttribute('fill','var(--hot)');e.lastChild.setAttribute('fill','var(--on)')}
+ $('now').textContent=`${S.sections[n.sec].name}: ${nm(n.midi)}${n.bend?' bent to '+nm(n.sounds):''}, string ${n.s}, fret ${n.f}`};
+const stop=()=>{cancelAnimationFrame(timer);nodes.forEach(s=>{try{s.stop()}catch{}});nodes=[];cur=null;$('play').textContent='Play';light(null)};
+const start=()=>{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();
+ const sec=+$('part').value,sp=+$('speed').value,list=all.filter(n=>(sec<0||n.sec==sec)&&n.tech!='dive'),t0=list[0].t,end=(list[list.length-1].t+list[list.length-1].dur-t0)/sp+.5;
+ let base=ctx.currentTime+.15,next=0,shown=-1;cur=1;$('play').textContent='Stop';
+ const tick=()=>{const now=ctx.currentTime;while(next<list.length&&base+(list[next].t-t0)/sp<now+.25){sound(list[next],Math.max(now,base+(list[next].t-t0)/sp),sp);next++}
+  let i=shown;while(i+1<list.length&&base+(list[i+1].t-t0)/sp<=now)i++;if(i!=shown){shown=i;light(list[i])}
+  if(now>base+end){if($('loop').checked){base=now+.1;next=0;shown=-1;nodes=[]}else return stop()}
+  timer=requestAnimationFrame(tick)};tick()};
+$('play').onclick=()=>cur?stop():start();
+for(const i of['part','speed'])$(i).onchange=()=>{const was=cur;stop();if(was)start()};
+$('parts').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();$('part').value=b.dataset.p;$('neck').scrollIntoView({block:'center'});start()};
+paint(-1,null);
+}
+</script></body></html>

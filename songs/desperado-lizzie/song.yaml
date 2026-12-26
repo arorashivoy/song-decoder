@@ -1,0 +1,211 @@
+title: Desperado
+artist: Rihanna
+version: Lizzie Skevington's lead guitar cover (YouTube short)
+url: https://youtube.com/shorts/fzx-IIQ-J6Q
+tuning: [E4, B3, G3, D3, A2, E2]
+tuning_name: Standard (E A D G B E)
+key: F minor
+bpm: 63
+# One bar line of the recording, in seconds. All bar numbers come from it.
+bar_one: 6.59
+beats_per_bar: 4
+chords:
+  - "Bars 1 to 3: F (2 beats), Ab (1 beat), Bb (1 beat)"
+  - "Bar 4: Eb (2 beats), G (1 beat), Ab (1 beat)"
+  - "Bars 5 to 7: F (2 beats), Ab (1 beat), Bb (1 beat)"
+  - "Bar 8: Eb (2 beats), G (1 beat), Ab (1 beat)"
+  - "Bar 9: F, last note"
+
+# Each note: time in seconds, string (1 = thin E), fret, technique, sure (high or medium).
+# bend = semitones. from = slide start fret.
+sections:
+  - name: Opening bend
+    bars: 1
+    position: Frets 1 to 3
+    how: >-
+      Put the ring finger on fret 3 of the G string, with the middle finger behind it for strength.
+      Pick once and bend up a whole step. Hold the bend for about 2 seconds.
+      Then release it slowly, for about 1 second. Let the pitch fall like a voice.
+    notes:
+      - {t: 6.60, s: 3, f: 3, bend: 2, hold: 2.4, text: "full, hold, slow release", sure: high}
+      - {t: 10.32, s: 3, f: 3, sure: high}
+  - name: Low answer, played two times
+    bars: 2
+    position: Frets 1 to 3
+    how: >-
+      Use the index finger for all fret 1 notes and the ring finger for all fret 3 notes.
+      Lay the index finger flat across the B and G strings, so that C and Ab connect.
+      The second time starts with a short slide from fret 4. Add a wide vibrato to the last F.
+    notes:
+      - {t: 10.56, s: 3, f: 1, sure: high}
+      - {t: 10.69, s: 3, f: 3, sure: high}
+      - {t: 10.88, s: 2, f: 1, sure: medium}
+      - {t: 11.04, s: 3, f: 1, sure: high}
+      - {t: 11.32, s: 4, f: 3, sure: high}
+      - {t: 11.68, s: 4, f: 1, sure: medium}
+      - {t: 11.75, s: 4, f: 3, tech: h, sure: high}
+      - {t: 12.03, s: 4, f: 1, sure: high}
+      - {t: 12.28, s: 3, f: 3, tech: "/", from: 4, sure: high}
+      - {t: 12.52, s: 3, f: 1, sure: high}
+      - {t: 12.62, s: 3, f: 3, sure: high}
+      - {t: 12.82, s: 2, f: 1, sure: medium}
+      - {t: 13.01, s: 3, f: 1, sure: high}
+      - {t: 13.27, s: 4, f: 3, vib: true, sure: high}
+      - {t: 13.92, s: 4, f: 1, sure: medium}
+  - name: Slide up and sing
+    bars: 3
+    position: Frets 4 to 8
+    how: >-
+      Slide the ring finger from fret 4 to fret 6 on the B string. Wait, then add vibrato.
+      Later, slide on the thin E string from fret 4 through fret 6 to fret 8.
+    notes:
+      - {t: 14.20, s: 2, f: 4, sure: high}
+      - {t: 14.33, s: 2, f: 6, tech: "/", vib: true, sure: high}
+      - {t: 15.77, s: 2, f: 4, tech: p, sure: high}
+      - {t: 15.84, s: 3, f: 5, sure: medium}
+      - {t: 16.45, s: 2, f: 4, sure: high}
+      - {t: 16.75, s: 1, f: 4, sure: high}
+      - {t: 17.06, s: 1, f: 6, tech: "/", sure: high}
+      - {t: 17.14, s: 1, f: 8, tech: "/", vib: true, sure: high}
+      - {t: 17.82, s: 1, f: 6, tech: "\\", sure: high}
+  - name: Two vocal bends
+    bars: 4
+    position: Frets 4 to 9
+    how: >-
+      Keep the hand at fret 4. Bend fret 6 of the thin E string up a whole step, and release it.
+      Then bend fret 6 of the B string up a whole step, two times.
+      Slide the index finger from fret 4 to fret 6 to fret 9 on the B string.
+    notes:
+      - {t: 18.02, s: 1, f: 6, bend: 2, hold: 0.6, text: "full, release", sure: high}
+      - {t: 18.92, s: 1, f: 4, tech: p, sure: high}
+      - {t: 19.01, s: 1, f: 6, tech: h, vib: true, sure: high}
+      - {t: 19.68, s: 1, f: 4, tech: p, sure: high}
+      - {t: 19.87, s: 2, f: 6, bend: 2, hold: 0.2, text: full, sure: high}
+      - {t: 20.23, s: 2, f: 6, bend: 2, hold: 0.3, text: "full, release", sure: high}
+      - {t: 20.80, s: 2, f: 4, sure: high}
+      - {t: 21.15, s: 2, f: 6, tech: "/", sure: high}
+      - {t: 21.48, s: 2, f: 9, tech: "/", sure: high}
+      - {t: 21.80, s: 3, f: 8, sure: medium}
+  - name: Hold, then dive
+    bars: 5
+    position: Fret 6, then slide down
+    how: >-
+      Hold fret 6 of the B string with the index finger and add vibrato.
+      Then slide one finger down the neck, to about fret 3, without a clear last note.
+      Slide back up into fret 5 of the G string.
+      In this phrase, use the middle finger for fret 5, the index for fret 4 and the ring for fret 6.
+      Push the second F up a half step and let it return at once.
+    notes:
+      - {t: 21.93, s: 2, f: 6, vib: true, sure: high}
+      - {t: 22.80, s: 2, f: 6, tech: dive, sure: medium}
+      - {t: 23.72, s: 3, f: 5, tech: "/", from: 2, sure: high}
+      - {t: 23.92, s: 2, f: 4, sure: high}
+      - {t: 24.03, s: 2, f: 6, tech: h, bend: 1, hold: 0.05, text: "half step, quick", sure: high}
+      - {t: 24.48, s: 3, f: 5, sure: high}
+      - {t: 24.63, s: 2, f: 4, sure: high}
+      - {t: 24.75, s: 2, f: 6, tech: h, sure: high}
+      - {t: 24.98, s: 2, f: 6, bend: 1, hold: 0.05, text: "half step, quick", sure: high}
+      - {t: 25.27, s: 2, f: 6, sure: medium}
+      - {t: 25.47, s: 3, f: 5, sure: high}
+  - name: Climb to the octave
+    bars: 6
+    position: Fret 6, then frets 8 to 11
+    how: >-
+      Hold the F, add vibrato, then slide off and move the hand to fret 8.
+      Play F, Ab and Bb with the middle, index and ring fingers.
+      Bend fret 11 of the B string up a whole step and shake it with a very wide vibrato.
+      Then alternate C and Eb on the thin E string with the index and little fingers.
+    notes:
+      - {t: 25.63, s: 2, f: 4, sure: high}
+      - {t: 25.75, s: 2, f: 6, tech: h, vib: true, sure: high}
+      - {t: 26.25, s: 2, f: 6, vib: true, sure: high}
+      - {t: 26.87, s: 2, f: 6, tech: dive, sure: medium}
+      - {t: 27.22, s: 3, f: 10, tech: "/", from: 7, sure: high}
+      - {t: 27.38, s: 2, f: 9, sure: high}
+      - {t: 27.49, s: 2, f: 11, sure: high}
+      - {t: 27.67, s: 1, f: 8, sure: high}
+      - {t: 27.83, s: 2, f: 11, bend: 2, hold: 0.5, vib: true, text: "full, wide vibrato", sure: high}
+      - {t: 28.46, s: 1, f: 11, sure: high}
+      - {t: 28.67, s: 1, f: 8, sure: medium}
+      - {t: 28.83, s: 1, f: 11, sure: medium}
+      - {t: 29.02, s: 1, f: 8, sure: medium}
+      - {t: 29.17, s: 1, f: 11, sure: medium}
+      - {t: 29.34, s: 1, f: 8, sure: high}
+  - name: High F
+    bars: 7
+    position: Frets 11 to 16
+    how: >-
+      Slide from fret 11 to fret 13 on the thin E string. Hold the F and add vibrato.
+      Use the ring finger at fret 13 and pull off to the index finger at fret 11.
+      Move the hand up for the Ab at fret 16.
+    notes:
+      - {t: 29.46, s: 1, f: 11, sure: high}
+      - {t: 29.63, s: 1, f: 13, tech: "/", vib: true, sure: high}
+      - {t: 31.02, s: 1, f: 11, tech: p, sure: high}
+      - {t: 31.11, s: 2, f: 13, sure: high}
+      - {t: 31.35, s: 1, f: 13, vib: true, sure: high}
+      - {t: 32.41, s: 1, f: 13, vib: true, sure: high}
+      - {t: 32.94, s: 1, f: 16, tech: "/", sure: high}
+      - {t: 33.13, s: 1, f: 15, tech: p, sure: high}
+  - name: Two-hand tapping run
+    bars: 8
+    position: Fret 13, with taps at frets 17 to 20
+    how: >-
+      Keep the index finger at fret 13. Use the ring finger at frets 15 and 16.
+      Tap with the middle finger of the picking hand at the notes marked T.
+      Pull each tap off to fret 13. Then hammer the next note with the ring finger.
+      Each note lasts about 0.09 seconds. Learn one string at a time, at half speed.
+    notes:
+      - {t: 33.27, s: 1, f: 15, sure: high}
+      - {t: 33.39, s: 1, f: 16, tech: h, vib: true, sure: high}
+      - {t: 34.15, s: 1, f: 15, tech: p, vib: true, sure: high}
+      - {t: 34.81, s: 1, f: 16, tech: h, sure: high}
+      - {t: 34.93, s: 1, f: 15, tech: p, sure: medium}
+      - {t: 35.00, s: 1, f: 13, tech: p, sure: high}
+      - {t: 35.07, s: 1, f: 16, tech: h, sure: high}
+      - {t: 35.16, s: 1, f: 20, tech: T, sure: high}
+      - {t: 35.28, s: 1, f: 13, tech: p, sure: high}
+      - {t: 35.34, s: 1, f: 16, tech: h, sure: high}
+      - {t: 35.41, s: 1, f: 18, tech: T, sure: high}
+      - {t: 35.50, s: 1, f: 13, tech: p, sure: high}
+      - {t: 35.60, s: 2, f: 16, tech: h, sure: high}
+      - {t: 35.68, s: 2, f: 20, tech: T, sure: high}
+      - {t: 35.79, s: 2, f: 13, tech: p, sure: high}
+      - {t: 35.87, s: 2, f: 16, tech: h, sure: high}
+      - {t: 35.96, s: 2, f: 18, tech: T, sure: high}
+      - {t: 36.05, s: 2, f: 13, tech: p, sure: high}
+      - {t: 36.14, s: 3, f: 15, tech: h, sure: high}
+      - {t: 36.27, s: 3, f: 17, tech: T, sure: high}
+      - {t: 36.36, s: 3, f: 13, tech: p, sure: high}
+      - {t: 36.42, s: 3, f: 15, tech: h, sure: high}
+      - {t: 36.54, s: 4, f: 17, tech: T, sure: high}
+      - {t: 36.65, s: 4, f: 13, tech: p, sure: high}
+      - {t: 36.74, s: 4, f: 15, tech: h, sure: high}
+      - {t: 36.88, s: 4, f: 13, tech: p, sure: high}
+  - name: Last bend
+    bars: 9
+    position: Fret 16
+    how: >-
+      Bend fret 16 of the B string up a whole step to F. Support the ring finger with two fingers.
+      Hold it with vibrato, then slide down the neck to stop.
+    notes:
+      - {t: 37.08, s: 2, f: 16, bend: 2, hold: 1.0, vib: true, text: "full, vibrato", sure: high}
+      - {t: 38.22, s: 2, f: 16, tech: dive, sure: high}
+
+guitar_in_video: Epiphone Jerry Cantrell Les Paul Custom, two humbucker pickups
+pickup_short: Neck (best guess)
+pickup: >-
+  Use the neck pickup if your guitar has humbuckers. Set the tone knob near 7.
+  The dark, round tone suggests this, but the video does not show the switch clearly.
+
+patch:
+  device: Zoom G1 Four or G1X Four (the patch is the same on both)
+  note: >-
+    The delay time comes from a measurement of the echoes in the recording. All other values are a starting point.
+    Change them by ear.
+  effects:
+    - {name: TS Drive, type: Drive, set: {Gain: 25, Boost: "OFF", Tone: 45, VOL: 75}, why: "It tightens the low end and adds sustain before the amp."}
+    - {name: MS 800, type: Amp, set: {Input: HI, Bass: 45, MID: 70, Treble: 45, PRSNC: 35, Gain: 70, VOL: 60}, why: "The held notes stay almost equally loud for 3 seconds, so the gain is high. Little sound is above 4 kHz, so the treble is low."}
+    - {name: MS4x12, type: Cabinet, set: {MIC: "ON", "D57:D421": 50, Hi: 40, Lo: 50}, why: "Set MIC to ON for headphones. Set MIC to OFF if you connect a guitar amp."}
+    - {name: Delay, type: Delay, set: {Time: 240, "F. B": 30, Mix: 30, Tail: "ON"}, why: "Echoes return after about 250 ms. One sixteenth note at 63 BPM is 238 ms."}
+    - {name: Hall, type: Reverb, set: {PreD: 20, Decay: 8, Mix: 20, Tail: "ON"}, why: "It makes the space behind the long notes. If the patch hisses, replace Hall with ZNR."}

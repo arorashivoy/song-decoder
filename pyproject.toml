@@ -1,0 +1,26 @@
+[project]
+name = "song-decoder"
+version = "0.1.0"
+description = "Decode a guitar part from a video link"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "basic-pitch>=0.4.0",
+    "demucs>=4.1.0",
+    "librosa>=0.11.0",
+    "matplotlib>=3.11.2",
+    "numpy>=1.26.4",
+    "pillow>=13.0.0",
+    "pretty-midi>=0.2.11.post0",
+    "pyyaml>=6.0.5",
+    "setuptools<81",
+    "soundfile>=0.14.0",
+    "yt-dlp>=2026.12.12",
+]
+
+[project.scripts]
+decode = "song_decoder.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
