@@ -1,7 +1,7 @@
 # Song decoder
 
 This project helps you learn a guitar part from a video link.
-It finds the tuning, the key, the notes and the tone. Then it makes a practice page with a tab, a player and Zoom G1 Four settings.
+It finds the tuning, the key, the notes and the tone. Then it makes a practice page with a scrolling staff and tab, a player and Zoom G1 Four settings.
 
 The tools measure the recording. A person, or Claude, reads the measurements and writes the tab.
 
@@ -45,6 +45,9 @@ The tools measure the recording. A person, or Claude, reads the measurements and
    ```sh
    uv run decode render songs/desperado-lizzie/song.yaml
    ```
+
+On the page, the space between notes is proportional to time. Thus the play bar moves at a constant speed and meets each note on time.
+The stems on the staff do not show the rhythm. The spacing shows it.
 
 ## Limits
 
