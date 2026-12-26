@@ -1,4 +1,4 @@
-"""Command line: decode run | plot | frames | check | render."""
+"""Command line: decode run | plot | frames | check | library."""
 
 import argparse
 import os
@@ -32,8 +32,9 @@ def main() -> None:
     p.add_argument("song", type=Path, help="songs/<slug>/song.yaml")
     p.add_argument("folder", type=Path)
 
-    p = sub.add_parser("render", help="write breakdown.html from a tab file")
-    p.add_argument("song", type=Path)
+    p = sub.add_parser("library", help="build the song library from all tab files")
+    p.add_argument("--songs", type=Path, default=Path("songs"))
+    p.add_argument("--out", type=Path, default=Path("library"))
 
     args = parser.parse_args()
     if args.command == "run":
@@ -67,7 +68,8 @@ def main() -> None:
         from .tab import check
 
         check(args.song, args.folder)
-    elif args.command == "render":
-        from .render import render
+    elif args.command == "library":
+        from .render import build
 
-        print(render(args.song))
+        for path in build(args.songs, args.out):
+            print(path)

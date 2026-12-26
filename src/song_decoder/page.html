@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>__TITLE__</title>
-<meta name="claude:search" content="Guitar practice page for one lead part. A staff and tab scroll in one row under a bar that moves at constant speed, and a fretboard lights up each note. It has a plucked-string player with speeds, loops and a metronome, a printable sheet that saves as a PDF, section tabs, fingering notes and Zoom multi-effects settings. Also known as an interactive guitar tab or song breakdown.">
+<title>Song library</title>
+<meta name="claude:search" content="Guitar song library. A list shows every decoded song with its key, tuning, tempo and melody shape. A song opens as a practice page: a staff and tab scroll in one row under a bar at constant speed, a fretboard lights up each note, and a player has speeds, loops and a metronome. Each song also has a printable sheet that saves as a PDF, fingering notes and Zoom multi-effects settings. Also known as a songbook or interactive guitar tabs.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#eff1f5,#1e1e2e);--deep:light-dark(#dce0e8,#11111b);--ink:light-dark(#4c4f69,#cdd6f4);--soft:light-dark(#5c5f77,#a6adc8);--line:light-dark(#acb0be,#585b70);--hot:light-dark(#d20f39,#f38ba8);--on:light-dark(#fff,#11111b);--wood:light-dark(#ccd0da,#313244);--inlay:light-dark(#eff1f5,#6c7086);--maybe:light-dark(#8839ef,#cba6f7)}
@@ -37,8 +37,24 @@ svg text{font-variant-numeric:lining-nums;font-family:"Alegreya Sans",Optima,Can
 .fx>div{background:var(--bg);border-radius:8px;padding:16px}
 .fx dl{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin:10px 0;font-size:17px}.fx dd{margin:0;font-weight:800}.fx p{font-size:15px;color:var(--soft);line-height:1.4;margin:0}.fx small{font-size:15px;color:var(--soft)}
 ul{margin:0;padding-left:20px;max-width:72ch}li{margin-bottom:6px}
+.back{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:700}
+#find{font:inherit;font-size:17px;min-height:44px;width:min(420px,100%);padding:0 14px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);margin:10px 0 0}
+#list{list-style:none;padding:0;margin:0;max-width:none}#list li{margin:0}
+#list a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 40px;align-items:center;padding:26px max(4vw,16px);text-decoration:none;background:var(--deep);border-top:4px solid var(--bg)}
+#list a:hover h2,#list a:focus-visible h2{color:var(--hot)}#list a:focus-visible{outline-offset:-4px}
+#list h2{font-size:clamp(28px,4vw,40px);margin:0}#list p{margin:4px 0 0;color:var(--soft)}#list .facts{margin:14px 0 0;gap:6px 26px}#list .facts b{font-size:18px}
+#list svg{display:block;width:100%;height:130px}
+@media(max-width:640px){#list a{grid-template-columns:minmax(0,1fr)}#list svg{height:90px}}
+[hidden]{display:none!important}
 </style></head><body>
+<main id="library"><div class="band"><div class="in" style="max-width:none">
+<h1>Song library</h1><p id="count">Loading the songs.</p>
+<input id="find" type="search" aria-label="Find a song" placeholder="Find a title, artist, key or tuning" hidden>
+</div></div><ul id="list"></ul></main>
+<main id="song"></main>
+<template id="view">
 <div class="band"><div class="in">
+<a class="back" href="#library">All songs</a>
 <h1 id="title"></h1><p id="sub"></p>
 <div class="facts" id="facts"></div>
 <div class="bar" style="margin:0 0 14px"><button id="play">Play</button>
@@ -59,10 +75,18 @@ ul{margin:0;padding-left:20px;max-width:72ch}li{margin-bottom:6px}
 <div id="parts"></div></div></div>
 <div class="band deep"><div class="in"><h2>Chords behind the lead</h2><ul id="chords"></ul></div></div>
 <dialog id="dlg" aria-label="Full sheet"><div class="bar top"><button id="save" disabled>Preparing PDF</button><button id="close">Close</button><span id="msg" role="status"></span></div><div id="pages"></div></dialog>
+</template>
 <script>
 {
-const S=__SONG__;
 const $=i=>document.getElementById(i),esc=x=>String(x).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// The audio context, the plucked strings and the PDF libraries serve every song.
+let ctx;const cache={},libs={};
+const lib=u=>libs[u]??=new Promise((ok,no)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=x=>{delete libs[u];no(x)};document.head.append(e)});
+const dl=window.claude?.use?window.claude.use('downloads'):null;
+
+// Draw the practice page of one song. The page is new each time, so no listener of the last song stays. Returns a function that stops the player.
+const openSong=S=>{
+$('song').replaceChildren($('view').content.cloneNode(true));
 const NAMES=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'],nm=m=>NAMES[m%12];
 const all=S.sections.flatMap((s,i)=>s.notes.map(n=>(n.sec=i,n)));
 const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
@@ -193,7 +217,7 @@ const buildSheet=()=>{
   return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${PW} ${PH}" width="${PW}" height="${PH}" font-family="Helvetica, Arial, sans-serif"><rect width="${PW}" height="${PH}" fill="#ffffff"/><g transform="translate(${M} 0)">${o.replace(/var\(--(\w+)\)/g,(m,c)=>col[c]).replace(/font-weight="\d00"/g,m=>m.includes('400')?'font-weight="normal"':'font-weight="bold"')}</g></svg>`})};
 
 // Player: a plucked string (Karplus-Strong) with pitch moves for bends, slides and vibrato.
-let ctx,timer,cur=null,nodes=[],from=T0,calm=0;const cache={};
+let timer,cur=null,nodes=[],from=T0,calm=0;
 const pluck=(m)=>{const sr=ctx.sampleRate,f=440*2**((m-69)/12),N=sr/f,L=Math.floor(N),len=Math.floor(sr*3.2),b=ctx.createBuffer(1,len,sr),d=b.getChannelData(0);
  for(let i=0;i<L;i++)d[i]=Math.random()*2-1;for(let i=L;i<len;i++)d[i]=.9985*.5*(d[i-L]+d[i-L+1<i?i-L+1:i-L]);
  return[b,f/(sr/(L-.5))]};
@@ -241,13 +265,11 @@ for(const e of['wheel','pointerdown','touchmove','keydown'])box.addEventListener
 box.onclick=e=>{const t=T0+(e.clientX-$('row').getBoundingClientRect().left-20)/PPS;if(e.clientX-box.getBoundingClientRect().left<HW)return;
  let list=range(),n=list.reduce((p,c)=>Math.abs(c.t-t)<Math.abs(p.t-t)?c:p);if(Math.abs(n.t-t)>.6&&+$('part').value>=0){$('part').value=-1;list=range();n=list.reduce((p,c)=>Math.abs(c.t-t)<Math.abs(p.t-t)?c:p)}
  const was=cur;stop();from=n.t;if(was)start();else{place(from,false);light(n)}};
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&cur){stop();rewind()}});
 $('parts').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();$('part').value=b.dataset.p;rewind();box.scrollIntoView({block:'center'});start()};
 rewind();
 paint(-1,null);
 
 // Sheet dialog. The PDF is made when the dialog opens, so that the save starts at once on a click.
-const lib=u=>new Promise((ok,no)=>{const e=document.createElement('script');e.src=u;e.onload=ok;e.onerror=no;document.head.append(e)});
 let pdf=null;const dlg=$('dlg'),save=$('save'),msg=$('msg'),fname=S.title.replace(/[^\w ]/g,'')+' lead guitar.pdf';
 const makePdf=async()=>{
  await lib('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');await lib('https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.3/dist/svg2pdf.umd.min.js');
@@ -257,10 +279,34 @@ const makePdf=async()=>{
 $('sheet').onclick=async()=>{stop();if(!$('pages').children.length)$('pages').innerHTML=buildSheet().join('');dlg.showModal();if(pdf)return;
  try{pdf=await makePdf();save.disabled=false;save.textContent='Save PDF'}catch(e){console.error(e);save.textContent='PDF not available';msg.textContent='Close the sheet and open it again to retry.'}};
 $('close').onclick=()=>dlg.close();
-const dl=window.claude?.use?window.claude.use('downloads'):null;
 save.onclick=async()=>{msg.textContent='';
  if(!dl){const a=document.createElement('a');a.href=URL.createObjectURL(pdf);a.download=fname;a.click();return}
  const d=await dl;if(!d){msg.textContent='This view cannot save files. Open the page on claude.ai in a browser.';return}
  try{await d.save({filename:fname,data:pdf});msg.textContent='Saved.'}catch(e){msg.textContent=e.code=='declined'?'Not saved.':e.code=='rate_limited'?'Wait a moment, then try again.':'This view cannot save files. Open the page on claude.ai in a browser.'}};
+return()=>{if(cur){stop();rewind()}}};
+
+// Library list. songs.json holds one summary for each song. songs/<slug>.json holds the full song.
+let songs=null,halt=()=>{},turn=0;
+const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error(u+' '+r.status);return r.json()};
+// The melody over time: x is time, y is pitch.
+const shape=ns=>{const a=ns[0][0],z=Math.max(...ns.map(n=>n[0]+n[1])),p=ns.map(n=>n[2]),lo=Math.min(...p),hi=Math.max(...p);
+ return `<svg viewBox="0 0 600 130" preserveAspectRatio="none" aria-hidden="true">${ns.map(([t,d,m])=>`<rect x="${(t-a)/(z-a)*600}" y="${120-(m-lo)/(hi-lo||1)*114}" width="${Math.max(3,d/(z-a)*600-1.5)}" height="6" fill="var(--hot)"/>`).join('')}</svg>`};
+const list=()=>{const q=$('find').value.trim().toLowerCase(),hit=songs.filter(s=>[s.title,s.artist,s.version,s.key,s.tuning].join(' ').toLowerCase().includes(q));
+ $('count').textContent=q?`${hit.length} of ${songs.length} songs`:songs.length==1?'1 song':`${songs.length} songs, newest first`;
+ $('find').hidden=songs.length<5;
+ $('list').innerHTML=hit.map(s=>`<li><a href="#${esc(s.slug)}"><div><h2>${esc(s.title)}</h2><p>${esc(s.artist)}. ${esc(s.version)}.</p><div class="facts">${[['Key',s.key],['Tuning',s.tuning],['Tempo',s.bpm+' BPM']].map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div></div>${shape(s.shape)}</a></li>`).join('')};
+// The part after # in the address names the song.
+const route=async()=>{const me=++turn;halt();halt=()=>{};
+ try{songs??=await get('songs.json')}catch(e){console.error(e);$('count').textContent='The song list did not load. Reload the page to try again.';return}
+ const s=songs.find(s=>s.slug==location.hash.slice(1));let full=null;
+ if(s)try{full=await get(`songs/${s.slug}.json`)}catch(e){console.error(e)}
+ if(me!=turn)return;
+ $('library').hidden=!!full;$('song').replaceChildren();list();
+ if(full)halt=openSong(full);else if(s)$('count').textContent=`${s.title} did not load. Reload the page to try again.`;
+ scrollTo(0,0)};
+$('find').oninput=list;
+addEventListener('hashchange',route);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)halt()});
+route();
 }
 </script></body></html>

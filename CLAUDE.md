@@ -13,3 +13,4 @@ Follow the steps in `README.md`. These rules come from the first song.
   [Zoom effects list](https://zoomcorp.com/documents/44/E_G1FOUR_FX-list.pdf).
 - Say which settings are measured and which are a guess.
 - Write page text in Simplified Technical English.
+- Add every new song to the one Song library artifact. Do not make a new artifact for a song. `README.md` gives the link and the steps.

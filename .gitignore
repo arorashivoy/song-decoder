@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 # Downloaded videos, audio and stems. They are other people's work: do not commit them.
 work/
+library/
