@@ -49,6 +49,9 @@ The tools measure the recording. A person, or Claude, reads the measurements and
 On the page, the space between notes is proportional to time. Thus the play bar moves at a constant speed and meets each note on time.
 The stems on the staff do not show the rhythm. The spacing shows it.
 
+The **Sheet PDF** button shows the full part on A4 pages and saves it as a PDF. The button needs an internet connection.
+`songs/desperado-lizzie/sheet.pdf` is a saved copy.
+
 ## Limits
 
 - `check` finds wrong pitches. It cannot find a wrong string, because two strings can give the same pitch. The video frames show the string.
