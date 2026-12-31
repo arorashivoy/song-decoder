@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Give Me Love
 artist: Ed Sheeran
 version: Studio version
@@ -12,3 +12,14 @@ tutorial:
   by: Let'sPlayGuitar!
   url: https://www.youtube.com/watch?v=6gqRuuvx33E
   why: "It is a full lesson of 23 minutes in standard tuning."
+
+pickup_short: Neck and middle
+tone_knob: "7"
+pickup: "Strat type: position 4 (neck and middle). Two humbuckers: both pickups. Telecaster type: both pickups. Set the tone knob to 7 and the volume to 8."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear. If you play an acoustic guitar with a pickup, remove Aco.Sim. The pedal of the G1X Four controls the reverb: heel for the verse, toe for the loud ending."
+  effects:
+    - {name: Comp, type: Dynamics, set: {"Sense": 4, "ATTCK": "SLOW", "Tone": 6, "VOL": 60}, why: "It keeps the picked notes even."}
+    - {name: Aco.Sim, type: Drive, set: {"Top": 45, "Body": 40, "Tone": 50, "VOL": 65}, why: "It moves an electric guitar near the sound of an acoustic guitar."}
+    - {name: PDL Rev, type: Pedal, set: {"InLvl": 100, "PreD": 20, "Decay": 12, "Mix": 35}, why: "Push the pedal forward slowly as the song grows."}

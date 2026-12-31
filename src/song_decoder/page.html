@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Song library</title>
-<meta name="claude:search" content="Guitar song library. A list shows each song with its key, tuning, tempo and level, and a practice plan lists what to play each week. A song without a tab opens its video tutorial. A decoded song opens as a practice page: a staff and tab scroll in one row under a bar at constant speed, with a player, a fretboard, a printable sheet and Zoom multi-effects settings. Also known as a songbook or interactive guitar tabs.">
+<meta name="claude:search" content="Guitar song library. A list shows each song with its key, tuning, tempo and level, and a practice plan lists what to play each week. A song without a tab opens its tutorial link and tone settings. A decoded song opens as a practice page: a staff and tab scroll in one row under a bar at constant speed, with a player, a fretboard, a printable sheet and Zoom multi-effects settings. Also known as a songbook or interactive guitar tabs.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#eff1f5,#1e1e2e);--deep:light-dark(#dce0e8,#11111b);--ink:light-dark(#4c4f69,#cdd6f4);--soft:light-dark(#5c5f77,#a6adc8);--line:light-dark(#acb0be,#585b70);--hot:light-dark(#d20f39,#f38ba8);--on:light-dark(#fff,#11111b);--wood:light-dark(#ccd0da,#313244);--inlay:light-dark(#eff1f5,#6c7086);--maybe:light-dark(#8839ef,#cba6f7)}
@@ -88,8 +88,14 @@ const lib=u=>libs[u]??=new Promise((ok,no)=>{const e=document.createElement('scr
 const dl=window.claude?.use?window.claude.use('downloads'):null;
 
 const tut=t=>`<a href="${esc(t.url)}">${esc(t.title)}, by ${esc(t.by)}</a>`;
+const fxCards=S=>S.patch.effects.map(e=>`<div><h3>${esc(e.name)}</h3><small>${esc(e.type)}</small><dl>${Object.entries(e.set).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p>${esc(e.why)}</p></div>`).join('');
+// The page of a song that has no tab yet: the tutorial, the pedal and the guitar settings.
+const openTone=S=>{$('song').innerHTML=`<div class="band"><div class="in"><a class="back" href="#library">All songs</a><h1>${esc(S.title)}, ${esc(S.artist)}</h1><p>${esc(S.version)}. The sheet music and the player are not ready yet.</p>
+<div class="facts">${[['Tuning',S.tuning_name],['Key',S.key],['Tempo',S.bpm&&S.bpm+' BPM'],['Level',S.level]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div><p>Tutorial: ${tut(S.tutorial)}. ${esc(S.tutorial.why)}</p></div></div>
+<div class="band deep"><div class="in"><h2>${esc(S.patch.device)} patch</h2><p>${esc(S.patch.note)}</p><div class="fx">${fxCards(S)}</div></div></div>
+<div class="band"><div class="in"><h2>Guitar settings</h2><div class="facts"><div>Pickup<b>${esc(S.pickup_short)}</b></div><div>Tone knob<b>${esc(S.tone_knob)}</b></div></div><p>${esc(S.pickup)}</p></div></div>`};
 // The practice plan. plan.json holds it, and a song in it links to its practice page or to its tutorial.
-const openPlan=(P,songs)=>{const song=k=>{const s=songs.find(s=>s.slug==k);return!s?'':`<a href="${s.shape?'#'+esc(s.slug):esc(s.tutorial.url)}">${esc(s.title)}</a>`};
+const openPlan=(P,songs)=>{const song=k=>{const s=songs.find(s=>s.slug==k);return!s?'':`<a href="#${esc(s.slug)}">${esc(s.title)}</a>`};
  $('plan').innerHTML=`<div class="band"><div class="in"><a class="back" href="#library">All songs</a><h1>Practice plan</h1><p>${esc(P.intro)}</p>${P.weeks.map(w=>`<section class="week"><h2>${esc(w.name)}</h2><p>${esc(w.goal)}</p><div class="scroll"><table><tr><th>Minutes</th><th>Song</th><th>What to do</th></tr>${w.steps.map(s=>`<tr><td>${esc(s.minutes)}</td><td>${song(s.song)}</td><td>${esc(s.do)}</td></tr>`).join('')}</table></div><p style="margin-top:12px"><b>Go to the next part when:</b> ${esc(w.done)}</p></section>`).join('')}</div></div>`};
 
 // Draw the practice page of one song. The page is new each time, so no listener of the last song stays. Returns a function that stops the player.
@@ -100,10 +106,10 @@ const all=S.sections.flatMap((s,i)=>s.notes.map(n=>(n.sec=i,n)));
 const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 $('title').textContent=S.title+', '+S.artist;
 $('sub').innerHTML=esc(S.version)+'. <a href="'+esc(S.url)+'">Watch the video</a>.'+(S.tutorial?' Tutorial: '+tut(S.tutorial)+'. '+esc(S.tutorial.why):'');
-$('facts').innerHTML=[['Tuning',S.tuning_name],['Key',S.key],['Tempo',S.bpm+' BPM'],['Pickup',S.pickup_short]].map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('');
+$('facts').innerHTML=[['Tuning',S.tuning_name],['Key',S.key],['Tempo',S.bpm+' BPM'],['Pickup',S.pickup_short],['Tone knob',S.tone_knob]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('');
 $('fxh').textContent=S.patch.device.replace(/ \(.*/,'')+' patch';
 $('fxn').textContent=S.patch.note+' '+S.pickup;
-$('fx').innerHTML=S.patch.effects.map(e=>`<div><h3>${esc(e.name)}</h3><small>${esc(e.type)}</small><dl>${Object.entries(e.set).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p>${esc(e.why)}</p></div>`).join('');
+$('fx').innerHTML=fxCards(S);
 $('chords').innerHTML=S.chords.map(c=>`<li>${esc(c)}</li>`).join('');
 $('part').innerHTML='<option value="-1">All sections</option>'+S.sections.map((s,i)=>`<option value="${i}">${esc(s.name)}</option>`).join('');
 
@@ -302,17 +308,17 @@ const shape=ns=>{const a=ns[0][0],z=Math.max(...ns.map(n=>n[0]+n[1])),p=ns.map(n
 const list=()=>{const q=$('find').value.trim().toLowerCase(),hit=songs.filter(s=>[s.title,s.artist,s.version,s.key,s.tuning].join(' ').toLowerCase().includes(q));
  $('count').textContent=q?`${hit.length} of ${songs.length} songs`:songs.length==1?'1 song':`${songs.length} songs, newest first`;
  $('find').hidden=songs.length<5;
- $('list').innerHTML=hit.map(s=>`<li><a href="${s.shape?'#'+esc(s.slug):esc(s.tutorial.url)}"><div><h2>${esc(s.title)}</h2><p>${esc(s.artist)}. ${esc(s.version)}.${s.shape?'':' The tab is not ready. This opens the tutorial by '+esc(s.tutorial.by)+'.'}</p><div class="facts">${[['Key',s.key],['Tuning',s.tuning],['Tempo',s.bpm&&s.bpm+' BPM'],['Level',s.level]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div></div>${s.shape?shape(s.shape):''}</a></li>`).join('')};
+ $('list').innerHTML=hit.map(s=>`<li><a href="#${esc(s.slug)}"><div><h2>${esc(s.title)}</h2><p>${esc(s.artist)}. ${esc(s.version)}.${s.shape?'':' The tab is not ready. Open the song for the tutorial and the tone.'}</p><div class="facts">${[['Key',s.key],['Tuning',s.tuning],['Tempo',s.bpm&&s.bpm+' BPM'],['Level',s.level]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div></div>${s.shape?shape(s.shape):''}</a></li>`).join('')};
 // The part after # in the address names the song.
 const route=async()=>{const me=++turn;halt();halt=()=>{};
  try{songs??=await get('songs.json')}catch(e){console.error(e);$('count').textContent='The song list did not load. Reload the page to try again.';return}
  try{plan??=await get('plan.json')}catch{plan=null}
  const showPlan=location.hash=='#plan'&&!!plan;$('toplan').hidden=!plan;
- const s=songs.find(s=>s.shape&&s.slug==location.hash.slice(1));let full=null;
+ const s=songs.find(s=>s.slug==location.hash.slice(1));let full=null;
  if(s)try{full=await get(`songs/${s.slug}.json`)}catch(e){console.error(e)}
  if(me!=turn)return;
  $('library').hidden=!!full||showPlan;$('plan').hidden=!showPlan;if(showPlan)openPlan(plan,songs);$('song').replaceChildren();list();
- if(full)halt=openSong(full);else if(s)$('count').textContent=`${s.title} did not load. Reload the page to try again.`;
+ if(full){if(full.sections)halt=openSong(full);else openTone(full)}else if(s)$('count').textContent=`${s.title} did not load. Reload the page to try again.`;
  scrollTo(0,0)};
 $('find').oninput=list;
 addEventListener('hashchange',route);

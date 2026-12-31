@@ -63,7 +63,7 @@ Do not make a new artifact for a new song.
 | --- | --- |
 | `index.html` | The page for the list and for each song. It comes from `src/song_decoder/page.html`. |
 | `songs.json` | One summary for each song. |
-| `songs/<slug>.json` | One full song. A song without a tab has no file. |
+| `songs/<slug>.json` | One full song. A song without a tab has the tutorial and the tone. |
 | `plan.json` | The practice plan. It comes from `plan.yaml`. |
 
 To add a song, Claude does these steps:
@@ -77,7 +77,7 @@ To add a song, Claude does these steps:
 
 ### A song without a tab, and the practice plan
 
-- A `song.yaml` without `sections` is a song to learn. It needs a `tutorial` with `title`, `by`, `url` and `why`. The list opens the tutorial. When the tab is ready, add the `sections`.
+- A `song.yaml` without `sections` is a song to learn. It needs a `tutorial` with `title`, `by`, `url` and `why`. It also needs `pickup_short`, `tone_knob`, `pickup` and `patch`. Its page shows the tutorial and the tone. When the tab is ready, add the `sections`.
 - `plan.yaml` holds the practice plan. The page shows it at `#plan`. Send it to the artifact as `plan.json`.
 
 A link to one song is the artifact link with `#<slug>` at the end.

@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Thinking Out Loud (solo)
 artist: Ed Sheeran
 version: Only the lead solo
@@ -12,3 +12,16 @@ tutorial:
   by: JustinGuitar Songs
   url: https://www.youtube.com/watch?v=0rzlm733apo
   why: "The full lesson of 11 minutes is about the solo."
+
+pickup_short: Neck
+tone_knob: "6 to 7"
+pickup: "Strat type: position 5 (neck). Two humbuckers: neck, with the volume at 7 to keep it clean. Telecaster type: neck. Set the tone knob to 6 or 7. I found no source that names the studio guitar, so the pickup is a guess."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear."
+  effects:
+    - {name: Comp, type: Dynamics, set: {"Sense": 5, "ATTCK": "SLOW", "Tone": 6, "VOL": 60}, why: "It gives the bends more sustain."}
+    - {name: TS Drive, type: Drive, set: {"Gain": 20, "Boost": "OFF", "Tone": 45, "VOL": 65}, why: "It adds a small amount of warmth, not distortion."}
+    - {name: FD TWNR, type: Amp, set: {"Bass": 45, "MID": 60, "Treble": 45, "BRGHT": "OFF", "Gain": 40, "VOL": 60, "Depth": 10, "Speed": 10}, why: "It is a clean amp with room for the voice."}
+    - {name: FD2x12, type: Cabinet, set: {"MIC": "ON", "D57:D421": 50, "Hi": 50, "Lo": 50}, why: "Set MIC to ON for headphones. Set MIC to OFF if you connect a guitar amp."}
+    - {name: Spring, type: Reverb, set: {"PreD": 10, "Decay": 8, "Mix": 22, "Tail": "ON"}, why: "It puts the solo a little behind the voice."}

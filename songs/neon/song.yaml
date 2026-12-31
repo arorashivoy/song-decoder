@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Neon
 artist: John Mayer
 version: Live acoustic version
@@ -11,3 +11,14 @@ tutorial:
   by: JustinGuitar Songs
   url: https://www.youtube.com/watch?v=z6oDmSANUOg
   why: "It is a full lesson of 24 minutes."
+
+pickup_short: Bridge and middle
+tone_knob: "8"
+pickup: "Strat type: position 2 (bridge and middle). Two humbuckers: both pickups. Telecaster type: both pickups. Set the tone knob to 8. The live version is an acoustic guitar, so an acoustic guitar is the best choice."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear. If you play an acoustic guitar with a pickup, remove Aco.Sim."
+  effects:
+    - {name: RackComp, type: Dynamics, set: {"THRSH": 22, "Ratio": 4, "ATTCK": 4, "VOL": 60}, why: "It controls the loud thumb hits."}
+    - {name: Aco.Sim, type: Drive, set: {"Top": 55, "Body": 35, "Tone": 50, "VOL": 65}, why: "A low Body value keeps the low C string clear."}
+    - {name: Room, type: Reverb, set: {"PreD": 5, "Decay": 4, "Mix": 12, "Tail": "ON"}, why: "It adds a small room without blur."}

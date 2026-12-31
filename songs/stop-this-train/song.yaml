@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Stop This Train
 artist: John Mayer
 version: Fingerstyle part
@@ -12,3 +12,14 @@ tutorial:
   by: GuitarZero2Hero
   url: https://www.youtube.com/watch?v=2_plihlQLNA
   why: "It is one lesson of 36 minutes for the chords and the fingerpicking."
+
+pickup_short: Neck and middle
+tone_knob: "8"
+pickup: "Strat type: position 4 (neck and middle). Two humbuckers: both pickups. Telecaster type: both pickups. Set the tone knob to 8. The original is an acoustic guitar, so an acoustic guitar is the best choice."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear. If you play an acoustic guitar with a pickup, remove Aco.Sim."
+  effects:
+    - {name: RackComp, type: Dynamics, set: {"THRSH": 25, "Ratio": 3, "ATTCK": 6, "VOL": 60}, why: "It balances the thumb notes and the melody."}
+    - {name: Aco.Sim, type: Drive, set: {"Top": 50, "Body": 45, "Tone": 50, "VOL": 65}, why: "It adds the string and body sound of an acoustic guitar."}
+    - {name: Room, type: Reverb, set: {"PreD": 5, "Decay": 5, "Mix": 18, "Tail": "ON"}, why: "It adds a small room and keeps the rhythm clear."}

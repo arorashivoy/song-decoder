@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Sultans of Swing
 artist: Dire Straits
 version: First solo, then last solo
@@ -12,3 +12,15 @@ tutorial:
   by: Marty Music
   url: https://www.youtube.com/watch?v=Q5sxWOPvLgo
   why: "It teaches only the first solo, in 21 minutes. The same channel has a lesson for the last solo."
+
+pickup_short: Bridge and middle
+tone_knob: "8 to 10"
+pickup: "Strat type: position 2 (bridge and middle). Two humbuckers: both pickups, split if possible. Telecaster type: both pickups. Set the tone knob between 8 and 10. Play with the fingers, not with a pick."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear. Knopfler said that he used only a Stratocaster and a Fender Twin. The tone guides disagree on the pickup, but most say bridge and middle."
+  effects:
+    - {name: Comp, type: Dynamics, set: {"Sense": 6, "ATTCK": "SLOW", "Tone": 6, "VOL": 60}, why: "It makes the snap of the fingers clear and even."}
+    - {name: FD TWNR, type: Amp, set: {"Bass": 35, "MID": 55, "Treble": 60, "BRGHT": "ON", "Gain": 35, "VOL": 65, "Depth": 10, "Speed": 10}, why: "It is the amp type that Knopfler named, with a clean sound."}
+    - {name: FD2x12, type: Cabinet, set: {"MIC": "ON", "D57:D421": 50, "Hi": 50, "Lo": 50}, why: "Set MIC to ON for headphones. Set MIC to OFF if you connect a guitar amp."}
+    - {name: FD Spring, type: Reverb, set: {"Color": 0, "Lo": 45, "Hi": 50, "Mix": 15}, why: "Keep the reverb low, so that fast notes stay clear."}

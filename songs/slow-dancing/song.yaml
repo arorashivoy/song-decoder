@@ -1,4 +1,4 @@
-# A song to learn. It has no tab yet, so the library links to the tutorial.
+# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Slow Dancing in a Burning Room
 artist: John Mayer
 version: Studio version, rhythm and solo
@@ -12,3 +12,16 @@ tutorial:
   by: GuitarZero2Hero
   url: https://www.youtube.com/watch?v=wK9ouKbGYWQ
   why: "It is 80 minutes long, and the title lists the solo and the tab."
+
+pickup_short: Neck and middle
+tone_knob: "6 to 7"
+pickup: "Strat type: position 4 (neck and middle). Use position 5 (neck) for a rounder solo. Two humbuckers: both pickups, or a split neck pickup if you have one. Telecaster type: both pickups. Set the tone knob to 6 or 7 and the volume to 8."
+patch:
+  device: Zoom G1X Four
+  note: "These values are a starting point, not a measurement. Change them by ear. Most tone guides use the neck side and an amp that starts to break up."
+  effects:
+    - {name: Comp, type: Dynamics, set: {"Sense": 4, "ATTCK": "SLOW", "Tone": 6, "VOL": 60}, why: "It keeps the soft chord fills and the loud notes near one level."}
+    - {name: TS Drive, type: Drive, set: {"Gain": 30, "Boost": "OFF", "Tone": 45, "VOL": 70}, why: "Pick softly for clean and hard for drive."}
+    - {name: FD DLXR, type: Amp, set: {"Input": "VIBRATO", "Bass": 45, "Treble": 50, "Gain": 45, "VOL": 60, "Depth": 10, "Speed": 10}, why: "It starts to break up when you pick hard."}
+    - {name: FD-DX1x12, type: Cabinet, set: {"MIC": "ON", "D57:D421": 50, "Hi": 50, "Lo": 50}, why: "Set MIC to ON for headphones. Set MIC to OFF if you connect a guitar amp."}
+    - {name: FD Spring, type: Reverb, set: {"Color": 0, "Lo": 50, "Hi": 45, "Mix": 25}, why: "It is the reverb type of a Fender amp."}

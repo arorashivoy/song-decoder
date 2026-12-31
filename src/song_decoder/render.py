@@ -24,10 +24,12 @@ def build(songs: Path, out: Path) -> list[Path]:
             raise ValueError(f"{slug}: use only small letters, digits and hyphens in the folder name")
         raw = yaml.safe_load(path.read_text())
         if "sections" not in raw:
-            # A song to learn that has no tab yet. The list links to its tutorial.
+            # A song to learn that has no tab yet. Its page shows the tutorial and the tone.
             keys = ("title", "artist", "version", "key", "bpm", "level", "tutorial")
             entry = {k: raw[k] for k in keys if k in raw}
             summaries.append({"slug": slug, **entry, "added": str(raw["added"]), "tuning": raw["tuning_name"]})
+            raw["added"] = str(raw["added"])
+            (out / "songs" / f"{slug}.json").write_text(json.dumps(raw, ensure_ascii=False))
             continue
         song = load(path)
         song["added"] = str(song["added"])
