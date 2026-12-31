@@ -1,0 +1,54 @@
+intro: >-
+  Practise 2 days a week, 45 minutes each day. Wednesday is session A, and Saturday is session B.
+  The plan is for 12 weeks. The grades are estimates, because Trinity does not grade most of these songs.
+weeks:
+  - name: "Weeks 1 to 3, Wednesday: Give Me Love"
+    goal: Learn the full guitar part and keep it steady under the voice.
+    steps:
+      - {minutes: 5, do: "Tune. Play the picking pattern on one chord with a metronome."}
+      - {minutes: 25, song: give-me-love, do: "Week 1: intro and verse. Week 2: chorus. Week 3: the ending, where the part gets louder."}
+      - {minutes: 10, song: give-me-love, do: "Play the parts you know together, without a stop."}
+      - {minutes: 5, song: desperado-lizzie, do: "Play the opening bend. Check the pitch of the bend against fret 5 of the G string."}
+    done: You can play the full song with the recording.
+  - name: "Weeks 1 to 3, Saturday: Thinking Out Loud solo"
+    goal: Play the solo at full speed, with bends in tune.
+    steps:
+      - {minutes: 5, do: "Practise whole-step bends and slow vibrato."}
+      - {minutes: 25, song: thinking-out-loud-solo, do: "Week 1: first half at 50% speed. Week 2: second half. Week 3: the full solo, from 70% to full speed."}
+      - {minutes: 10, song: thinking-out-loud-solo, do: "Play the rhythm part into the solo and back again."}
+      - {minutes: 5, song: give-me-love, do: "Play the part from Wednesday one time."}
+    done: You can play the solo at full speed three times in a row.
+  - name: "Weeks 4 to 7, Wednesday: Slow Dancing in a Burning Room"
+    goal: Learn the intro, the chord fills and the solo.
+    steps:
+      - {minutes: 5, do: "Play the C# minor pentatonic scale in two positions with a clean tone."}
+      - {minutes: 30, song: slow-dancing, do: "Week 4: intro. Week 5: verse and chorus fills. Weeks 6 and 7: solo, two phrases each week."}
+      - {minutes: 10, song: slow-dancing, do: "Record the part that you know. Listen for notes that you cut short."}
+    done: You can play the intro and the solo at 68 BPM.
+  - name: "Weeks 4 to 7, Saturday: Stop This Train"
+    goal: Keep the thumb steady while the fingers play the melody.
+    steps:
+      - {minutes: 10, do: "Practise only the picking hand on open strings, at 50 BPM."}
+      - {minutes: 25, song: stop-this-train, do: "Weeks 4 and 5: the main pattern. Weeks 6 and 7: the chord changes. Add 5 BPM only after three clean plays."}
+      - {minutes: 10, song: thinking-out-loud-solo, do: "Play one song from weeks 1 to 3."}
+    done: You can play the main pattern for two minutes at 80 BPM.
+  - name: "Weeks 8 to 11, Wednesday: Sultans of Swing"
+    goal: Learn the first solo with the fingers, not with a pick.
+    steps:
+      - {minutes: 5, do: "Play the D minor, Bb major and C major triads on the top three strings."}
+      - {minutes: 30, song: sultans-of-swing, do: "Weeks 8 to 10: one third of the first solo each week, from 60% speed. Week 11: the full solo."}
+      - {minutes: 10, song: slow-dancing, do: "Play the full song."}
+    done: You can play the first solo at 85% speed.
+  - name: "Weeks 8 to 11, Saturday: Finish Stop This Train"
+    goal: Play the full song, and keep the other songs ready.
+    steps:
+      - {minutes: 25, song: stop-this-train, do: "Join all sections. Increase the speed to 89 BPM."}
+      - {minutes: 10, song: sultans-of-swing, do: "Repeat the phrase from Wednesday at a slower speed."}
+      - {minutes: 10, song: give-me-love, do: "Play one song from weeks 1 to 7 from start to end."}
+    done: You can play Stop This Train from start to end.
+  - name: "Week 12: Record and choose"
+    goal: Record your covers and choose the next songs.
+    steps:
+      - {minutes: 45, song: slow-dancing, do: "Wednesday: record your two best covers."}
+      - {minutes: 45, song: neon, do: "Saturday: try only the main riff of Neon, slowly. This riff can take months."}
+    done: You have two recordings that you like.
