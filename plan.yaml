@@ -24,14 +24,14 @@ weeks:
       - {minutes: 5, do: "Play the C# minor pentatonic scale in two positions with a clean tone."}
       - {minutes: 30, song: slow-dancing, do: "Week 4: intro. Week 5: verse and chorus fills. Weeks 6 and 7: solo, two phrases each week."}
       - {minutes: 10, song: slow-dancing, do: "Record the part that you know. Listen for notes that you cut short."}
-    done: You can play the intro and the solo at 68 BPM.
+    done: You can play the intro and the solo at 67 BPM.
   - name: "Weeks 4 to 7, Saturday: Stop This Train"
     goal: Keep the thumb steady while the fingers play the melody.
     steps:
       - {minutes: 10, do: "Practise only the picking hand on open strings, at 50 BPM."}
       - {minutes: 25, song: stop-this-train, do: "Weeks 4 and 5: the main pattern. Weeks 6 and 7: the chord changes. Add 5 BPM only after three clean plays."}
       - {minutes: 10, song: thinking-out-loud-solo, do: "Play one song from weeks 1 to 3."}
-    done: You can play the main pattern for two minutes at 80 BPM.
+    done: You can play the main pattern for two minutes at 80 BPM, with one click for each slap.
   - name: "Weeks 8 to 11, Wednesday: Sultans of Swing"
     goal: Learn the first solo with the fingers, not with a pick.
     steps:
@@ -42,7 +42,7 @@ weeks:
   - name: "Weeks 8 to 11, Saturday: Finish Stop This Train"
     goal: Play the full song, and keep the other songs ready.
     steps:
-      - {minutes: 25, song: stop-this-train, do: "Join all sections. Increase the speed to 89 BPM."}
+      - {minutes: 25, song: stop-this-train, do: "Join all sections. Increase the speed to 87 BPM, with one click for each slap. The page shows 175 BPM, because it counts each bass note and each slap."}
       - {minutes: 10, song: sultans-of-swing, do: "Repeat the phrase from Wednesday at a slower speed."}
       - {minutes: 10, song: give-me-love, do: "Play one song from weeks 1 to 7 from start to end."}
     done: You can play Stop This Train from start to end.

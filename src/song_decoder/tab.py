@@ -38,7 +38,7 @@ def load(path: Path) -> dict:
     for section in song["sections"]:
         section["notes"] = [note for entry in section["notes"] for note in expand(entry)]
     strings = [note_to_midi(n) for n in song["tuning"]]
-    beat = 60 / song["bpm"]
+    changes = song.setdefault("changes", [{"bar": 1, "t": song["bar_one"], "bpm": song["bpm"], "beats": song["beats_per_bar"]}])
     notes = [n for section in song["sections"] for n in section["notes"]]
     for index, note in enumerate(notes):
         # Notes with the same time are one chord, so the length goes to the next later note.
@@ -48,10 +48,12 @@ def load(path: Path) -> dict:
         note["dur"] = round((following["t"] if following else note["t"] + 0.7) - note["t"], 3)
         if note["dur"] <= 0:
             raise ValueError(f"Notes are out of order at {note['t']} s")
-        beats = (note["t"] - song["bar_one"]) / beat
-        bar = int((beats + 0.1) // song["beats_per_bar"])
-        note["bar"] = bar + 1
-        note["beat"] = round(beats - bar * song["beats_per_bar"] + 1, 2)
+        # A song with one tempo has one entry in `changes`. A note can start a tenth of a beat before its bar.
+        now = [c for c in changes if note["t"] >= c["t"] - 6 / c["bpm"]][-1:] or changes[:1]
+        beats = (note["t"] - now[0]["t"]) * now[0]["bpm"] / 60
+        bar = int((beats + 0.1) // now[0]["beats"])
+        note["bar"] = bar + now[0]["bar"]
+        note["beat"] = round(beats - bar * now[0]["beats"] + 1, 2)
     return song
 
 

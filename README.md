@@ -44,6 +44,8 @@ The tools measure the recording. A person, or Claude, reads the measurements and
    For a strummed chord, write one entry: `{t: 1.5, chord: Am, shape: "x02210", stroke: D, sure: high}`.
    The shape goes from string 6 to string 1. An up stroke (`stroke: U`) sounds strings 4 to 1.
    If a section stands at a different time than in the video, give its real time in `video`.
+   If the tempo or the length of the bars changes, add a `changes` list with one entry for each change: `{bar: 27, t: 72.92, bpm: 100, beats: 4}`. See `songs/neon/song.yaml`.
+   If the video shows a tab, use the scripts in `tools/tab_video`.
    `check` is strict for chords, so also compare the times of the notes with the recording.
 
 6. Build the library from all songs.

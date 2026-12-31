@@ -153,7 +153,9 @@ $('parts').innerHTML=S.sections.map((s,i)=>{const a=s.notes[0],b=s.notes[s.notes
  return `<section class="part"><div class="head"><h3>${esc(s.name)}</h3><span>${esc(s.position)}</span><span><a href="${esc(S.url.replace('/shorts/','/watch?v=')+(S.url.includes('/shorts/')?'&':sep)+'t='+Math.floor(s.video??a.t))}">Video at ${clock(s.video??a.t)}</a></span></div><p>${esc(s.how)}</p><div class="bar"><button data-p="${i}">Practice this section</button></div><div class="scroll">${tab(s,i)}</div></section>`}).join('');
 
 // Score: staff and tab in one row. x is a linear function of time, so a bar at constant speed meets every note on time.
-const PPS=280,BEAT=60/S.bpm,LEAD=2.2*BEAT,T0=all[0].t-LEAD,LAST=all[all.length-1],TEND=LAST.t+LAST.dur+1,xt=t=>20+(t-T0)*PPS;
+const PPS=280,LEAD=2.2*60/S.changes[0].bpm,T0=all[0].t-LEAD,LAST=all[all.length-1],TEND=LAST.t+LAST.dur+1,xt=t=>20+(t-T0)*PPS;
+// Every beat of the song: its time, its bar and its number in the bar. The list starts before the first note. A change of tempo or of bar length starts a new entry in S.changes.
+const BEATS=[];S.changes.forEach((c,i)=>{const len=60/c.bpm,end=S.changes[i+1]?.t??TEND;for(let b=i?0:Math.floor((T0-c.t)/len/c.beats)-1;c.t+b*c.beats*len<end-.01;b++)for(let k=0;k<c.beats;k++){const t=c.t+(b*c.beats+k)*len;if(t<end-.01)BEATS.push({t,bar:c.bar+b,k})}});
 // Outlines of the clef and the accidentals: Noto Music (SIL Open Font License). 250 units are one staff space.
 const GL={clef:'M314 801Q300 854 291 906Q282 958 282 1012Q282 1059 288 1100Q295 1142 307 1177Q320 1217 341 1252Q362 1288 386 1311Q409 1334 427 1334Q451 1334 493 1249Q514 1206 524 1156Q534 1106 534 1049Q534 978 515 908Q496 837 460 775Q423 713 372 666L407 498Q422 500 432 501Q442 502 447 502Q508 502 556 468Q604 433 632 377Q661 321 661 254Q661 177 622 116Q582 54 503 25Q508 8 532 -117Q538 -147 541 -164Q544 -182 545 -195Q546 -208 546 -225Q546 -275 522 -314Q497 -354 456 -376Q414 -398 363 -398Q311 -398 271 -378Q231 -359 208 -324Q185 -290 185 -245Q185 -197 212 -165Q238 -133 287 -133Q329 -133 356 -164Q382 -194 382 -236Q382 -272 357 -299Q332 -326 292 -326H282Q308 -365 364 -365Q433 -365 472 -320Q511 -275 511 -205Q511 -188 507 -160Q503 -131 493 -91Q483 -51 478 -25Q472 1 470 12Q436 2 390 2Q304 2 222 52Q142 102 96 184Q50 266 50 361Q50 451 91 530Q132 609 192 675Q253 741 314 801ZM341 826Q364 838 390 870Q416 903 440 945Q464 987 479 1030Q494 1072 494 1106Q494 1142 483 1163Q472 1184 445 1184Q421 1184 398 1162Q376 1140 358 1104Q341 1067 331 1022Q321 977 321 930Q321 898 328 872Q334 846 341 826ZM495 55Q593 97 593 227Q593 270 571 306Q549 341 512 362Q475 383 429 383ZM398 379Q371 373 347 354Q323 334 308 306Q294 279 294 248Q294 223 307 196Q320 170 339 154Q352 142 365 136Q380 129 380 123Q380 120 370 117Q332 126 302 151Q271 176 254 212Q236 247 236 287Q236 330 254 370Q271 410 302 442Q334 474 374 490L345 641Q229 547 174 456Q120 366 120 277Q120 212 154 156Q188 100 247 66Q306 31 380 31Q400 31 420 35Q441 39 464 45Z',
  '-1':'M50 615H81V225Q118 262 165 262Q197 262 223 240Q249 219 249 178Q249 146 230 119Q211 92 179 65L110 6Q91 -10 76 -26Q61 -41 50 -55ZM81 12Q107 40 125 64Q143 87 153 105Q164 124 170 140Q175 156 175 170Q175 198 162 210Q149 223 134 223Q118 223 102 212Q87 200 81 180Z',
@@ -205,9 +207,7 @@ const drawNotes=(notes,X,g,id)=>{const{sy,ty,TT}=g;let o='';notes.forEach((n,j)=
 const buildScore=()=>{
  const w=xt(TEND)+260;let o=lines(G,0,w);
  // Bar lines stand just before the first note of the bar. The small marks below the tab show the exact beats.
- const bars=Math.ceil((TEND-S.bar_one)/BEAT/S.beats_per_bar);
- for(let b=0;b<bars;b++){const t=S.bar_one+b*S.beats_per_bar*BEAT,near=all.filter(n=>Math.abs(n.t-t)<.12).map(n=>n.t);o+=barline(G,xt(Math.min(t,...near))-15,b+1)}
- for(let k=Math.ceil((T0-S.bar_one)/BEAT);S.bar_one+k*BEAT<TEND;k++){const c=((k%S.beats_per_bar)+S.beats_per_bar)%S.beats_per_bar;o+=beatmark(G,xt(S.bar_one+k*BEAT),c||k<0?c+1:0)}
+ for(const{t,bar,k}of BEATS){if(!k&&bar>0){const near=all.filter(n=>Math.abs(n.t-t)<.12).map(n=>n.t);o+=barline(G,xt(Math.min(t,...near))-15,bar)}if(t>=T0)o+=beatmark(G,xt(t),k||bar<1?k+1:0)}
  o+=drawNotes(all,xt,G,'');
  $('roll').innerHTML=`<svg id="head" width="${HEAD}" height="${SH_}">${lines(G,6,HEAD)+clef(G)}</svg><svg id="row" width="${w}" height="${SH_}" role="img" aria-label="Standard notation and tab for the full part">${o}</svg><div id="cue"></div>`;
  return HEAD};
@@ -225,7 +225,7 @@ const buildSheet=()=>{
   const at=[];let x=HEAD+6,o='';const marks=[];
   for(const[num,b]of row){if(x>HEAD+6||num==1)o+=barline(g,x,num);else o+=`<text x="${x}" y="${g.TB+38}" font-size="14" fill="var(--soft)">bar ${num}</text>`;x+=18;
    for(const n of heads(b)){x+=pre(n);at.push([n.t,x]);x+=need(n)+Math.sqrt(n.dur)*k}
-   for(let c=1;c<S.beats_per_bar;c++)marks.push([S.bar_one+((num-1)*S.beats_per_bar+c)*BEAT,c+1])}
+   for(const q of BEATS)if(q.bar==num&&q.k)marks.push([q.t,q.k+1])}
   const last=notes[notes.length-1];at.push([last.t+last.dur,x]);
   const X=t=>{let i=0;while(i<at.length-2&&at[i+1][0]<=t)i++;const[a,b]=[at[i],at[i+1]];return a[1]+(b[1]-a[1])*Math.max(0,Math.min(1,(t-a[0])/(b[0]-a[0])))};
   for(const[t,c]of marks)if(t<last.t+last.dur)o+=beatmark(g,X(t),c);
@@ -262,23 +262,22 @@ const box=$('score'),cue=$('cue');
 // Move the bar to a time in the song. The row follows, unless the person scrolled it in the last 3 seconds.
 const place=(t,follow)=>{const x=HW+xt(t);cue.style.transform=`translateX(${x}px)`;if(follow)box.scrollLeft=x-Math.max(HW+50,box.clientWidth*.3)};
 const range=()=>{const sec=+$('part').value;return all.filter(n=>(sec<0||n.sec==sec)&&n.tech!='dive')};
-const grid=t=>S.bar_one+Math.floor((t-S.bar_one)/BEAT+1e-6)*BEAT;
 // Start on the beat that gives two clicks before the first note.
-const lead=t=>Math.max(T0,grid(t-.15)-BEAT);
+const lead=t=>Math.max(T0,BEATS[Math.max(0,BEATS.findLastIndex(b=>b.t<=t-.15)-1)].t);
 const stop=()=>{cancelAnimationFrame(timer);nodes.forEach(s=>{try{s.stop()}catch{}});nodes=[];cur=null;$('play').textContent='Play';light(null)};
 const rewind=()=>{from=range()[0].t;place(from,true)};
 const start=()=>{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();ctx.resume();
  const sp=+$('speed').value,full=range(),last=full[full.length-1],end=last.t+last.dur+.4;let list=full.filter(n=>n.t>=from-.001);if(!list.length)list=full;
  for(const n of list)cache[n.midi]??=pluck(n.midi);
  let a,base,next,beat,shown,first;
- const begin=(notes,wait)=>{list=notes;first=list[0].t;a=lead(first);base=ctx.currentTime+wait;next=0;shown=-1;beat=Math.ceil((a-S.bar_one)/BEAT-1e-6);clock0=null};
+ const begin=(notes,wait)=>{list=notes;first=list[0].t;a=lead(first);base=ctx.currentTime+wait;next=0;shown=-1;beat=BEATS.findIndex(b=>b.t>=a-1e-6);clock0=null};
  // The screen clock gives smooth steps. The audio clock corrects it only if the two differ by more than 30 ms.
  let clock0=null;
  const heard=()=>{const p=performance.now()/1000,c=ctx.currentTime-(ctx.outputLatency||ctx.baseLatency||0);if(ctx.state!='running'){clock0=null;return c}if(clock0==null||Math.abs(p+clock0-c)>.03)clock0=c-p;return p+clock0};
  begin(list,.2);calm=0;cur=1;$('play').textContent='Stop';light(null);
  const tick=()=>{const now=ctx.currentTime,at=t=>base+(t-a)/sp;
   while(next<list.length&&at(list[next].t)<now+.25){sound(list[next],Math.max(now,at(list[next].t)),sp);next++}
-  for(let t;(t=S.bar_one+beat*BEAT)<end&&at(t)<now+.25;beat++)if(t<first-.1||$('click').checked)tick1(Math.max(now,at(t)),beat%S.beats_per_bar==0);
+  for(let b;(b=BEATS[beat])&&b.t<end&&at(b.t)<now+.25;beat++)if(b.t<first-.1||$('click').checked)tick1(Math.max(now,at(b.t)),!b.k);
   const t=a+(heard()-base)*sp;place(Math.max(a,Math.min(t,end)),performance.now()>calm);
   let i=shown;while(i+1<list.length&&list[i+1].t<=t)i++;if(i!=shown){shown=i;light(list[i])}
   if(t>end){if($('loop').checked){light(null);begin(full,.2)}else{stop();rewind();return}}
