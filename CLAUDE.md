@@ -14,3 +14,5 @@ Follow the steps in `README.md`. These rules come from the first song.
 - Say which settings are measured and which are a guess.
 - Write page text in Simplified Technical English.
 - Add every new song to the one Song library artifact. Do not make a new artifact for a song. `README.md` gives the link and the steps.
+- If the video shows a tab, read the strings and frets from it. Take the times from the recording, not from the marker on the screen.
+- Find the beat first (drums and bass notes), then put the notes on the sixteenth-note or triplet grid of that beat.

@@ -1,17 +1,169 @@
-# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Thinking Out Loud (solo)
 artist: Ed Sheeran
-version: Only the lead solo
-key: D major
-bpm: 80
-level: Your request
+version: Lead solo, as played by Play that Guitar!! at full speed
+url: https://www.youtube.com/watch?v=De3qohonFJk
 added: 2026-12-31
+level: Your request
+tuning: [E4, B3, G3, D3, A2, E2]
 tuning_name: Standard (E A D G B E)
+key: D major
+bpm: 79.4
+# The solo starts before a full bar, so bar 1 is the bar that holds the pickup notes.
+bar_one: -0.383
+beats_per_bar: 4
+chords:
+  - "Main pattern, 2 bars: D and D/F# (2 beats each), then G and A (2 beats each)"
 tutorial:
   title: "Thinking Out Loud, Lead Solo Guitar Lesson"
   by: JustinGuitar Songs
   url: https://www.youtube.com/watch?v=0rzlm733apo
   why: "The full lesson of 11 minutes is about the solo."
+
+# The note times are on the sixteenth-note grid of the recording. The strings and frets come from the video.
+sections:
+  - name: Opening phrase
+    bars: 1 to 2
+    position: Frets 7 to 11
+    how: "Barre fret 7 with the index finger and climb in pairs of strings. Hammer on to fret 9 with the ring finger. At the top, bend fret 9 of the G string a whole step and hold fret 10 of the B string. Release the bend, then return to fret 7."
+    notes:
+      - {t: 1.51, s: 4, f: 7, sure: high}
+      - {t: 1.51, s: 5, f: 7, sure: high}
+      - {t: 1.69, s: 5, f: 9, tech: "h", sure: high}
+      - {t: 1.88, s: 3, f: 7, sure: high}
+      - {t: 1.88, s: 4, f: 7, sure: high}
+      - {t: 2.07, s: 4, f: 9, tech: "h", sure: high}
+      - {t: 2.26, s: 2, f: 7, sure: high}
+      - {t: 2.26, s: 3, f: 7, sure: high}
+      - {t: 2.45, s: 2, f: 7, sure: high}
+      - {t: 2.45, s: 3, f: 7, sure: high}
+      - {t: 2.64, s: 2, f: 10, sure: high}
+      - {t: 2.64, s: 3, f: 9, bend: 2, hold: 0.15, text: "full, release", sure: high}
+      - {t: 3.02, s: 2, f: 10, sure: high}
+      - {t: 3.02, s: 3, f: 9, sure: high}
+      - {t: 3.4, s: 2, f: 7, sure: high}
+      - {t: 3.4, s: 3, f: 7, sure: high}
+      - {t: 3.58, s: 3, f: 9, tech: "h", sure: high}
+      - {t: 3.77, s: 3, f: 7, vib: true, sure: high}
+  - name: Muted hits and answer
+    bars: 2 to 3
+    position: Frets 7 to 9
+    how: "Touch the strings lightly for the two muted hits. Then play the pairs on fret 7 and hammer on to fret 9 of the D string. Keep the wrist loose."
+    notes:
+      - {t: 5.28, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 5.28, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 5.47, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 5.47, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 5.66, s: 3, f: 7, sure: high}
+      - {t: 5.66, s: 4, f: 7, sure: high}
+      - {t: 5.76, s: 4, f: 9, tech: "h", sure: high}
+      - {t: 6.04, s: 3, f: 7, sure: high}
+      - {t: 6.04, s: 4, f: 7, sure: high}
+      - {t: 6.13, s: 4, f: 9, tech: "h", sure: high}
+      - {t: 6.8, s: 3, f: 7, sure: high}
+      - {t: 6.8, s: 4, f: 7, sure: high}
+  - name: Second climb
+    bars: 3 to 4
+    position: Frets 7 to 11
+    how: "Play the same climb again. This time, slide from fret 9 to fret 11 on the G string. Then come down with a slide and a pull-off."
+    notes:
+      - {t: 7.55, s: 4, f: 7, sure: high}
+      - {t: 7.55, s: 5, f: 7, sure: high}
+      - {t: 7.74, s: 5, f: 9, tech: "h", sure: high}
+      - {t: 7.93, s: 3, f: 7, sure: high}
+      - {t: 7.93, s: 4, f: 7, sure: high}
+      - {t: 8.12, s: 4, f: 9, tech: "h", sure: high}
+      - {t: 8.31, s: 2, f: 7, sure: high}
+      - {t: 8.31, s: 3, f: 7, sure: high}
+      - {t: 8.5, s: 2, f: 7, sure: high}
+      - {t: 8.5, s: 3, f: 7, sure: high}
+      - {t: 8.69, s: 3, f: 11, tech: "/", from: 9, sure: high}
+      - {t: 9.06, s: 2, f: 10, sure: high}
+      - {t: 9.44, s: 3, f: 11, sure: high}
+      - {t: 9.57, s: 3, f: 9, tech: "\\", sure: medium}
+      - {t: 9.69, s: 3, f: 7, tech: "p", sure: high}
+      - {t: 9.82, s: 3, f: 9, sure: high}
+      - {t: 10.01, s: 3, f: 7, vib: true, sure: high}
+  - name: High pairs
+    bars: 4 to 5
+    position: Frets 10 to 12
+    how: "Move to fret 10. Barre the thin E and B strings with the index finger, and hammer on to fret 12 of the B string."
+    notes:
+      - {t: 11.33, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 11.33, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 11.52, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 11.52, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 11.71, s: 1, f: 10, sure: high}
+      - {t: 11.71, s: 2, f: 10, sure: high}
+      - {t: 11.8, s: 2, f: 12, tech: "h", sure: high}
+      - {t: 12.09, s: 1, f: 10, sure: high}
+      - {t: 12.09, s: 2, f: 10, sure: high}
+      - {t: 12.18, s: 2, f: 12, tech: "h", sure: medium}
+      - {t: 12.84, s: 1, f: 10, sure: high}
+      - {t: 12.84, s: 2, f: 10, sure: high}
+  - name: Singing bends
+    bars: 5 to 7
+    position: Frets 10 to 12
+    how: "Bend fret 12 of the thin E string a whole step with three fingers. Let each bend sing. Then play the pairs at fret 10 again."
+    notes:
+      - {t: 13.97, s: 1, f: 12, bend: 2, hold: 0.5, sure: high}
+      - {t: 14.73, s: 1, f: 10, vib: true, sure: high}
+      - {t: 15.49, s: 1, f: 12, bend: 2, hold: 1.5, sure: high}
+      - {t: 17.75, s: 1, f: 10, sure: high}
+      - {t: 17.75, s: 2, f: 10, sure: high}
+      - {t: 17.85, s: 2, f: 12, tech: "h", sure: high}
+      - {t: 18.13, s: 1, f: 10, sure: high}
+      - {t: 18.13, s: 2, f: 10, sure: high}
+      - {t: 18.23, s: 2, f: 12, tech: "h", sure: high}
+      - {t: 18.51, s: 1, f: 10, sure: high}
+      - {t: 18.51, s: 2, f: 10, sure: high}
+      - {t: 18.6, s: 2, f: 12, tech: "h", sure: high}
+      - {t: 18.89, s: 1, f: 10, sure: high}
+      - {t: 18.89, s: 2, f: 10, sure: high}
+      - {t: 19.64, s: 1, f: 10, sure: high}
+      - {t: 19.64, s: 2, f: 12, sure: high}
+  - name: Turn
+    bars: 7 to 8
+    position: Frets 7 to 11
+    how: "Play the quick turn on the G string with one pick stroke: hammer on, pull off, then slide down to fret 7. Slide up from fret 9 to fret 11 to finish."
+    notes:
+      - {t: 20.02, s: 2, f: 10, sure: high}
+      - {t: 20.02, s: 3, f: 9, sure: high}
+      - {t: 20.12, s: 3, f: 11, tech: "h", sure: high}
+      - {t: 20.21, s: 3, f: 9, tech: "p", sure: high}
+      - {t: 20.4, s: 3, f: 7, tech: "\\", sure: high}
+      - {t: 20.78, s: 3, f: 11, tech: "/", from: 9, sure: high}
+      - {t: 21.15, s: 2, f: 10, sure: high}
+  - name: Falling thirds
+    bars: 8 to 9
+    position: Frets 12 to 5, then open
+    how: "Each beat has three equal notes. Keep the two fingers in place while you play the three notes, then move down the neck for the next pair. End on the two open strings."
+    notes:
+      - {t: 23.3, s: 1, f: 10, sure: high}
+      - {t: 23.3, s: 2, f: 12, sure: high}
+      - {t: 23.55, s: 1, f: 10, sure: high}
+      - {t: 23.55, s: 2, f: 12, sure: high}
+      - {t: 23.8, s: 1, f: 10, sure: high}
+      - {t: 23.8, s: 2, f: 12, sure: high}
+      - {t: 24.05, s: 1, f: 9, sure: high}
+      - {t: 24.05, s: 2, f: 10, sure: high}
+      - {t: 24.3, s: 1, f: 9, sure: high}
+      - {t: 24.3, s: 2, f: 10, sure: high}
+      - {t: 24.55, s: 1, f: 9, sure: high}
+      - {t: 24.55, s: 2, f: 10, sure: high}
+      - {t: 24.81, s: 1, f: 7, sure: high}
+      - {t: 24.81, s: 2, f: 8, sure: high}
+      - {t: 25.06, s: 1, f: 7, sure: high}
+      - {t: 25.06, s: 2, f: 8, sure: high}
+      - {t: 25.31, s: 1, f: 7, sure: high}
+      - {t: 25.31, s: 2, f: 8, sure: high}
+      - {t: 25.56, s: 1, f: 5, sure: high}
+      - {t: 25.56, s: 2, f: 7, sure: high}
+      - {t: 25.81, s: 1, f: 5, sure: high}
+      - {t: 25.81, s: 2, f: 7, sure: high}
+      - {t: 26.07, s: 1, f: 5, sure: high}
+      - {t: 26.07, s: 2, f: 7, sure: high}
+      - {t: 26.32, s: 1, f: 0, sure: high}
+      - {t: 26.32, s: 2, f: 0, sure: high}
 
 pickup_short: Neck
 tone_knob: "6 to 7"

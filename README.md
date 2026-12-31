@@ -40,6 +40,9 @@ The tools measure the recording. A person, or Claude, reads the measurements and
    uv run decode check songs/desperado-lizzie/song.yaml work/desperado-lizzie
    ```
 
+   Notes with the same time are one chord. `tech: x` is a hit on muted strings.
+   `check` is strict for chords, so also compare the times of the notes with the recording.
+
 6. Build the library from all songs.
 
    ```sh

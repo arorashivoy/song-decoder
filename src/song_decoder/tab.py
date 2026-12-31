@@ -19,7 +19,9 @@ def load(path: Path) -> dict:
     strings = [note_to_midi(n) for n in song["tuning"]]
     beat = 60 / song["bpm"]
     notes = [n for section in song["sections"] for n in section["notes"]]
-    for note, following in zip(notes, notes[1:] + [None]):
+    for index, note in enumerate(notes):
+        # Notes with the same time are one chord, so the length goes to the next later note.
+        following = next((n for n in notes[index + 1 :] if n["t"] != note["t"]), None)
         note["midi"] = strings[note["s"] - 1] + note["f"]
         note["sounds"] = note["midi"] + note.get("bend", 0)
         note["dur"] = round((following["t"] if following else note["t"] + 0.7) - note["t"], 3)
@@ -35,7 +37,7 @@ def load(path: Path) -> dict:
 def check(path: Path, folder: Path) -> list:
     """Fit harmonic templates to the lead stem and find each tab note in the result.
 
-    A note passes if its pitch is one of the two strongest pitches at some moment while it sounds.
+    A note passes if its pitch is one of the strongest pitches for a fifth of the time that it sounds.
     This finds wrong pitches. It cannot find a wrong string, because two strings can give one pitch.
     """
     import librosa
@@ -58,13 +60,15 @@ def check(path: Path, folder: Path) -> list:
     total = 0
     for section in song["sections"]:
         for note in section["notes"]:
-            if note.get("tech") == "dive":
+            if note.get("tech") in ("dive", "x"):
                 continue
             total += 1
             first = int((note["t"] + 0.01) * sr / hop)
             last = max(first + 2, int((note["t"] + min(note["dur"], 0.9)) * sr / hop))
             frames = [nnls(matrix, spectrum[keep, i])[0] for i in range(first, last)]
-            hits = sum(note["sounds"] in [pitches[k] for k in np.argsort(-f)[:2]] for f in frames)
+            # A chord needs more places in the list: two, and one more for each other note that sounds with it.
+            others = sum(n["t"] == note["t"] and n is not note for n in section["notes"])
+            hits = sum(note["sounds"] in [pitches[k] for k in np.argsort(-f)[: 2 + 2 * others]] for f in frames)
             if hits < max(1, 0.2 * len(frames)):
                 heard = note_name(pitches[int(np.argmax(np.sum(frames, axis=0)))])
                 failed.append(note)

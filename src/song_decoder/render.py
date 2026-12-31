@@ -33,7 +33,7 @@ def build(songs: Path, out: Path) -> list[Path]:
             continue
         song = load(path)
         song["added"] = str(song["added"])
-        notes = [n for s in song["sections"] for n in s["notes"] if n.get("tech") != "dive"]
+        notes = [n for s in song["sections"] for n in s["notes"] if n.get("tech") not in ("dive", "x")]
         summaries.append(
             {
                 "slug": slug,

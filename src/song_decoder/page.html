@@ -74,7 +74,7 @@ ul{margin:0;padding-left:20px;max-width:72ch}li{margin-bottom:6px}
 <div class="band deep"><div class="in"><h2 id="fxh"></h2><p id="fxn"></p><div class="fx" id="fx"></div></div></div>
 <div class="band"><div class="in"><h2>Tab, section by section</h2>
 <p>The top line is the thin E string. The spacing shows the time between notes. A dashed purple ring marks a note that I am less sure of.</p>
-<p>/ and \ are slides, h is a hammer-on, p is a pull-off, T is a tap with the picking hand, a curved arrow is a bend, and a wave is vibrato.</p>
+<p>/ and \ are slides, h is a hammer-on, p is a pull-off, T is a tap with the picking hand, × is a hit on muted strings, a curved arrow is a bend, and a wave is vibrato. Numbers above each other are one chord.</p>
 <div id="parts"></div></div></div>
 <div class="band deep"><div class="in"><h2>Chords behind the lead</h2><ul id="chords"></ul></div></div>
 <dialog id="dlg" aria-label="Full sheet"><div class="bar top"><button id="save" disabled>Preparing PDF</button><button id="close">Close</button><span id="msg" role="status"></span></div><div id="pages"></div></dialog>
@@ -103,10 +103,12 @@ const openSong=S=>{
 $('song').replaceChildren($('view').content.cloneNode(true));
 const NAMES=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'],nm=m=>NAMES[m%12];
 const all=S.sections.flatMap((s,i)=>s.notes.map(n=>(n.sec=i,n)));
+// Notes with the same time are one chord. mute is a hit on damped strings.
+const mates=n=>all.filter(a=>a.t==n.t&&a.sec==n.sec),mute=n=>n.tech=='x',heads=b=>b.filter((n,i)=>!i||b[i-1].t!=n.t),before=(ns,j)=>{for(let i=j-1;i>=0;i--)if(ns[i].s==ns[j].s)return i;return -1};
 const clock=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 $('title').textContent=S.title+', '+S.artist;
 $('sub').innerHTML=esc(S.version)+'. <a href="'+esc(S.url)+'">Watch the video</a>.'+(S.tutorial?' Tutorial: '+tut(S.tutorial)+'. '+esc(S.tutorial.why):'');
-$('facts').innerHTML=[['Tuning',S.tuning_name],['Key',S.key],['Tempo',S.bpm+' BPM'],['Pickup',S.pickup_short],['Tone knob',S.tone_knob]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('');
+$('facts').innerHTML=[['Tuning',S.tuning_name],['Key',S.key],['Tempo',Math.round(S.bpm)+' BPM'],['Pickup',S.pickup_short],['Tone knob',S.tone_knob]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('');
 $('fxh').textContent=S.patch.device.replace(/ \(.*/,'')+' patch';
 $('fxn').textContent=S.patch.note+' '+S.pickup;
 $('fx').innerHTML=fxCards(S);
@@ -122,22 +124,22 @@ for(let f=0;f<=F;f++)g+=`<line x1="${X(f)}" x2="${X(f)}" y1="12" y2="181" stroke
 for(let s=1;s<=6;s++)g+=`<line x1="50" x2="${W-20}" y1="${Y(s)}" y2="${Y(s)}" stroke="var(--soft)" stroke-width="${.8+s*.4}"/>`;
 $('neck').setAttribute('viewBox',`0 0 ${W} ${H}`);
 const paint=(sec,n)=>{
- const seen=new Map();for(const a of all)if((sec<0||a.sec==sec)&&a.tech!='dive')seen.set(a.s+'-'+a.f,a);
+ const seen=new Map();for(const a of all)if((sec<0||a.sec==sec)&&a.tech!='dive'&&!mute(a))seen.set(a.s+'-'+a.f,a);
  let d='';for(const a of seen.values())d+=`<circle cx="${mid(a.f)}" cy="${Y(a.s)}" r="11" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><text x="${mid(a.f)}" y="${Y(a.s)+5}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">${nm(a.midi)}</text>`;
- if(n)d+=`<circle cx="${mid(n.f)}" cy="${Y(n.s)}" r="15" fill="var(--hot)"/><text x="${mid(n.f)}" y="${Y(n.s)+6}" text-anchor="middle" font-size="16" font-weight="800" fill="var(--on)">${nm(n.midi)}</text>`;
+ if(n)for(const m of mates(n))if(!mute(m))d+=(n=>`<circle cx="${mid(n.f)}" cy="${Y(n.s)}" r="15" fill="var(--hot)"/><text x="${mid(n.f)}" y="${Y(n.s)+6}" text-anchor="middle" font-size="16" font-weight="800" fill="var(--on)">${nm(n.midi)}</text>`)(m);
  $('neck').innerHTML=g+d};
 
 // Tab. Width follows time, with a minimum gap so that fast notes stay readable.
 const tab=(s,i)=>{
- let x=40;const pos=s.notes.map((n,k)=>{const at=x;x+=Math.max(34,Math.min(150,n.dur*90));return at});
+ let x=40;const pos=s.notes.map((n,k)=>{const at=x;if(s.notes[k+1]?.t!=n.t)x+=Math.max(34,Math.min(150,n.dur*90));return at});
  const w=x+20,y=k=>52+(k-1)*20;
  let o='';for(let k=1;k<=6;k++)o+=`<line x1="12" x2="${w-6}" y1="${y(k)}" y2="${y(k)}" stroke="var(--line)"/>`;
- s.notes.forEach((n,k)=>{const p=pos[k],q=y(n.s),prev=s.notes[k-1];
+ s.notes.forEach((n,k)=>{const p=pos[k],q=y(n.s),pi=before(s.notes,k),prev=s.notes[k-1];
   if(k==0||n.bar!=prev.bar)o+=(k?`<line x1="${p-19}" x2="${p-19}" y1="52" y2="152" stroke="var(--soft)" stroke-width="2"/>`:'')+`<text x="${p}" y="176" font-size="14" text-anchor="middle" fill="var(--soft)">bar ${n.bar}</text>`;
   if(n.tech=='dive'){o+=`<path d="M${p-8} ${q}L${p+14} ${q+18}" stroke="var(--ink)" stroke-width="2.5"/><text x="${p+4}" y="${q-10}" font-size="14" text-anchor="middle" fill="var(--soft)">slide off</text>`;return}
-  const t=(n.from?n.from+'/':'')+n.f,bw=t.length*9+6;
+  const t=mute(n)?'×':(n.from!=null?n.from+'/':'')+n.f,bw=t.length*9+6;
   o+=`<g id="n${i}-${k}"><rect x="${p-bw/2}" y="${q-10}" width="${bw}" height="20" rx="5" fill="var(--bg)" ${n.sure=='medium'?'stroke="var(--maybe)" stroke-width="2" stroke-dasharray="3 2"':''}/><text x="${p}" y="${q+6}" text-anchor="middle" font-size="17" font-weight="800" fill="var(--ink)">${t}</text></g>`;
-  if(n.tech&&!n.from){const a=(n.tech=='T')?p:prev?(pos[k-1]+p)/2:p-14;o+=`<text x="${a}" y="${n.tech=='T'?q-14:q-6}" text-anchor="middle" font-size="15" font-weight="700" fill="var(--hot)">${esc(n.tech)}</text>`}
+  if(n.tech&&!mute(n)&&n.from==null){const a=(n.tech=='T')?p:pi>=0?(pos[pi]+p)/2:p-14;o+=`<text x="${a}" y="${n.tech=='T'?q-14:q-6}" text-anchor="middle" font-size="15" font-weight="700" fill="var(--hot)">${esc(n.tech)}</text>`}
   if(n.bend)o+=`<path d="M${p+10} ${q-3}Q${p+20} ${q-4} ${p+20} 30" fill="none" stroke="var(--hot)" stroke-width="2"/><path d="M${p+16} 32l4-7 4 7z" fill="var(--hot)"/><text x="${p+20}" y="18" font-size="14" fill="var(--hot)" text-anchor="${k==0?'start':'middle'}">${esc(n.bend==2?'full':'½')}</text>`;
   if(n.vib)o+=`<path d="M${p-4} 38q4-7 8 0t8 0 8 0 8 0" fill="none" stroke="var(--ink)" stroke-width="2" transform="translate(${n.bend?26:-6} 0)"/>`;
  });
@@ -177,20 +179,21 @@ const i_=n=>n.sec+'-'+S.sections[n.sec].notes.indexOf(n);
 const drawNotes=(notes,X,g,id)=>{const{sy,ty,TT}=g;let o='';notes.forEach((n,j)=>{const x=X(n.t),q=ty(n.s),e=X(n.t+n.dur),wide=e-x;
   if(S.sections[n.sec].notes[0]==n)o+=`<text x="${x-6}" y="${TT-52}" font-size="14" font-weight="700" fill="var(--soft)">${esc(S.sections[n.sec].name)}</text>`;
   if(n.tech=='dive'){o+=`<path d="M${x-4} ${q}l${Math.min(70,wide-14)} ${Math.min(26,wide/2.7)}" stroke="var(--ink)" stroke-width="2.5"/><text x="${x+18}" y="${q-7}" font-size="13" fill="var(--soft)">slide off</text>`;return}
+  if(mute(n)){o+=`<path d="M${x-5} ${sy(spell(n.midi).step)-5}l10 10m0-10l-10 10" stroke="var(--ink)" stroke-width="1.8"/>`}
   const head=(step,acc,hx,small)=>{let a='';for(let l=28;l>=step;l-=2)a+=`<path d="M${hx-10} ${sy(l)}h20" stroke="var(--ink)"/>`;for(let l=40;l<=step;l+=2)a+=`<path d="M${hx-10} ${sy(l)}h20" stroke="var(--ink)"/>`;
    if(acc!=null)a+=glyph(acc,hx-19,sy(step)+5);
    return a+`<ellipse class="h" cx="${hx}" cy="${sy(step)}" rx="${small?4.6:6.3}" ry="${small?3.4:4.6}" transform="rotate(-20 ${hx} ${sy(step)})" fill="var(--ink)"/>`};
   const p=spell(n.midi),up=p.step<34,sx=up?x+5.6:x-5.6;
-  if(n.dur>.3&&wide>36)o+=`<path d="M${x+14} ${q}H${e-16}" stroke="var(--hot)" stroke-width="5" opacity=".28"/>`;
-  o+=`<path d="M${sx} ${sy(p.step)}v${up?-32:32}" stroke="var(--ink)" stroke-width="1.4"/><g id="${id}h${i_(n)}">${head(p.step,p.acc,x)}</g>`;
+  if(!mute(n)&&n.dur>.3&&wide>36)o+=`<path d="M${x+14} ${q}H${e-16}" stroke="var(--hot)" stroke-width="5" opacity=".28"/>`;
+  if(!mute(n))o+=`<path d="M${sx} ${sy(p.step)}v${up?-32:32}" stroke="var(--ink)" stroke-width="1.4"/><g id="${id}h${i_(n)}">${head(p.step,p.acc,x)}</g>`;
   if(n.bend){const b=spell(n.sounds),bx=x+Math.max(b.acc==null?0:30,Math.min(40,wide*.45));o+=head(b.step,b.acc,bx,1)+`<path d="M${x+7} ${sy(p.step)-5}Q${(x+bx)/2+3} ${sy(b.step)-13} ${bx-3} ${sy(b.step)-6}" fill="none" stroke="var(--hot)" stroke-width="1.8"/>`;
    const top=TT-22,a=Math.max(x+13,X(n.t+Math.min(.14,n.dur/3))),r=Math.max(a+2,X(n.t+(n.hold||0)+.14)),rel=(n.hold||0)+.2<n.dur,z=Math.max(r+5,Math.min(X(n.t+(n.hold||0)+.14+(n.dur>2?1:.12)),e-10));
    o+=`<path d="M${x+9} ${q-4}Q${a} ${q-6} ${a} ${top+6}" fill="none" stroke="var(--hot)" stroke-width="2"/><path d="M${a-4} ${top+7}l4-8 4 8z" fill="var(--hot)"/><text x="${a}" y="${top-6}" text-anchor="middle" font-size="14" font-weight="700" fill="var(--hot)">${n.bend==1?'½':n.bend==2?'full':n.bend/2}</text>`;
    if(rel)o+=`<path d="M${a+4} ${top}H${r}" stroke="var(--hot)" stroke-width="2" stroke-dasharray="5 4"/><path d="M${r} ${top}Q${z} ${top} ${z} ${q-8}" fill="none" stroke="var(--hot)" stroke-width="2"/>`}
-  const t=(n.from?n.from+'/':'')+n.f,bw=String(n.f).length*8+3,fw=n.from?String(n.from).length*8+6:0;
+  const t=mute(n)?'×':(n.from!=null?n.from+'/':'')+n.f,bw=String(n.f).length*8+3,fw=n.from!=null?String(n.from).length*8+6:0;
   // The played fret is centred on its time. The start fret of a slide stands before it.
-  o+=`<g id="${id}s${i_(n)}"><rect x="${x-bw/2-fw}" y="${q-9}" width="${bw+fw}" height="18" rx="4" fill="var(--deep)" ${n.sure=='medium'?'stroke="var(--maybe)" stroke-width="1.5" stroke-dasharray="3 2"':''}/><text x="${n.from?x+bw/2-1.5:x}" y="${q+5.5}" text-anchor="${n.from?'end':'middle'}" font-size="16" font-weight="800" fill="var(--ink)">${t}</text></g>`;
-  if(n.tech&&!n.from){const prev=notes[j-1];o+=`<text x="${n.tech=='T'?x:Math.max(x-16,prev?(X(prev.t)+x)/2:0)}" y="${q-(n.tech=='T'?11:8)}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--hot)">${esc(n.tech)}</text>`}
+  o+=`<g id="${id}s${i_(n)}"><rect x="${x-bw/2-fw}" y="${q-9}" width="${bw+fw}" height="18" rx="4" fill="var(--deep)" ${n.sure=='medium'?'stroke="var(--maybe)" stroke-width="1.5" stroke-dasharray="3 2"':''}/><text x="${n.from!=null?x+bw/2-1.5:x}" y="${q+5.5}" text-anchor="${n.from!=null?'end':'middle'}" font-size="16" font-weight="800" fill="var(--ink)">${t}</text></g>`;
+  if(n.tech&&!mute(n)&&n.from==null){const prev=notes[before(notes,j)];o+=`<text x="${n.tech=='T'?x:Math.max(x-16,prev?(X(prev.t)+x)/2:0)}" y="${q-(n.tech=='T'?11:8)}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--hot)">${esc(n.tech)}</text>`}
   if(n.vib){const m=Math.max(2,Math.floor(Math.min(wide-(n.bend?70:40),220)/12)),tight=wide<76,vx=tight?x-12:x+(n.bend?60:26);o+=`<path d="M${vx} ${tight?q-15:n.bend?TT-12:q-13}q3-6 6 0t6 0${' 6 0 6 0'.repeat(m-1)}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`}
  });return o};
 const buildScore=()=>{
@@ -208,14 +211,14 @@ const HW=buildScore();
 const buildSheet=()=>{
  const PW=992,PH=1403,M=56,IN=PW-2*M,room=IN-HEAD-10,bars=[];
  for(const n of all)(bars[n.bar-1]??=[]).push(n);
- const need=n=>{const q=S.sections[n.sec];return Math.max(n.bend?46:n.tech=='dive'?60:26,q.name.length*9/q.notes.length)},min=b=>18+b.reduce((v,n)=>v+need(n)+(n.from?16:0),0);
- const rows=[];let used=1e9;bars.forEach((b,i)=>{if(used+min(b)>room){rows.push([]);used=0}rows[rows.length-1].push([i+1,b]);used+=min(b)});
+ const need=n=>{const q=S.sections[n.sec],m=mates(n);return Math.max(m.some(a=>a.bend)?46:n.tech=='dive'?60:26,q.name.length*9/heads(q.notes).length)},pre=n=>mates(n).some(a=>a.from!=null)?16:0,min=b=>18+heads(b).reduce((v,n)=>v+need(n)+pre(n),0);
+ const rows=[];let used=1e9;bars.forEach((b,i)=>{if(min(b)>room)console.warn('bar',i+1,'is wide');if(used+min(b)>room){rows.push([]);used=0}rows[rows.length-1].push([i+1,b]);used+=min(b)});
  const pages=[[]];let y=M+104;
  rows.forEach((row,ri)=>{const notes=row.flatMap(r=>r[1]);let g=layout(notes,y);if(g.TB+60>PH-M){pages.push([]);y=M;g=layout(notes,y)}
-  const slack=row.reduce((v,r)=>v-min(r[1]),room),roots=notes.reduce((v,n)=>v+Math.sqrt(n.dur),0),k=Math.min(slack/roots,130);
+  const slack=row.reduce((v,r)=>v-min(r[1]),room),roots=heads(notes).reduce((v,n)=>v+Math.sqrt(n.dur),0),k=Math.min(slack/roots,130);
   const at=[];let x=HEAD+6,o='';const marks=[];
   for(const[num,b]of row){if(x>HEAD+6||num==1)o+=barline(g,x,num);else o+=`<text x="${x}" y="${g.TB+38}" font-size="14" fill="var(--soft)">bar ${num}</text>`;x+=18;
-   for(const n of b){if(n.from)x+=16;at.push([n.t,x]);x+=need(n)+Math.sqrt(n.dur)*k}
+   for(const n of heads(b)){x+=pre(n);at.push([n.t,x]);x+=need(n)+Math.sqrt(n.dur)*k}
    for(let c=1;c<S.beats_per_bar;c++)marks.push([S.bar_one+((num-1)*S.beats_per_bar+c)*BEAT,c+1])}
   const last=notes[notes.length-1];at.push([last.t+last.dur,x]);
   const X=t=>{let i=0;while(i<at.length-2&&at[i+1][0]<=t)i++;const[a,b]=[at[i],at[i+1]];return a[1]+(b[1]-a[1])*Math.max(0,Math.min(1,(t-a[0])/(b[0]-a[0])))};
@@ -225,8 +228,8 @@ const buildSheet=()=>{
  const T=(x,y,z,t,w,a)=>`<text x="${x}" y="${y}" font-size="${z}" font-weight="${w||400}" text-anchor="${a||'start'}" fill="var(--ink)">${esc(t)}</text>`;
  const col={ink:'#000000',line:'#8a8a8a',soft:'#444444',hot:'#c00d33',maybe:'#7a2fe0',deep:'#ffffff',bg:'#ffffff'};
  return pages.map((p,i)=>{let o=p.join('');
-  if(!i)o=T(0,M+26,34,S.title,800)+T(IN,M+16,16,S.artist,800,'end')+T(IN,M+38,14,S.version,400,'end')+T(0,M+52,15,`Tuning: ${S.tuning_name}.  Key: ${S.key}.  Tempo: ${S.bpm} BPM.`)
-   +T(0,M+76,13,'/ and \\: slide.  h: hammer-on.  p: pull-off.  T: tap.  Wave: vibrato.  Curved arrow: bend.  Dashed purple box: less sure.')+T(0,M+94,13,'The stems do not show the rhythm. The small numbers below the tab show the beats.')+o;
+  if(!i)o=T(0,M+26,34,S.title,800)+T(IN,M+16,16,S.artist,800,'end')+T(IN,M+38,14,S.version,400,'end')+T(0,M+52,15,`Tuning: ${S.tuning_name}.  Key: ${S.key}.  Tempo: ${Math.round(S.bpm)} BPM.`)
+   +T(0,M+76,13,'/ and \\: slide.  h: hammer-on.  p: pull-off.  T: tap.  ×: muted hit.  Wave: vibrato.  Curved arrow: bend.  Dashed purple box: less sure.')+T(0,M+94,13,'The stems do not show the rhythm. The small numbers below the tab show the beats.')+o;
   o+=T(IN/2,PH-26,13,`${S.title}, page ${i+1} of ${pages.length}`,400,'middle');
   return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${PW} ${PH}" width="${PW}" height="${PH}" font-family="Helvetica, Arial, sans-serif"><rect width="${PW}" height="${PH}" fill="#ffffff"/><g transform="translate(${M} 0)">${o.replace(/var\(--(\w+)\)/g,(m,c)=>col[c]).replace(/font-weight="\d00"/g,m=>m.includes('400')?'font-weight="normal"':'font-weight="bold"')}</g></svg>`})};
 
@@ -236,7 +239,8 @@ const pluck=(m)=>{const sr=ctx.sampleRate,f=440*2**((m-69)/12),N=sr/f,L=Math.flo
  for(let i=0;i<L;i++)d[i]=Math.random()*2-1;for(let i=L;i<len;i++)d[i]=.9985*.5*(d[i-L]+d[i-L+1<i?i-L+1:i-L]);
  return[b,f/(sr/(L-.5))]};
 const sound=(n,at,sp)=>{const[b,r]=cache[n.midi]??=pluck(n.midi),src=ctx.createBufferSource(),v=ctx.createGain(),p=src.playbackRate,d=n.dur/sp,k=x=>r*2**(x/12);
- src.buffer=b;const slide=n.from?n.from-n.f:0;p.setValueAtTime(k(slide),at);if(slide)p.linearRampToValueAtTime(r,at+Math.min(.12,d/3));
+ src.buffer=b;const slide=n.from!=null?n.from-n.f:0;if(mute(n)){v.gain.setValueAtTime(.2,at);v.gain.exponentialRampToValueAtTime(.001,at+.05);src.connect(v).connect(ctx.destination);src.start(at);src.stop(at+.06);nodes.push(src);return}
+ p.setValueAtTime(k(slide),at);if(slide)p.linearRampToValueAtTime(r,at+Math.min(.12,d/3));
  let top=0;if(n.bend){top=n.bend;p.setValueAtTime(r,at+.02);p.linearRampToValueAtTime(k(top),at+Math.min(.14/sp,d/3));if((n.hold||0)+.2<n.dur){const h=at+((n.hold||0)+.14)/sp;p.setValueAtTime(k(top),h);p.linearRampToValueAtTime(r,Math.min(h+(n.dur>2?1:.12)/sp,at+d))}}
  if(n.vib&&!(n.bend&&n.hold+.2<n.dur))for(let t=.3;t<d-.05;t+=.045)p.setValueAtTime(k(top+.35*Math.max(0,Math.sin(t*34))),at+t);
  const soft=n.tech&&n.tech!='T'?.3:.42;v.gain.setValueAtTime(soft,at);v.gain.setValueAtTime(soft,at+Math.max(.02,d-.02));v.gain.linearRampToValueAtTime(0,at+d+.03);
@@ -245,9 +249,9 @@ const tick1=(at,one)=>{const o=ctx.createOscillator(),v=ctx.createGain();o.frequ
 let on=[];
 const light=n=>{for(const e of on)e.setAttribute('fill',e.dataset.was);on=[];paint(+$('part').value,n);if(!n){$('now').textContent='';return}
  const set=(e,c)=>{if(!e)return;e.dataset.was=e.dataset.was||e.getAttribute('fill');e.setAttribute('fill',c);on.push(e)};
- for(const id of['n','s']){const e=$(id+i_(n));if(e){set(e.firstChild,'var(--hot)');set(e.lastChild,'var(--on)')}}
- set($('h'+i_(n))?.querySelector('.h'),'var(--hot)');
- $('now').textContent=`${S.sections[n.sec].name}: ${nm(n.midi)}${n.bend?' bent to '+nm(n.sounds):''}, string ${n.s}, fret ${n.f}`};
+ const now=mates(n);for(const a of now){for(const id of['n','s']){const e=$(id+i_(a));if(e){set(e.firstChild,'var(--hot)');set(e.lastChild,'var(--on)')}}
+  set($('h'+i_(a))?.querySelector('.h'),'var(--hot)')}
+ $('now').textContent=`${S.sections[n.sec].name}: `+(mute(n)?'muted strings':now.map(n=>`${nm(n.midi)}${n.bend?' bent to '+nm(n.sounds):''}, string ${n.s}, fret ${n.f}`).join('. '))};
 const box=$('score'),cue=$('cue');
 // Move the bar to a time in the song. The row follows, unless the person scrolled it in the last 3 seconds.
 const place=(t,follow)=>{const x=HW+xt(t);cue.style.transform=`translateX(${x}px)`;if(follow)box.scrollLeft=x-Math.max(HW+50,box.clientWidth*.3)};
@@ -308,7 +312,7 @@ const shape=ns=>{const a=ns[0][0],z=Math.max(...ns.map(n=>n[0]+n[1])),p=ns.map(n
 const list=()=>{const q=$('find').value.trim().toLowerCase(),hit=songs.filter(s=>[s.title,s.artist,s.version,s.key,s.tuning].join(' ').toLowerCase().includes(q));
  $('count').textContent=q?`${hit.length} of ${songs.length} songs`:songs.length==1?'1 song':`${songs.length} songs, newest first`;
  $('find').hidden=songs.length<5;
- $('list').innerHTML=hit.map(s=>`<li><a href="#${esc(s.slug)}"><div><h2>${esc(s.title)}</h2><p>${esc(s.artist)}. ${esc(s.version)}.${s.shape?'':' The tab is not ready. Open the song for the tutorial and the tone.'}</p><div class="facts">${[['Key',s.key],['Tuning',s.tuning],['Tempo',s.bpm&&s.bpm+' BPM'],['Level',s.level]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div></div>${s.shape?shape(s.shape):''}</a></li>`).join('')};
+ $('list').innerHTML=hit.map(s=>`<li><a href="#${esc(s.slug)}"><div><h2>${esc(s.title)}</h2><p>${esc(s.artist)}. ${esc(s.version)}.${s.shape?'':' The tab is not ready. Open the song for the tutorial and the tone.'}</p><div class="facts">${[['Key',s.key],['Tuning',s.tuning],['Tempo',s.bpm&&Math.round(s.bpm)+' BPM'],['Level',s.level]].filter(f=>f[1]).map(f=>`<div>${f[0]}<b>${esc(f[1])}</b></div>`).join('')}</div></div>${s.shape?shape(s.shape):''}</a></li>`).join('')};
 // The part after # in the address names the song.
 const route=async()=>{const me=++turn;halt();halt=()=>{};
  try{songs??=await get('songs.json')}catch(e){console.error(e);$('count').textContent='The song list did not load. Reload the page to try again.';return}
