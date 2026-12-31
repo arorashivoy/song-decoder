@@ -1,17 +1,3256 @@
-# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Sultans of Swing
 artist: Dire Straits
-version: First solo, then last solo
-key: D minor
-bpm: 148
-level: About Grade 7 to 8
+version: Studio version, lead guitar for the full song, as played by Mr. Tabs
+url: https://www.youtube.com/watch?v=H7N2nvBdZ4g
 added: 2026-12-31
+level: "About Grade 7 to 8"
+tuning: [E4, B3, G3, D3, A2, E2]
 tuning_name: Standard (E A D G B E)
+key: D minor
+bpm: 148.00
+bar_one: 0.028
+beats_per_bar: 4
+chords:
+  - "Verse: Dm, C, Bb, A, then F and C, then Bb, Dm, Bb, C"
+  - "Riff: Dm, C, Bb, C"
 tutorial:
   title: "Sultans of Swing, First Solo Guitar Lesson"
   by: Marty Music
   url: https://www.youtube.com/watch?v=Q5sxWOPvLgo
   why: "It teaches only the first solo, in 21 minutes. The same channel has a lesson for the last solo."
+
+# The numbers come from the tab in the video, and the times come from its cursor. The cursor agrees with the recording.
+sections:
+  - name: Intro
+    bars: 1 to 9
+    position: Frets 5 to 10
+    how: "Play the D minor chord at frets 5 to 7 with the thumb on the A string and two fingers on the thin strings. Hit the muted notes on beats 2 and 4. Then play the short melody and let the vibrato notes sing."
+    notes:
+      - {t: 1.65, s: 3, f: 7, sure: high}
+      - {t: 1.65, s: 4, f: 7, sure: high}
+      - {t: 1.65, s: 5, f: 5, sure: high}
+      - {t: 1.85, s: 3, f: 7, sure: high}
+      - {t: 1.85, s: 4, f: 7, sure: high}
+      - {t: 1.85, s: 5, f: 5, sure: high}
+      - {t: 1.95, s: 2, f: 6, sure: high}
+      - {t: 1.95, s: 3, f: 7, sure: high}
+      - {t: 1.95, s: 4, f: 7, sure: high}
+      - {t: 2.06, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 2.06, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 2.06, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 2.26, s: 2, f: 6, sure: high}
+      - {t: 2.26, s: 3, f: 7, sure: high}
+      - {t: 2.26, s: 4, f: 7, sure: high}
+      - {t: 2.46, s: 3, f: 7, sure: high}
+      - {t: 2.46, s: 4, f: 7, sure: high}
+      - {t: 2.46, s: 5, f: 5, sure: high}
+      - {t: 2.66, s: 2, f: 6, sure: high}
+      - {t: 2.66, s: 3, f: 7, sure: high}
+      - {t: 2.66, s: 4, f: 7, sure: high}
+      - {t: 2.87, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 2.87, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 2.87, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 3.07, s: 2, f: 6, sure: high}
+      - {t: 3.07, s: 3, f: 7, sure: high}
+      - {t: 3.07, s: 4, f: 7, sure: high}
+      - {t: 3.27, s: 3, f: 7, sure: high}
+      - {t: 3.27, s: 4, f: 7, sure: high}
+      - {t: 3.27, s: 5, f: 5, sure: high}
+      - {t: 3.47, s: 3, f: 7, sure: high}
+      - {t: 3.47, s: 4, f: 7, sure: high}
+      - {t: 3.47, s: 5, f: 5, sure: high}
+      - {t: 3.58, s: 2, f: 6, sure: high}
+      - {t: 3.58, s: 3, f: 7, sure: high}
+      - {t: 3.58, s: 4, f: 7, sure: high}
+      - {t: 3.68, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 3.68, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 3.68, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 3.88, s: 3, f: 0, sure: high}
+      - {t: 4.08, s: 3, f: 5, sure: high}
+      - {t: 4.08, s: 4, f: 5, sure: high}
+      - {t: 4.28, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 4.49, s: 3, f: 5, sure: high}
+      - {t: 4.49, s: 4, f: 5, sure: high}
+      - {t: 4.69, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 4.83, s: 3, f: 5, sure: high}
+      - {t: 4.83, s: 4, f: 5, sure: high}
+      - {t: 5.1, s: 3, f: 7, sure: high, tech: "h"}
+      - {t: 5.1, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 5.5, s: 2, f: 6, sure: high}
+      - {t: 5.5, s: 3, f: 7, sure: high}
+      - {t: 5.5, s: 4, f: 7, sure: high}
+      - {t: 5.7, s: 3, f: 7, sure: high}
+      - {t: 5.7, s: 4, f: 7, sure: high}
+      - {t: 5.7, s: 5, f: 5, sure: high}
+      - {t: 5.91, s: 2, f: 6, sure: high}
+      - {t: 5.91, s: 3, f: 7, sure: high}
+      - {t: 5.91, s: 4, f: 7, sure: high}
+      - {t: 6.11, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 6.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 6.11, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 6.31, s: 2, f: 6, sure: high}
+      - {t: 6.31, s: 3, f: 7, sure: high}
+      - {t: 6.31, s: 4, f: 7, sure: high}
+      - {t: 6.51, s: 2, f: 6, sure: high}
+      - {t: 6.51, s: 3, f: 7, sure: high}
+      - {t: 6.51, s: 4, f: 7, sure: high}
+      - {t: 6.51, s: 5, f: 5, sure: high}
+      - {t: 6.72, s: 3, f: 7, sure: high}
+      - {t: 6.72, s: 4, f: 7, sure: high}
+      - {t: 6.72, s: 5, f: 5, sure: high}
+      - {t: 6.82, s: 2, f: 6, sure: high}
+      - {t: 6.82, s: 3, f: 7, sure: high}
+      - {t: 6.82, s: 4, f: 7, sure: high}
+      - {t: 6.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 6.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 6.92, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 7.12, s: 3, f: 7, sure: high}
+      - {t: 7.53, s: 4, f: 5, sure: high}
+      - {t: 7.73, s: 4, f: 7, sure: high, tech: "/"}
+      - {t: 7.93, s: 3, f: 7, sure: high, vib: true}
+      - {t: 9.15, s: 4, f: 7, sure: high}
+      - {t: 9.35, s: 3, f: 10, sure: high}
+      - {t: 9.55, s: 3, f: 7, sure: high, vib: true}
+      - {t: 10.37, s: 3, f: 7, sure: high}
+      - {t: 10.47, s: 2, f: 6, sure: high}
+      - {t: 10.57, s: 1, f: 5, sure: high}
+      - {t: 10.77, s: 1, f: 8, sure: high}
+      - {t: 11.18, s: 1, f: 5, sure: high}
+      - {t: 11.38, s: 2, f: 6, sure: high, vib: true}
+      - {t: 11.99, s: 2, f: 6, sure: high}
+      - {t: 12.19, s: 2, f: 5, sure: high}
+      - {t: 12.39, s: 2, f: 6, sure: high}
+      - {t: 12.6, s: 2, f: 5, sure: high}
+      - {t: 12.8, s: 3, f: 7, sure: high, vib: true}
+      - {t: 13.61, s: 3, f: 5, sure: high}
+      - {t: 13.81, s: 3, f: 7, sure: high, tech: "h"}
+      - {t: 14.01, s: 4, f: 7, sure: high}
+  - name: Verse 1
+    bars: 10 to 27
+    position: Frets 0 to 11
+    how: "Move the same small shape through D minor, C, B flat and A. Keep the muted hit on beats 2 and 4 like a snare drum. Fill the gap after the A chord with the notes at frets 10 and 11."
+    notes:
+      - {t: 14.62, s: 3, f: 7, sure: high}
+      - {t: 14.62, s: 4, f: 7, sure: high}
+      - {t: 14.62, s: 5, f: 5, sure: high}
+      - {t: 14.83, s: 2, f: 6, sure: high}
+      - {t: 14.83, s: 3, f: 7, sure: high}
+      - {t: 14.83, s: 4, f: 7, sure: high}
+      - {t: 15.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 15.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 15.03, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 15.23, s: 2, f: 6, sure: high}
+      - {t: 15.23, s: 3, f: 7, sure: high}
+      - {t: 15.23, s: 4, f: 7, sure: high}
+      - {t: 15.43, s: 3, f: 7, sure: high}
+      - {t: 15.43, s: 4, f: 7, sure: high}
+      - {t: 15.43, s: 5, f: 5, sure: high}
+      - {t: 15.64, s: 2, f: 6, sure: high}
+      - {t: 15.64, s: 3, f: 7, sure: high}
+      - {t: 15.64, s: 4, f: 7, sure: high}
+      - {t: 15.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 15.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 15.84, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 16.04, s: 2, f: 5, sure: high}
+      - {t: 16.04, s: 3, f: 5, sure: high}
+      - {t: 16.04, s: 4, f: 5, sure: high}
+      - {t: 16.24, s: 3, f: 5, sure: high}
+      - {t: 16.24, s: 4, f: 5, sure: high}
+      - {t: 16.24, s: 5, f: 3, sure: high}
+      - {t: 16.45, s: 2, f: 5, sure: high}
+      - {t: 16.45, s: 3, f: 5, sure: high}
+      - {t: 16.45, s: 4, f: 5, sure: high}
+      - {t: 16.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 16.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 16.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 16.85, s: 2, f: 3, sure: high}
+      - {t: 16.85, s: 3, f: 3, sure: high}
+      - {t: 16.85, s: 4, f: 3, sure: high}
+      - {t: 17.05, s: 3, f: 3, sure: high}
+      - {t: 17.05, s: 4, f: 3, sure: high}
+      - {t: 17.05, s: 5, f: 1, sure: high}
+      - {t: 17.26, s: 2, f: 3, sure: high}
+      - {t: 17.26, s: 3, f: 3, sure: high}
+      - {t: 17.26, s: 4, f: 3, sure: high}
+      - {t: 17.46, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 17.46, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 17.46, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 17.66, s: 2, f: 2, sure: high}
+      - {t: 17.66, s: 3, f: 2, sure: high}
+      - {t: 17.66, s: 4, f: 2, sure: high}
+      - {t: 17.87, s: 3, f: 2, sure: high}
+      - {t: 17.87, s: 4, f: 2, sure: high}
+      - {t: 17.87, s: 5, f: 0, sure: high}
+      - {t: 18.07, s: 2, f: 2, sure: high}
+      - {t: 18.07, s: 3, f: 2, sure: high}
+      - {t: 18.07, s: 4, f: 2, sure: high}
+      - {t: 18.27, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 18.27, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 18.27, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 18.47, s: 2, f: 2, sure: high}
+      - {t: 18.47, s: 3, f: 2, sure: high}
+      - {t: 18.47, s: 4, f: 2, sure: high}
+      - {t: 18.68, s: 3, f: 2, sure: high}
+      - {t: 18.68, s: 4, f: 2, sure: high}
+      - {t: 18.68, s: 5, f: 0, sure: high}
+      - {t: 18.88, s: 2, f: 2, sure: high}
+      - {t: 18.88, s: 3, f: 2, sure: high}
+      - {t: 18.88, s: 4, f: 2, sure: high}
+      - {t: 19.08, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 19.08, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 19.08, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 19.28, s: 3, f: 4, sure: high, bend: 2, hold: 0.7}
+      - {t: 21.11, s: 3, f: 7, sure: high}
+      - {t: 21.11, s: 4, f: 7, sure: high}
+      - {t: 21.11, s: 5, f: 5, sure: high}
+      - {t: 21.31, s: 2, f: 6, sure: high}
+      - {t: 21.31, s: 3, f: 7, sure: high}
+      - {t: 21.31, s: 4, f: 7, sure: high}
+      - {t: 21.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 21.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 21.51, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 21.72, s: 2, f: 6, sure: high}
+      - {t: 21.72, s: 3, f: 7, sure: high}
+      - {t: 21.72, s: 4, f: 7, sure: high}
+      - {t: 21.92, s: 3, f: 7, sure: high}
+      - {t: 21.92, s: 4, f: 7, sure: high}
+      - {t: 21.92, s: 5, f: 5, sure: high}
+      - {t: 22.12, s: 2, f: 6, sure: high}
+      - {t: 22.12, s: 3, f: 7, sure: high}
+      - {t: 22.12, s: 4, f: 7, sure: high}
+      - {t: 22.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 22.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 22.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 22.53, s: 2, f: 5, sure: high}
+      - {t: 22.53, s: 3, f: 5, sure: high}
+      - {t: 22.53, s: 4, f: 5, sure: high}
+      - {t: 22.73, s: 3, f: 5, sure: high}
+      - {t: 22.73, s: 4, f: 5, sure: high}
+      - {t: 22.73, s: 5, f: 3, sure: high}
+      - {t: 22.93, s: 2, f: 5, sure: high}
+      - {t: 22.93, s: 3, f: 5, sure: high}
+      - {t: 22.93, s: 4, f: 5, sure: high}
+      - {t: 23.14, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 23.14, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 23.14, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 23.34, s: 2, f: 3, sure: high}
+      - {t: 23.34, s: 3, f: 3, sure: high}
+      - {t: 23.34, s: 4, f: 3, sure: high}
+      - {t: 23.54, s: 3, f: 3, sure: high}
+      - {t: 23.54, s: 4, f: 3, sure: high}
+      - {t: 23.54, s: 5, f: 1, sure: high}
+      - {t: 23.74, s: 2, f: 3, sure: high}
+      - {t: 23.74, s: 3, f: 3, sure: high}
+      - {t: 23.74, s: 4, f: 3, sure: high}
+      - {t: 23.95, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 23.95, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 23.95, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 24.15, s: 2, f: 2, sure: high}
+      - {t: 24.15, s: 3, f: 2, sure: high}
+      - {t: 24.15, s: 4, f: 2, sure: high}
+      - {t: 24.35, s: 3, f: 2, sure: high}
+      - {t: 24.35, s: 4, f: 2, sure: high}
+      - {t: 24.35, s: 5, f: 0, sure: high}
+      - {t: 24.55, s: 2, f: 2, sure: high}
+      - {t: 24.55, s: 3, f: 2, sure: high}
+      - {t: 24.55, s: 4, f: 2, sure: high}
+      - {t: 24.76, s: 4, f: 4, sure: high}
+      - {t: 25.16, s: 4, f: 11, sure: high, tech: "/"}
+      - {t: 25.43, s: 2, f: 10, sure: high}
+      - {t: 25.43, s: 4, f: 11, sure: high}
+      - {t: 25.77, s: 4, f: 11, sure: high}
+      - {t: 25.97, s: 2, f: 10, sure: high}
+      - {t: 26.38, s: 2, f: 11, sure: high, tech: "h"}
+      - {t: 26.58, s: 2, f: 10, sure: high}
+      - {t: 26.99, s: 2, f: 10, sure: high}
+      - {t: 26.99, s: 4, f: 11, sure: high}
+      - {t: 27.19, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 27.19, s: 4, f: 9, sure: high, tech: "\\"}
+      - {t: 27.39, s: 2, f: 6, sure: high}
+      - {t: 27.39, s: 3, f: 5, sure: high}
+      - {t: 27.39, s: 4, f: 7, sure: high}
+      - {t: 27.49, s: 2, f: 6, sure: high}
+      - {t: 27.49, s: 3, f: 5, sure: high}
+      - {t: 27.49, s: 4, f: 7, sure: high}
+      - {t: 27.6, s: 2, f: 6, sure: high}
+      - {t: 27.6, s: 3, f: 5, sure: high}
+      - {t: 27.6, s: 4, f: 7, sure: high}
+      - {t: 27.6, s: 5, f: 8, sure: high}
+      - {t: 28.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 28.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 28.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 28.2, s: 2, f: 6, sure: high}
+      - {t: 28.2, s: 3, f: 5, sure: high}
+      - {t: 28.2, s: 4, f: 7, sure: high}
+      - {t: 28.41, s: 2, f: 6, sure: high}
+      - {t: 28.41, s: 3, f: 5, sure: high}
+      - {t: 28.41, s: 4, f: 7, sure: high}
+      - {t: 28.41, s: 5, f: 8, sure: high}
+      - {t: 28.61, s: 2, f: 6, sure: high}
+      - {t: 28.61, s: 3, f: 5, sure: high}
+      - {t: 28.61, s: 4, f: 7, sure: high}
+      - {t: 28.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 28.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 28.81, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 29.01, s: 2, f: 6, sure: high}
+      - {t: 29.01, s: 3, f: 5, sure: high}
+      - {t: 29.01, s: 4, f: 7, sure: high}
+      - {t: 29.22, s: 3, f: 5, sure: high}
+      - {t: 29.22, s: 4, f: 7, sure: high}
+      - {t: 29.22, s: 5, f: 8, sure: high}
+      - {t: 29.42, s: 2, f: 6, sure: high}
+      - {t: 29.42, s: 3, f: 5, sure: high}
+      - {t: 29.42, s: 4, f: 7, sure: high}
+      - {t: 29.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 29.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 29.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 29.82, s: 2, f: 6, sure: high}
+      - {t: 29.82, s: 3, f: 5, sure: high}
+      - {t: 29.82, s: 4, f: 7, sure: high}
+      - {t: 30.03, s: 3, f: 5, sure: high}
+      - {t: 30.03, s: 4, f: 7, sure: high}
+      - {t: 30.03, s: 5, f: 8, sure: high}
+      - {t: 30.13, s: 2, f: 8, sure: high}
+      - {t: 30.23, s: 2, f: 6, sure: high}
+      - {t: 30.23, s: 3, f: 5, sure: high}
+      - {t: 30.23, s: 4, f: 7, sure: high}
+      - {t: 30.23, s: 5, f: 8, sure: high}
+      - {t: 30.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 30.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 30.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 30.64, s: 2, f: 5, sure: high}
+      - {t: 30.64, s: 3, f: 5, sure: high}
+      - {t: 30.64, s: 4, f: 5, sure: high}
+      - {t: 30.84, s: 3, f: 5, sure: high}
+      - {t: 30.84, s: 4, f: 5, sure: high}
+      - {t: 30.84, s: 5, f: 7, sure: high}
+      - {t: 31.04, s: 2, f: 5, sure: high}
+      - {t: 31.04, s: 3, f: 5, sure: high}
+      - {t: 31.04, s: 4, f: 5, sure: high}
+      - {t: 31.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 31.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 31.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 31.45, s: 5, f: 7, sure: high}
+      - {t: 31.65, s: 2, f: 5, sure: high}
+      - {t: 31.65, s: 3, f: 5, sure: high}
+      - {t: 31.65, s: 4, f: 5, sure: high}
+      - {t: 31.85, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 32.05, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 32.26, s: 2, f: 5, sure: high}
+      - {t: 32.26, s: 3, f: 5, sure: high}
+      - {t: 32.26, s: 4, f: 5, sure: high}
+      - {t: 32.46, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 32.66, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 32.87, s: 2, f: 6, sure: high}
+      - {t: 32.87, s: 3, f: 5, sure: high}
+      - {t: 32.87, s: 4, f: 7, sure: high}
+      - {t: 33.07, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 33.27, s: 2, f: 6, sure: high}
+      - {t: 33.27, s: 3, f: 5, sure: high}
+      - {t: 33.27, s: 4, f: 7, sure: high}
+      - {t: 33.47, s: 2, f: 5, sure: high}
+      - {t: 33.47, s: 3, f: 5, sure: high}
+      - {t: 33.47, s: 4, f: 5, sure: high}
+      - {t: 33.68, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 33.88, s: 2, f: 3, sure: high}
+      - {t: 33.88, s: 3, f: 3, sure: high}
+      - {t: 33.88, s: 4, f: 3, sure: high}
+      - {t: 34.49, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 34.49, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 34.49, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 34.69, s: 2, f: 3, sure: high}
+      - {t: 34.69, s: 3, f: 3, sure: high}
+      - {t: 34.69, s: 4, f: 3, sure: high}
+      - {t: 34.89, s: 3, f: 3, sure: high}
+      - {t: 34.89, s: 4, f: 3, sure: high}
+      - {t: 34.89, s: 5, f: 5, sure: high}
+      - {t: 34.89, s: 6, f: 6, sure: high}
+      - {t: 35.1, s: 2, f: 3, sure: high}
+      - {t: 35.1, s: 3, f: 3, sure: high}
+      - {t: 35.1, s: 4, f: 3, sure: high}
+      - {t: 35.1, s: 5, f: 5, sure: high}
+      - {t: 35.1, s: 6, f: 6, sure: high}
+      - {t: 35.3, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 35.3, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 35.3, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 35.5, s: 2, f: 3, sure: high}
+      - {t: 35.5, s: 3, f: 3, sure: high}
+      - {t: 35.5, s: 4, f: 3, sure: high}
+      - {t: 35.7, s: 3, f: 3, sure: high}
+      - {t: 35.7, s: 4, f: 3, sure: high}
+      - {t: 35.7, s: 5, f: 5, sure: high}
+      - {t: 35.7, s: 6, f: 6, sure: high}
+      - {t: 35.91, s: 2, f: 3, sure: high}
+      - {t: 35.91, s: 3, f: 3, sure: high}
+      - {t: 35.91, s: 4, f: 3, sure: high}
+      - {t: 36.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 36.11, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 36.11, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 36.31, s: 2, f: 3, sure: high}
+      - {t: 36.31, s: 3, f: 3, sure: high}
+      - {t: 36.31, s: 4, f: 3, sure: high}
+      - {t: 36.51, s: 3, f: 3, sure: high}
+      - {t: 36.51, s: 4, f: 3, sure: high}
+      - {t: 36.51, s: 5, f: 5, sure: high}
+      - {t: 36.51, s: 6, f: 6, sure: high}
+      - {t: 36.72, s: 2, f: 3, sure: high}
+      - {t: 36.72, s: 3, f: 3, sure: high}
+      - {t: 36.72, s: 4, f: 3, sure: high}
+      - {t: 36.92, s: 4, f: 3, sure: high}
+      - {t: 37.32, s: 3, f: 7, sure: high}
+      - {t: 37.32, s: 4, f: 7, sure: high}
+      - {t: 37.32, s: 5, f: 5, sure: high}
+      - {t: 37.53, s: 2, f: 6, sure: high}
+      - {t: 37.53, s: 3, f: 7, sure: high}
+      - {t: 37.53, s: 4, f: 7, sure: high}
+      - {t: 37.73, s: 4, f: 5, sure: high}
+      - {t: 37.93, s: 4, f: 7, sure: high, tech: "/"}
+      - {t: 38.14, s: 3, f: 7, sure: high}
+      - {t: 38.34, s: 4, f: 7, sure: high}
+      - {t: 38.54, s: 3, f: 10, sure: high}
+      - {t: 38.74, s: 3, f: 7, sure: high, vib: true}
+      - {t: 39.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 39.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 39.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 39.55, s: 2, f: 3, sure: high}
+      - {t: 39.55, s: 3, f: 3, sure: high}
+      - {t: 39.55, s: 4, f: 3, sure: high}
+      - {t: 39.76, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 39.76, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 39.76, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 39.96, s: 2, f: 6, sure: high}
+      - {t: 39.96, s: 3, f: 3, sure: high}
+      - {t: 39.96, s: 4, f: 3, sure: high}
+      - {t: 40.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 40.16, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 40.16, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 40.26, s: 2, f: 3, sure: high}
+      - {t: 40.26, s: 3, f: 3, sure: high}
+      - {t: 40.26, s: 4, f: 3, sure: high}
+      - {t: 40.57, s: 2, f: 3, sure: high}
+      - {t: 40.57, s: 3, f: 3, sure: high}
+      - {t: 40.57, s: 4, f: 3, sure: high}
+      - {t: 40.77, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 40.77, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 40.77, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 40.97, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 40.97, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 40.97, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 41.18, s: 2, f: 5, sure: high}
+      - {t: 41.18, s: 3, f: 5, sure: high}
+      - {t: 41.18, s: 4, f: 5, sure: high}
+      - {t: 41.38, s: 3, f: 5, sure: high}
+      - {t: 41.38, s: 4, f: 5, sure: high}
+      - {t: 41.38, s: 5, f: 7, sure: high}
+      - {t: 41.38, s: 6, f: 8, sure: high}
+      - {t: 41.58, s: 2, f: 5, sure: high}
+      - {t: 41.58, s: 3, f: 5, sure: high}
+      - {t: 41.58, s: 4, f: 5, sure: high}
+      - {t: 41.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 41.78, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 41.78, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 42.19, s: 5, f: 7, sure: high}
+      - {t: 42.39, s: 4, f: 5, sure: high}
+      - {t: 42.59, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 42.8, s: 3, f: 5, sure: high}
+      - {t: 43.2, s: 3, f: 5, sure: high}
+      - {t: 43.41, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 43.41, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 43.41, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 43.61, s: 3, f: 0, sure: high}
+  - name: Verse 2
+    bars: 28 to 47
+    position: Frets 0 to 11
+    how: "Play verse 1 again with new fills. In the F and C part, slide the three-string shape from fret 3 to fret 5."
+    notes:
+      - {t: 43.81, s: 3, f: 7, sure: high}
+      - {t: 43.81, s: 4, f: 7, sure: high}
+      - {t: 43.81, s: 5, f: 5, sure: high}
+      - {t: 44.01, s: 2, f: 6, sure: high}
+      - {t: 44.01, s: 3, f: 7, sure: high}
+      - {t: 44.01, s: 4, f: 7, sure: high}
+      - {t: 44.22, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 44.22, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 44.22, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 44.42, s: 2, f: 6, sure: high}
+      - {t: 44.42, s: 3, f: 7, sure: high}
+      - {t: 44.42, s: 4, f: 7, sure: high}
+      - {t: 44.62, s: 3, f: 7, sure: high}
+      - {t: 44.62, s: 4, f: 7, sure: high}
+      - {t: 44.62, s: 5, f: 5, sure: high}
+      - {t: 44.82, s: 2, f: 6, sure: high}
+      - {t: 44.82, s: 3, f: 7, sure: high}
+      - {t: 44.82, s: 4, f: 7, sure: high}
+      - {t: 45.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 45.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 45.03, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 45.23, s: 2, f: 5, sure: high}
+      - {t: 45.23, s: 3, f: 5, sure: high}
+      - {t: 45.23, s: 4, f: 5, sure: high}
+      - {t: 45.43, s: 3, f: 5, sure: high}
+      - {t: 45.43, s: 4, f: 5, sure: high}
+      - {t: 45.43, s: 5, f: 3, sure: high}
+      - {t: 45.64, s: 2, f: 5, sure: high}
+      - {t: 45.64, s: 3, f: 5, sure: high}
+      - {t: 45.64, s: 4, f: 5, sure: high}
+      - {t: 45.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 45.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 45.84, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 46.04, s: 2, f: 3, sure: high}
+      - {t: 46.04, s: 3, f: 3, sure: high}
+      - {t: 46.04, s: 4, f: 3, sure: high}
+      - {t: 46.24, s: 3, f: 3, sure: high}
+      - {t: 46.24, s: 4, f: 3, sure: high}
+      - {t: 46.24, s: 5, f: 1, sure: high}
+      - {t: 46.45, s: 2, f: 3, sure: high}
+      - {t: 46.45, s: 3, f: 3, sure: high}
+      - {t: 46.45, s: 4, f: 3, sure: high}
+      - {t: 46.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 46.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 46.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 46.85, s: 2, f: 2, sure: high}
+      - {t: 46.85, s: 3, f: 2, sure: high}
+      - {t: 46.85, s: 4, f: 2, sure: high}
+      - {t: 47.05, s: 2, f: 2, sure: high}
+      - {t: 47.05, s: 3, f: 2, sure: high}
+      - {t: 47.05, s: 4, f: 2, sure: high}
+      - {t: 47.05, s: 5, f: 0, sure: high}
+      - {t: 47.46, s: 4, f: 2, sure: high}
+      - {t: 47.66, s: 4, f: 11, sure: high, tech: "/"}
+      - {t: 47.87, s: 2, f: 10, sure: high}
+      - {t: 48.07, s: 4, f: 11, sure: high}
+      - {t: 48.27, s: 2, f: 10, sure: high}
+      - {t: 48.47, s: 4, f: 11, sure: high}
+      - {t: 48.68, s: 2, f: 10, sure: high}
+      - {t: 48.68, s: 4, f: 11, sure: high}
+      - {t: 48.88, s: 2, f: 11, sure: high}
+      - {t: 48.88, s: 4, f: 11, sure: high}
+      - {t: 49.28, s: 4, f: 11, sure: high}
+      - {t: 49.49, s: 2, f: 10, sure: high}
+      - {t: 49.69, s: 4, f: 9, sure: high}
+      - {t: 49.89, s: 2, f: 8, sure: high}
+      - {t: 50.09, s: 4, f: 7, sure: high}
+      - {t: 50.3, s: 2, f: 6, sure: high}
+      - {t: 50.7, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 50.7, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 50.7, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 50.91, s: 2, f: 6, sure: high}
+      - {t: 50.91, s: 3, f: 7, sure: high}
+      - {t: 50.91, s: 4, f: 7, sure: high}
+      - {t: 51.11, s: 3, f: 7, sure: high}
+      - {t: 51.11, s: 4, f: 7, sure: high}
+      - {t: 51.11, s: 5, f: 5, sure: high}
+      - {t: 51.31, s: 2, f: 6, sure: high}
+      - {t: 51.31, s: 3, f: 7, sure: high}
+      - {t: 51.31, s: 4, f: 7, sure: high}
+      - {t: 51.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 51.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 51.51, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 51.72, s: 2, f: 5, sure: high}
+      - {t: 51.72, s: 3, f: 5, sure: high}
+      - {t: 51.72, s: 4, f: 5, sure: high}
+      - {t: 51.92, s: 3, f: 5, sure: high}
+      - {t: 51.92, s: 4, f: 5, sure: high}
+      - {t: 51.92, s: 5, f: 3, sure: high}
+      - {t: 52.12, s: 2, f: 5, sure: high}
+      - {t: 52.12, s: 3, f: 5, sure: high}
+      - {t: 52.12, s: 4, f: 5, sure: high}
+      - {t: 52.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 52.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 52.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 52.53, s: 2, f: 3, sure: high}
+      - {t: 52.53, s: 3, f: 3, sure: high}
+      - {t: 52.53, s: 4, f: 3, sure: high}
+      - {t: 52.73, s: 3, f: 3, sure: high}
+      - {t: 52.73, s: 4, f: 3, sure: high}
+      - {t: 52.73, s: 5, f: 1, sure: high}
+      - {t: 52.93, s: 2, f: 3, sure: high}
+      - {t: 52.93, s: 3, f: 3, sure: high}
+      - {t: 52.93, s: 4, f: 3, sure: high}
+      - {t: 53.14, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 53.14, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 53.14, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 53.34, s: 2, f: 2, sure: high}
+      - {t: 53.34, s: 3, f: 2, sure: high}
+      - {t: 53.34, s: 4, f: 2, sure: high}
+      - {t: 53.54, s: 2, f: 2, sure: high}
+      - {t: 53.54, s: 3, f: 2, sure: high}
+      - {t: 53.54, s: 4, f: 2, sure: high}
+      - {t: 53.54, s: 5, f: 0, sure: high}
+      - {t: 53.95, s: 4, f: 7, sure: high, tech: "/", from: 2}
+      - {t: 54.35, s: 1, f: 10, sure: high}
+      - {t: 54.55, s: 1, f: 9, sure: high, tech: "p"}
+      - {t: 54.76, s: 2, f: 10, sure: high}
+      - {t: 54.96, s: 3, f: 9, sure: high}
+      - {t: 55.16, s: 3, f: 7, sure: high, tech: "\\"}
+      - {t: 55.37, s: 3, f: 6, sure: high}
+      - {t: 55.57, s: 4, f: 7, sure: high}
+      - {t: 55.77, s: 4, f: 5, sure: high}
+      - {t: 55.97, s: 4, f: 4, sure: high, tech: "\\"}
+      - {t: 56.18, s: 5, f: 7, sure: high}
+      - {t: 56.38, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 56.38, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 56.38, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 56.58, s: 2, f: 6, sure: high}
+      - {t: 56.58, s: 3, f: 5, sure: high}
+      - {t: 56.58, s: 4, f: 7, sure: high}
+      - {t: 56.65, s: 2, f: 6, sure: high}
+      - {t: 56.65, s: 3, f: 5, sure: high}
+      - {t: 56.65, s: 4, f: 7, sure: high}
+      - {t: 56.78, s: 2, f: 6, sure: high}
+      - {t: 56.78, s: 3, f: 5, sure: high}
+      - {t: 56.78, s: 4, f: 7, sure: high}
+      - {t: 56.78, s: 5, f: 8, sure: high}
+      - {t: 57.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 57.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 57.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 57.39, s: 2, f: 6, sure: high}
+      - {t: 57.39, s: 3, f: 5, sure: high}
+      - {t: 57.39, s: 4, f: 7, sure: high}
+      - {t: 57.59, s: 3, f: 5, sure: high}
+      - {t: 57.59, s: 4, f: 7, sure: high}
+      - {t: 57.59, s: 5, f: 8, sure: high}
+      - {t: 57.8, s: 2, f: 6, sure: high}
+      - {t: 57.8, s: 3, f: 5, sure: high}
+      - {t: 57.8, s: 4, f: 7, sure: high}
+      - {t: 58.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 58.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 58.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 58.2, s: 2, f: 6, sure: high}
+      - {t: 58.2, s: 3, f: 5, sure: high}
+      - {t: 58.2, s: 4, f: 7, sure: high}
+      - {t: 58.41, s: 3, f: 5, sure: high}
+      - {t: 58.41, s: 4, f: 7, sure: high}
+      - {t: 58.41, s: 5, f: 8, sure: high}
+      - {t: 58.61, s: 2, f: 6, sure: high}
+      - {t: 58.61, s: 3, f: 5, sure: high}
+      - {t: 58.61, s: 4, f: 7, sure: high}
+      - {t: 58.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 58.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 58.81, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 59.01, s: 2, f: 6, sure: high}
+      - {t: 59.01, s: 3, f: 5, sure: high}
+      - {t: 59.01, s: 4, f: 7, sure: high}
+      - {t: 59.22, s: 3, f: 5, sure: high}
+      - {t: 59.22, s: 4, f: 7, sure: high}
+      - {t: 59.22, s: 5, f: 8, sure: high}
+      - {t: 59.42, s: 2, f: 6, sure: high}
+      - {t: 59.42, s: 3, f: 5, sure: high}
+      - {t: 59.42, s: 4, f: 7, sure: high}
+      - {t: 59.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 59.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 59.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 59.82, s: 2, f: 5, sure: high}
+      - {t: 59.82, s: 3, f: 5, sure: high}
+      - {t: 59.82, s: 4, f: 5, sure: high}
+      - {t: 60.03, s: 3, f: 5, sure: high}
+      - {t: 60.03, s: 4, f: 5, sure: high}
+      - {t: 60.03, s: 5, f: 7, sure: high}
+      - {t: 60.23, s: 2, f: 5, sure: high}
+      - {t: 60.23, s: 3, f: 5, sure: high}
+      - {t: 60.23, s: 4, f: 5, sure: high}
+      - {t: 60.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 60.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 60.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 60.84, s: 2, f: 5, sure: high}
+      - {t: 60.84, s: 3, f: 5, sure: high}
+      - {t: 60.84, s: 4, f: 5, sure: high}
+      - {t: 61.04, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 61.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 61.45, s: 2, f: 5, sure: high}
+      - {t: 61.45, s: 3, f: 5, sure: high}
+      - {t: 61.45, s: 4, f: 5, sure: high}
+      - {t: 61.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 61.85, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 62.05, s: 2, f: 6, sure: high}
+      - {t: 62.05, s: 3, f: 5, sure: high}
+      - {t: 62.05, s: 4, f: 7, sure: high}
+      - {t: 62.26, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 62.46, s: 2, f: 6, sure: high}
+      - {t: 62.46, s: 3, f: 5, sure: high}
+      - {t: 62.46, s: 4, f: 7, sure: high}
+      - {t: 62.66, s: 2, f: 5, sure: high}
+      - {t: 62.66, s: 3, f: 5, sure: high}
+      - {t: 62.66, s: 4, f: 5, sure: high}
+      - {t: 62.86, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 63.07, s: 2, f: 3, sure: high}
+      - {t: 63.07, s: 3, f: 3, sure: high}
+      - {t: 63.07, s: 4, f: 3, sure: high}
+      - {t: 63.68, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 63.68, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 63.68, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 63.88, s: 2, f: 3, sure: high}
+      - {t: 63.88, s: 3, f: 3, sure: high}
+      - {t: 63.88, s: 4, f: 3, sure: high}
+      - {t: 64.08, s: 3, f: 3, sure: high}
+      - {t: 64.08, s: 4, f: 3, sure: high}
+      - {t: 64.08, s: 5, f: 5, sure: high}
+      - {t: 64.08, s: 6, f: 6, sure: high}
+      - {t: 64.28, s: 2, f: 3, sure: high}
+      - {t: 64.28, s: 3, f: 3, sure: high}
+      - {t: 64.28, s: 4, f: 3, sure: high}
+      - {t: 64.49, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 64.49, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 64.49, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 64.69, s: 2, f: 3, sure: high}
+      - {t: 64.69, s: 3, f: 3, sure: high}
+      - {t: 64.69, s: 4, f: 3, sure: high}
+      - {t: 64.89, s: 3, f: 3, sure: high}
+      - {t: 64.89, s: 4, f: 3, sure: high}
+      - {t: 64.89, s: 5, f: 5, sure: high}
+      - {t: 64.89, s: 6, f: 6, sure: high}
+      - {t: 65.09, s: 2, f: 3, sure: high}
+      - {t: 65.09, s: 3, f: 3, sure: high}
+      - {t: 65.09, s: 4, f: 3, sure: high}
+      - {t: 65.3, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 65.3, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 65.3, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 65.5, s: 2, f: 3, sure: high}
+      - {t: 65.5, s: 3, f: 3, sure: high}
+      - {t: 65.5, s: 4, f: 3, sure: high}
+      - {t: 65.7, s: 3, f: 3, sure: high}
+      - {t: 65.7, s: 4, f: 3, sure: high}
+      - {t: 65.7, s: 5, f: 5, sure: high}
+      - {t: 65.7, s: 6, f: 6, sure: high}
+      - {t: 65.91, s: 2, f: 3, sure: high}
+      - {t: 65.91, s: 3, f: 3, sure: high}
+      - {t: 65.91, s: 4, f: 3, sure: high}
+      - {t: 66.11, s: 4, f: 3, sure: high}
+      - {t: 66.31, s: 3, f: 0, sure: high}
+      - {t: 66.51, s: 3, f: 7, sure: high}
+      - {t: 66.51, s: 4, f: 7, sure: high}
+      - {t: 66.51, s: 5, f: 5, sure: high}
+      - {t: 66.72, s: 2, f: 6, sure: high}
+      - {t: 66.72, s: 3, f: 7, sure: high}
+      - {t: 66.72, s: 4, f: 7, sure: high}
+      - {t: 66.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 66.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 66.92, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 67.32, s: 1, f: 10, sure: high}
+      - {t: 67.32, s: 3, f: 10, sure: high}
+      - {t: 67.53, s: 1, f: 8, sure: high}
+      - {t: 67.53, s: 3, f: 9, sure: high}
+      - {t: 67.93, s: 2, f: 10, sure: high, vib: true}
+      - {t: 67.93, s: 3, f: 10, sure: high}
+      - {t: 68.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 68.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 68.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 68.74, s: 2, f: 3, sure: high}
+      - {t: 68.74, s: 3, f: 3, sure: high}
+      - {t: 68.74, s: 4, f: 3, sure: high}
+      - {t: 68.95, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 68.95, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 68.95, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 69.15, s: 2, f: 6, sure: high}
+      - {t: 69.15, s: 3, f: 3, sure: high}
+      - {t: 69.15, s: 4, f: 3, sure: high}
+      - {t: 69.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 69.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 69.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 69.55, s: 2, f: 3, sure: high}
+      - {t: 69.55, s: 3, f: 3, sure: high}
+      - {t: 69.55, s: 4, f: 3, sure: high}
+      - {t: 69.76, s: 2, f: 3, sure: high}
+      - {t: 69.76, s: 3, f: 3, sure: high}
+      - {t: 69.76, s: 4, f: 3, sure: high}
+      - {t: 69.96, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 69.96, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 69.96, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 70.16, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 70.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 70.16, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 70.36, s: 2, f: 5, sure: high}
+      - {t: 70.36, s: 3, f: 5, sure: high}
+      - {t: 70.36, s: 4, f: 5, sure: high}
+      - {t: 70.57, s: 3, f: 5, sure: high}
+      - {t: 70.57, s: 4, f: 5, sure: high}
+      - {t: 70.57, s: 5, f: 7, sure: high}
+      - {t: 70.57, s: 6, f: 8, sure: high}
+      - {t: 70.77, s: 2, f: 5, sure: high}
+      - {t: 70.77, s: 3, f: 5, sure: high}
+      - {t: 70.77, s: 4, f: 5, sure: high}
+      - {t: 70.97, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 70.97, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 70.97, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 71.18, s: 2, f: 5, sure: high}
+      - {t: 71.18, s: 3, f: 5, sure: high}
+      - {t: 71.18, s: 4, f: 5, sure: high}
+      - {t: 71.38, s: 3, f: 5, sure: high}
+      - {t: 71.38, s: 4, f: 5, sure: high}
+      - {t: 71.38, s: 5, f: 7, sure: high}
+      - {t: 71.38, s: 6, f: 8, sure: high}
+      - {t: 71.58, s: 2, f: 5, sure: high}
+      - {t: 71.58, s: 3, f: 5, sure: high}
+      - {t: 71.58, s: 4, f: 5, sure: high}
+      - {t: 71.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 71.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 71.78, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 71.99, s: 2, f: 3, sure: high}
+      - {t: 71.99, s: 3, f: 3, sure: high}
+      - {t: 71.99, s: 4, f: 3, sure: high}
+      - {t: 72.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 72.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 72.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 72.39, s: 2, f: 6, sure: high}
+      - {t: 72.39, s: 3, f: 3, sure: high}
+      - {t: 72.39, s: 4, f: 3, sure: high}
+      - {t: 72.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 72.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 72.59, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 72.8, s: 2, f: 3, sure: high}
+      - {t: 72.8, s: 3, f: 3, sure: high}
+      - {t: 72.8, s: 4, f: 3, sure: high}
+      - {t: 73.0, s: 2, f: 3, sure: high}
+      - {t: 73.0, s: 3, f: 3, sure: high}
+      - {t: 73.0, s: 4, f: 3, sure: high}
+      - {t: 73.2, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 73.2, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 73.2, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 73.41, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 73.41, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 73.41, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 73.61, s: 2, f: 5, sure: high}
+      - {t: 73.61, s: 3, f: 5, sure: high}
+      - {t: 73.61, s: 4, f: 5, sure: high}
+      - {t: 73.81, s: 3, f: 5, sure: high}
+      - {t: 73.81, s: 4, f: 5, sure: high}
+      - {t: 73.81, s: 5, f: 7, sure: high}
+      - {t: 73.81, s: 6, f: 8, sure: high}
+      - {t: 74.01, s: 2, f: 5, sure: high}
+      - {t: 74.01, s: 3, f: 5, sure: high}
+      - {t: 74.01, s: 4, f: 5, sure: high}
+      - {t: 74.22, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 74.22, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 74.22, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 74.42, s: 2, f: 5, sure: high}
+      - {t: 74.42, s: 3, f: 5, sure: high}
+      - {t: 74.42, s: 4, f: 5, sure: high}
+      - {t: 74.62, s: 3, f: 5, sure: high}
+      - {t: 74.62, s: 4, f: 5, sure: high}
+      - {t: 74.62, s: 5, f: 7, sure: high}
+      - {t: 74.62, s: 6, f: 8, sure: high}
+      - {t: 74.82, s: 2, f: 5, sure: high}
+      - {t: 74.82, s: 3, f: 5, sure: high}
+      - {t: 74.82, s: 4, f: 5, sure: high}
+      - {t: 75.03, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 75.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 75.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 75.23, s: 2, f: 5, sure: high}
+      - {t: 75.23, s: 3, f: 5, sure: high}
+      - {t: 75.23, s: 4, f: 5, sure: high}
+      - {t: 75.43, s: 3, f: 5, sure: high}
+      - {t: 75.43, s: 4, f: 5, sure: high}
+      - {t: 75.43, s: 5, f: 7, sure: high}
+      - {t: 75.43, s: 6, f: 8, sure: high}
+      - {t: 75.64, s: 2, f: 5, sure: high}
+      - {t: 75.64, s: 3, f: 5, sure: high}
+      - {t: 75.64, s: 4, f: 5, sure: high}
+      - {t: 75.84, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 75.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 75.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 76.04, s: 2, f: 0, sure: high}
+      - {t: 76.04, s: 3, f: 0, sure: high}
+      - {t: 76.04, s: 4, f: 0, sure: high}
+  - name: Riff 1
+    bars: 48 to 55
+    position: Frets 0 to 10
+    how: "This is the D minor, C, B flat, C riff. Push the C chord half a beat early and let it ring over the bar line. Pull off from B flat to C with the fingers that hold frets 6 and 7."
+    notes:
+      - {t: 76.24, s: 3, f: 7, sure: high}
+      - {t: 76.24, s: 4, f: 7, sure: high}
+      - {t: 76.24, s: 5, f: 5, sure: high}
+      - {t: 76.45, s: 2, f: 6, sure: high}
+      - {t: 76.45, s: 3, f: 7, sure: high}
+      - {t: 76.45, s: 4, f: 7, sure: high}
+      - {t: 76.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 76.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 76.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 76.85, s: 4, f: 7, sure: high}
+      - {t: 76.85, s: 5, f: 5, sure: high}
+      - {t: 77.05, s: 2, f: 6, sure: high}
+      - {t: 77.05, s: 3, f: 7, sure: high}
+      - {t: 77.05, s: 4, f: 7, sure: high}
+      - {t: 77.26, s: 2, f: 5, sure: high}
+      - {t: 77.26, s: 3, f: 5, sure: high}
+      - {t: 77.26, s: 4, f: 5, sure: high}
+      - {t: 77.66, s: 2, f: 3, sure: high}
+      - {t: 77.66, s: 3, f: 3, sure: high}
+      - {t: 77.66, s: 4, f: 3, sure: high}
+      - {t: 78.47, s: 2, f: 3, sure: high}
+      - {t: 78.47, s: 3, f: 3, sure: high}
+      - {t: 78.47, s: 4, f: 3, sure: high}
+      - {t: 78.68, s: 4, f: 3, sure: high}
+      - {t: 78.68, s: 5, f: 5, sure: high}
+      - {t: 78.88, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 79.08, s: 2, f: 6, sure: high}
+      - {t: 79.08, s: 3, f: 5, sure: high}
+      - {t: 79.08, s: 4, f: 7, sure: high}
+      - {t: 79.49, s: 2, f: 6, sure: high}
+      - {t: 79.49, s: 3, f: 5, sure: high}
+      - {t: 79.49, s: 4, f: 7, sure: high}
+      - {t: 79.69, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 79.69, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 79.89, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 79.89, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 79.89, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 80.09, s: 2, f: 5, sure: high}
+      - {t: 80.09, s: 3, f: 5, sure: high}
+      - {t: 80.09, s: 4, f: 5, sure: high}
+      - {t: 80.7, s: 2, f: 3, sure: high}
+      - {t: 80.7, s: 3, f: 3, sure: high}
+      - {t: 80.7, s: 4, f: 3, sure: high}
+      - {t: 81.11, s: 2, f: 10, sure: high}
+      - {t: 81.11, s: 3, f: 10, sure: high}
+      - {t: 81.11, s: 4, f: 10, sure: high}
+      - {t: 81.31, s: 3, f: 0, sure: high}
+      - {t: 81.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 81.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 81.78, s: 2, f: 8, sure: high}
+      - {t: 81.78, s: 3, f: 9, sure: high}
+      - {t: 81.78, s: 4, f: 10, sure: high}
+      - {t: 82.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 82.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 82.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 82.53, s: 3, f: 0, sure: high}
+      - {t: 82.53, s: 4, f: 0, sure: high}
+      - {t: 82.73, s: 3, f: 7, sure: high}
+      - {t: 82.73, s: 4, f: 7, sure: high}
+      - {t: 82.73, s: 5, f: 5, sure: high}
+      - {t: 82.93, s: 2, f: 6, sure: high}
+      - {t: 82.93, s: 3, f: 7, sure: high}
+      - {t: 82.93, s: 4, f: 7, sure: high}
+      - {t: 83.14, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 83.14, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 83.14, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 83.34, s: 4, f: 7, sure: high}
+      - {t: 83.34, s: 5, f: 5, sure: high}
+      - {t: 83.54, s: 2, f: 6, sure: high}
+      - {t: 83.54, s: 3, f: 7, sure: high}
+      - {t: 83.54, s: 4, f: 7, sure: high}
+      - {t: 83.74, s: 2, f: 5, sure: high}
+      - {t: 83.74, s: 3, f: 5, sure: high}
+      - {t: 83.74, s: 4, f: 5, sure: high}
+      - {t: 84.15, s: 2, f: 3, sure: high}
+      - {t: 84.15, s: 3, f: 3, sure: high}
+      - {t: 84.15, s: 4, f: 3, sure: high}
+      - {t: 84.96, s: 2, f: 3, sure: high}
+      - {t: 84.96, s: 3, f: 3, sure: high}
+      - {t: 84.96, s: 4, f: 3, sure: high}
+      - {t: 85.16, s: 4, f: 3, sure: high}
+      - {t: 85.16, s: 5, f: 5, sure: high}
+      - {t: 85.36, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 85.57, s: 2, f: 6, sure: high}
+      - {t: 85.57, s: 3, f: 5, sure: high}
+      - {t: 85.57, s: 4, f: 7, sure: high}
+      - {t: 85.77, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 85.97, s: 2, f: 6, sure: high}
+      - {t: 85.97, s: 3, f: 5, sure: high}
+      - {t: 85.97, s: 4, f: 7, sure: high}
+      - {t: 86.18, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 86.18, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 86.38, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 86.38, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 86.38, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 86.58, s: 2, f: 5, sure: high}
+      - {t: 86.58, s: 3, f: 5, sure: high}
+      - {t: 86.58, s: 4, f: 5, sure: high}
+      - {t: 86.99, s: 2, f: 5, sure: high}
+      - {t: 86.99, s: 3, f: 5, sure: high}
+      - {t: 86.99, s: 4, f: 5, sure: high}
+      - {t: 87.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 87.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 87.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 87.39, s: 3, f: 0, sure: high}
+      - {t: 87.59, s: 5, f: 7, sure: high}
+      - {t: 87.8, s: 4, f: 5, sure: high}
+      - {t: 88.0, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 88.2, s: 3, f: 5, sure: high}
+      - {t: 88.61, s: 3, f: 5, sure: high}
+      - {t: 88.81, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 88.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 88.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 89.01, s: 3, f: 0, sure: high}
+  - name: Verse 3
+    bars: 56 to 73
+    position: Frets 0 to 10
+    how: "In bar 59, move the chord at fret 9 down to fret 8 and back. In bars 62 to 65, bend fret 8 of the B string a whole step and release it slowly."
+    notes:
+      - {t: 89.22, s: 3, f: 7, sure: high}
+      - {t: 89.22, s: 4, f: 7, sure: high}
+      - {t: 89.22, s: 5, f: 5, sure: high}
+      - {t: 89.42, s: 2, f: 6, sure: high}
+      - {t: 89.42, s: 3, f: 7, sure: high}
+      - {t: 89.42, s: 4, f: 7, sure: high}
+      - {t: 89.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 89.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 89.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 89.82, s: 2, f: 6, sure: high}
+      - {t: 89.82, s: 3, f: 7, sure: high}
+      - {t: 89.82, s: 4, f: 7, sure: high}
+      - {t: 90.03, s: 3, f: 7, sure: high}
+      - {t: 90.03, s: 4, f: 7, sure: high}
+      - {t: 90.03, s: 5, f: 5, sure: high}
+      - {t: 90.23, s: 2, f: 6, sure: high}
+      - {t: 90.23, s: 3, f: 7, sure: high}
+      - {t: 90.23, s: 4, f: 7, sure: high}
+      - {t: 90.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 90.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 90.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 90.63, s: 2, f: 5, sure: high}
+      - {t: 90.63, s: 3, f: 5, sure: high}
+      - {t: 90.63, s: 4, f: 5, sure: high}
+      - {t: 90.84, s: 3, f: 5, sure: high}
+      - {t: 90.84, s: 4, f: 5, sure: high}
+      - {t: 90.84, s: 5, f: 3, sure: high}
+      - {t: 91.04, s: 2, f: 5, sure: high}
+      - {t: 91.04, s: 3, f: 5, sure: high}
+      - {t: 91.04, s: 4, f: 5, sure: high}
+      - {t: 91.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 91.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 91.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 91.45, s: 2, f: 3, sure: high}
+      - {t: 91.45, s: 3, f: 3, sure: high}
+      - {t: 91.45, s: 4, f: 3, sure: high}
+      - {t: 91.65, s: 3, f: 3, sure: high}
+      - {t: 91.65, s: 4, f: 3, sure: high}
+      - {t: 91.65, s: 5, f: 1, sure: high}
+      - {t: 91.85, s: 2, f: 3, sure: high}
+      - {t: 91.85, s: 3, f: 3, sure: high}
+      - {t: 91.85, s: 4, f: 3, sure: high}
+      - {t: 92.05, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 92.05, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 92.05, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 92.26, s: 2, f: 2, sure: high}
+      - {t: 92.26, s: 3, f: 2, sure: high}
+      - {t: 92.26, s: 4, f: 2, sure: high}
+      - {t: 92.46, s: 3, f: 2, sure: high}
+      - {t: 92.46, s: 4, f: 2, sure: high}
+      - {t: 92.46, s: 5, f: 0, sure: high}
+      - {t: 92.66, s: 2, f: 2, sure: high}
+      - {t: 92.66, s: 3, f: 2, sure: high}
+      - {t: 92.66, s: 4, f: 2, sure: high}
+      - {t: 92.86, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 92.86, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 92.86, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 93.07, s: 2, f: 2, sure: high}
+      - {t: 93.07, s: 3, f: 2, sure: high}
+      - {t: 93.07, s: 4, f: 2, sure: high}
+      - {t: 93.27, s: 3, f: 2, sure: high}
+      - {t: 93.27, s: 4, f: 2, sure: high}
+      - {t: 93.27, s: 5, f: 0, sure: high}
+      - {t: 93.47, s: 2, f: 2, sure: high}
+      - {t: 93.47, s: 3, f: 2, sure: high}
+      - {t: 93.47, s: 4, f: 2, sure: high}
+      - {t: 93.68, s: 3, f: 2, sure: high}
+      - {t: 93.68, s: 4, f: 2, sure: high}
+      - {t: 94.08, s: 1, f: 9, sure: high}
+      - {t: 94.08, s: 2, f: 8, sure: high}
+      - {t: 94.08, s: 3, f: 9, sure: high}
+      - {t: 94.49, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 94.49, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 94.69, s: 1, f: 8, sure: high}
+      - {t: 94.69, s: 2, f: 7, sure: high}
+      - {t: 94.69, s: 3, f: 8, sure: high}
+      - {t: 94.89, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 94.89, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 95.09, s: 1, f: 9, sure: high}
+      - {t: 95.09, s: 2, f: 8, sure: high}
+      - {t: 95.09, s: 3, f: 9, sure: high}
+      - {t: 95.5, s: 2, f: 10, sure: high}
+      - {t: 95.5, s: 3, f: 10, sure: high}
+      - {t: 95.8, s: 1, f: 10, sure: high}
+      - {t: 95.8, s: 2, f: 10, sure: high}
+      - {t: 95.8, s: 3, f: 10, sure: high}
+      - {t: 96.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 96.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 96.92, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 97.12, s: 2, f: 5, sure: high}
+      - {t: 97.12, s: 3, f: 5, sure: high}
+      - {t: 97.12, s: 4, f: 5, sure: high}
+      - {t: 97.32, s: 3, f: 5, sure: high}
+      - {t: 97.32, s: 4, f: 5, sure: high}
+      - {t: 97.32, s: 5, f: 3, sure: high}
+      - {t: 97.53, s: 2, f: 5, sure: high}
+      - {t: 97.53, s: 3, f: 5, sure: high}
+      - {t: 97.53, s: 4, f: 5, sure: high}
+      - {t: 97.73, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 97.73, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 97.73, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 97.93, s: 2, f: 3, sure: high}
+      - {t: 97.93, s: 3, f: 3, sure: high}
+      - {t: 97.93, s: 4, f: 3, sure: high}
+      - {t: 98.13, s: 3, f: 3, sure: high}
+      - {t: 98.13, s: 4, f: 3, sure: high}
+      - {t: 98.13, s: 5, f: 1, sure: high}
+      - {t: 98.34, s: 2, f: 3, sure: high}
+      - {t: 98.34, s: 3, f: 3, sure: high}
+      - {t: 98.34, s: 4, f: 3, sure: high}
+      - {t: 98.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 98.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 98.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 98.95, s: 3, f: 7, sure: high, bend: 2, hold: 9}
+      - {t: 99.15, s: 2, f: 5, sure: high}
+      - {t: 99.35, s: 1, f: 5, sure: high}
+      - {t: 99.55, s: 2, f: 5, sure: high}
+      - {t: 99.76, s: 2, f: 8, sure: high, bend: 2, hold: 9}
+      - {t: 100.16, s: 1, f: 9, sure: high}
+      - {t: 100.36, s: 2, f: 8, sure: high, bend: 2, hold: 0.3}
+      - {t: 100.77, s: 1, f: 7, sure: high}
+      - {t: 101.18, s: 2, f: 8, sure: high, bend: 2, hold: 0.5}
+      - {t: 103.2, s: 1, f: 8, sure: high}
+      - {t: 103.41, s: 2, f: 8, sure: high, bend: 2, hold: 0.15}
+      - {t: 103.81, s: 2, f: 6, sure: high, vib: true}
+      - {t: 105.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 105.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 105.03, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 105.23, s: 2, f: 5, sure: high}
+      - {t: 105.23, s: 3, f: 5, sure: high}
+      - {t: 105.23, s: 4, f: 5, sure: high}
+      - {t: 105.43, s: 3, f: 5, sure: high}
+      - {t: 105.43, s: 4, f: 5, sure: high}
+      - {t: 105.43, s: 5, f: 7, sure: high}
+      - {t: 105.63, s: 2, f: 5, sure: high}
+      - {t: 105.63, s: 3, f: 5, sure: high}
+      - {t: 105.63, s: 4, f: 5, sure: high}
+      - {t: 105.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 105.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 105.84, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 106.04, s: 2, f: 5, sure: high}
+      - {t: 106.04, s: 3, f: 5, sure: high}
+      - {t: 106.04, s: 4, f: 5, sure: high}
+      - {t: 106.24, s: 3, f: 5, sure: high}
+      - {t: 106.24, s: 4, f: 5, sure: high}
+      - {t: 106.24, s: 5, f: 7, sure: high}
+      - {t: 106.45, s: 2, f: 5, sure: high}
+      - {t: 106.45, s: 3, f: 5, sure: high}
+      - {t: 106.45, s: 4, f: 5, sure: high}
+      - {t: 106.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 106.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 106.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 107.05, s: 3, f: 7, sure: high}
+      - {t: 107.26, s: 3, f: 9, sure: high, tech: "/"}
+      - {t: 107.46, s: 2, f: 7, sure: high}
+      - {t: 107.66, s: 3, f: 9, sure: high}
+      - {t: 107.86, s: 3, f: 7, sure: high, tech: "\\"}
+      - {t: 108.13, s: 2, f: 6, sure: high}
+      - {t: 108.13, s: 3, f: 7, sure: high}
+      - {t: 108.37, s: 2, f: 6, sure: high}
+      - {t: 108.37, s: 3, f: 7, sure: high}
+      - {t: 108.68, s: 2, f: 6, sure: high, vib: true}
+      - {t: 108.68, s: 3, f: 7, sure: high}
+      - {t: 109.28, s: 2, f: 3, sure: high}
+      - {t: 109.28, s: 3, f: 3, sure: high}
+      - {t: 109.28, s: 4, f: 3, sure: high}
+      - {t: 109.49, s: 4, f: 3, sure: high}
+      - {t: 109.49, s: 5, f: 5, sure: high}
+      - {t: 109.49, s: 6, f: 6, sure: high}
+      - {t: 109.69, s: 2, f: 3, sure: high}
+      - {t: 109.69, s: 3, f: 3, sure: high}
+      - {t: 109.69, s: 4, f: 3, sure: high}
+      - {t: 109.89, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 109.89, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 109.89, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 110.09, s: 2, f: 3, sure: high}
+      - {t: 110.09, s: 3, f: 3, sure: high}
+      - {t: 110.09, s: 4, f: 3, sure: high}
+      - {t: 110.3, s: 4, f: 3, sure: high}
+      - {t: 110.3, s: 5, f: 5, sure: high}
+      - {t: 110.3, s: 6, f: 6, sure: high}
+      - {t: 110.5, s: 2, f: 3, sure: high}
+      - {t: 110.5, s: 3, f: 3, sure: high}
+      - {t: 110.5, s: 4, f: 3, sure: high}
+      - {t: 110.7, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 110.7, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 110.7, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 110.9, s: 2, f: 3, sure: high}
+      - {t: 110.9, s: 3, f: 3, sure: high}
+      - {t: 110.9, s: 4, f: 3, sure: high}
+      - {t: 111.11, s: 4, f: 3, sure: high}
+      - {t: 111.11, s: 5, f: 5, sure: high}
+      - {t: 111.11, s: 6, f: 6, sure: high}
+      - {t: 111.31, s: 2, f: 3, sure: high}
+      - {t: 111.31, s: 3, f: 3, sure: high}
+      - {t: 111.31, s: 4, f: 3, sure: high}
+      - {t: 111.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 111.51, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 111.51, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 111.72, s: 3, f: 0, sure: high}
+      - {t: 111.72, s: 4, f: 0, sure: high}
+      - {t: 111.92, s: 3, f: 7, sure: high}
+      - {t: 111.92, s: 4, f: 7, sure: high}
+      - {t: 111.92, s: 5, f: 5, sure: high}
+      - {t: 112.12, s: 2, f: 6, sure: high}
+      - {t: 112.12, s: 3, f: 7, sure: high}
+      - {t: 112.12, s: 4, f: 7, sure: high}
+      - {t: 112.53, s: 3, f: 10, sure: high, tech: "/", from: 7}
+      - {t: 112.73, s: 1, f: 10, sure: high}
+      - {t: 112.93, s: 1, f: 8, sure: high, tech: "p"}
+      - {t: 112.93, s: 3, f: 9, sure: high}
+      - {t: 113.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 113.34, s: 1, f: 5, sure: high}
+      - {t: 113.34, s: 2, f: 6, sure: high}
+      - {t: 113.34, s: 3, f: 7, sure: high}
+      - {t: 113.74, s: 1, f: 5, sure: high}
+      - {t: 113.74, s: 2, f: 6, sure: high}
+      - {t: 113.74, s: 3, f: 7, sure: high}
+      - {t: 113.95, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 113.95, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 113.95, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 114.15, s: 2, f: 3, sure: high}
+      - {t: 114.15, s: 3, f: 3, sure: high}
+      - {t: 114.15, s: 4, f: 3, sure: high}
+      - {t: 114.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 114.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 114.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 114.55, s: 2, f: 6, sure: high}
+      - {t: 114.55, s: 3, f: 3, sure: high}
+      - {t: 114.55, s: 4, f: 3, sure: high}
+      - {t: 114.76, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 114.76, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 114.76, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 114.96, s: 2, f: 3, sure: high}
+      - {t: 114.96, s: 3, f: 3, sure: high}
+      - {t: 114.96, s: 4, f: 3, sure: high}
+      - {t: 115.16, s: 2, f: 3, sure: high}
+      - {t: 115.16, s: 3, f: 3, sure: high}
+      - {t: 115.16, s: 4, f: 3, sure: high}
+      - {t: 115.36, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 115.36, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 115.36, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 115.57, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 115.57, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 115.57, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 115.77, s: 2, f: 5, sure: high}
+      - {t: 115.77, s: 3, f: 5, sure: high}
+      - {t: 115.77, s: 4, f: 5, sure: high}
+      - {t: 115.97, s: 3, f: 5, sure: high}
+      - {t: 115.97, s: 4, f: 5, sure: high}
+      - {t: 115.97, s: 5, f: 7, sure: high}
+      - {t: 115.97, s: 6, f: 8, sure: high}
+      - {t: 116.18, s: 2, f: 5, sure: high}
+      - {t: 116.18, s: 3, f: 5, sure: high}
+      - {t: 116.18, s: 4, f: 5, sure: high}
+      - {t: 116.38, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 116.38, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 116.38, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 116.51, s: 2, f: 5, sure: high}
+      - {t: 116.51, s: 3, f: 5, sure: high}
+      - {t: 116.51, s: 4, f: 5, sure: high}
+      - {t: 116.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 116.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 116.78, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 116.99, s: 5, f: 7, sure: high}
+      - {t: 117.19, s: 4, f: 5, sure: high}
+      - {t: 117.39, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 117.59, s: 3, f: 5, sure: high}
+      - {t: 117.8, s: 4, f: 7, sure: high}
+      - {t: 118.0, s: 3, f: 5, sure: high}
+      - {t: 118.2, s: 4, f: 7, sure: high}
+  - name: Verse 4
+    bars: 74 to 93
+    position: Frets 0 to 10
+    how: "In bar 77, hold frets 7 and 8 together and bend only the G string. In bar 82, bend only the B string while the thin string rings at the same fret."
+    notes:
+      - {t: 118.4, s: 3, f: 5, sure: high}
+      - {t: 118.61, s: 3, f: 7, sure: high, tech: "h"}
+      - {t: 119.01, s: 2, f: 6, sure: high}
+      - {t: 119.01, s: 3, f: 7, sure: high}
+      - {t: 119.01, s: 4, f: 7, sure: high}
+      - {t: 119.22, s: 3, f: 7, sure: high}
+      - {t: 119.22, s: 4, f: 7, sure: high}
+      - {t: 119.22, s: 5, f: 5, sure: high}
+      - {t: 119.42, s: 2, f: 6, sure: high}
+      - {t: 119.42, s: 3, f: 7, sure: high}
+      - {t: 119.42, s: 4, f: 7, sure: high}
+      - {t: 119.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 119.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 119.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 119.82, s: 2, f: 5, sure: high}
+      - {t: 119.82, s: 3, f: 5, sure: high}
+      - {t: 119.82, s: 4, f: 5, sure: high}
+      - {t: 120.03, s: 3, f: 5, sure: high}
+      - {t: 120.03, s: 4, f: 5, sure: high}
+      - {t: 120.03, s: 5, f: 3, sure: high}
+      - {t: 120.23, s: 2, f: 5, sure: high}
+      - {t: 120.23, s: 3, f: 5, sure: high}
+      - {t: 120.23, s: 4, f: 5, sure: high}
+      - {t: 120.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 120.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 120.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 120.63, s: 2, f: 3, sure: high}
+      - {t: 120.63, s: 3, f: 3, sure: high}
+      - {t: 120.63, s: 4, f: 3, sure: high}
+      - {t: 120.84, s: 3, f: 3, sure: high}
+      - {t: 120.84, s: 4, f: 3, sure: high}
+      - {t: 120.84, s: 5, f: 1, sure: high}
+      - {t: 121.04, s: 2, f: 3, sure: high}
+      - {t: 121.04, s: 3, f: 3, sure: high}
+      - {t: 121.04, s: 4, f: 3, sure: high}
+      - {t: 121.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 121.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 121.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 121.45, s: 2, f: 2, sure: high}
+      - {t: 121.45, s: 3, f: 2, sure: high}
+      - {t: 121.45, s: 4, f: 2, sure: high}
+      - {t: 121.65, s: 3, f: 2, sure: high}
+      - {t: 121.65, s: 4, f: 2, sure: high}
+      - {t: 121.65, s: 5, f: 0, sure: high}
+      - {t: 121.85, s: 2, f: 2, sure: high}
+      - {t: 121.85, s: 3, f: 2, sure: high}
+      - {t: 121.85, s: 4, f: 2, sure: high}
+      - {t: 122.05, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 122.05, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 122.05, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 122.26, s: 2, f: 2, sure: high}
+      - {t: 122.26, s: 3, f: 2, sure: high}
+      - {t: 122.26, s: 4, f: 2, sure: high}
+      - {t: 122.46, s: 3, f: 2, sure: high}
+      - {t: 122.46, s: 4, f: 2, sure: high}
+      - {t: 122.46, s: 5, f: 0, sure: high}
+      - {t: 122.86, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 122.86, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 122.86, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 123.07, s: 2, f: 2, sure: high}
+      - {t: 123.07, s: 3, f: 2, sure: high}
+      - {t: 123.07, s: 4, f: 2, sure: high}
+      - {t: 123.27, s: 2, f: 2, sure: high}
+      - {t: 123.27, s: 3, f: 2, sure: high}
+      - {t: 123.27, s: 4, f: 2, sure: high}
+      - {t: 123.27, s: 5, f: 0, sure: high}
+      - {t: 123.47, s: 2, f: 8, sure: high}
+      - {t: 123.47, s: 3, f: 7, sure: high, bend: 2, hold: 0.35}
+      - {t: 125.7, s: 3, f: 7, sure: high}
+      - {t: 125.7, s: 4, f: 7, sure: high}
+      - {t: 125.7, s: 5, f: 5, sure: high}
+      - {t: 125.9, s: 2, f: 6, sure: high}
+      - {t: 125.9, s: 3, f: 7, sure: high}
+      - {t: 125.9, s: 4, f: 7, sure: high}
+      - {t: 126.11, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 126.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 126.11, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 126.31, s: 2, f: 5, sure: high}
+      - {t: 126.31, s: 3, f: 5, sure: high}
+      - {t: 126.31, s: 4, f: 5, sure: high}
+      - {t: 126.51, s: 3, f: 5, sure: high}
+      - {t: 126.51, s: 4, f: 5, sure: high}
+      - {t: 126.51, s: 5, f: 3, sure: high}
+      - {t: 126.72, s: 2, f: 5, sure: high}
+      - {t: 126.72, s: 3, f: 5, sure: high}
+      - {t: 126.72, s: 4, f: 5, sure: high}
+      - {t: 126.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 126.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 126.92, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 127.12, s: 2, f: 3, sure: high}
+      - {t: 127.12, s: 3, f: 3, sure: high}
+      - {t: 127.12, s: 4, f: 3, sure: high}
+      - {t: 127.32, s: 3, f: 3, sure: high}
+      - {t: 127.32, s: 4, f: 3, sure: high}
+      - {t: 127.32, s: 5, f: 1, sure: high}
+      - {t: 127.53, s: 2, f: 3, sure: high}
+      - {t: 127.53, s: 3, f: 3, sure: high}
+      - {t: 127.53, s: 4, f: 3, sure: high}
+      - {t: 127.73, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 127.73, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 127.73, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 127.93, s: 2, f: 2, sure: high}
+      - {t: 127.93, s: 3, f: 2, sure: high}
+      - {t: 127.93, s: 4, f: 2, sure: high}
+      - {t: 128.13, s: 2, f: 2, sure: high}
+      - {t: 128.13, s: 3, f: 2, sure: high}
+      - {t: 128.13, s: 4, f: 2, sure: high}
+      - {t: 128.13, s: 5, f: 0, sure: high}
+      - {t: 128.34, s: 1, f: 9, sure: high}
+      - {t: 128.74, s: 1, f: 9, sure: high}
+      - {t: 128.95, s: 2, f: 10, sure: high}
+      - {t: 129.15, s: 3, f: 9, sure: high}
+      - {t: 129.35, s: 3, f: 9, sure: high}
+      - {t: 129.55, s: 3, f: 9, sure: high}
+      - {t: 129.76, s: 3, f: 7, sure: high}
+      - {t: 129.96, s: 3, f: 6, sure: high}
+      - {t: 130.16, s: 4, f: 7, sure: high}
+      - {t: 130.36, s: 1, f: 5, sure: high, vib: true}
+      - {t: 130.97, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 130.97, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 131.17, s: 1, f: 0, tech: "x", sure: high}
+      - {t: 131.17, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 131.45, s: 1, f: 8, sure: high}
+      - {t: 131.45, s: 2, f: 8, sure: high, bend: 2, hold: 9}
+      - {t: 132.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 132.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 132.59, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 132.8, s: 2, f: 6, sure: high}
+      - {t: 132.8, s: 3, f: 5, sure: high}
+      - {t: 132.8, s: 4, f: 7, sure: high}
+      - {t: 133.0, s: 3, f: 5, sure: high}
+      - {t: 133.0, s: 4, f: 7, sure: high}
+      - {t: 133.0, s: 5, f: 8, sure: high}
+      - {t: 133.2, s: 2, f: 6, sure: high}
+      - {t: 133.2, s: 3, f: 5, sure: high}
+      - {t: 133.2, s: 4, f: 7, sure: high}
+      - {t: 133.4, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 133.4, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 133.4, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 133.61, s: 2, f: 6, sure: high}
+      - {t: 133.61, s: 3, f: 5, sure: high}
+      - {t: 133.61, s: 4, f: 7, sure: high}
+      - {t: 133.81, s: 3, f: 5, sure: high}
+      - {t: 133.81, s: 4, f: 7, sure: high}
+      - {t: 133.81, s: 5, f: 8, sure: high}
+      - {t: 134.01, s: 2, f: 6, sure: high}
+      - {t: 134.01, s: 3, f: 5, sure: high}
+      - {t: 134.01, s: 4, f: 7, sure: high}
+      - {t: 134.22, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 134.22, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 134.22, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 134.42, s: 2, f: 5, sure: high}
+      - {t: 134.42, s: 3, f: 5, sure: high}
+      - {t: 134.42, s: 4, f: 5, sure: high}
+      - {t: 134.62, s: 3, f: 5, sure: high}
+      - {t: 134.62, s: 4, f: 5, sure: high}
+      - {t: 134.62, s: 5, f: 7, sure: high}
+      - {t: 134.82, s: 2, f: 5, sure: high}
+      - {t: 134.82, s: 3, f: 5, sure: high}
+      - {t: 134.82, s: 4, f: 5, sure: high}
+      - {t: 135.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 135.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 135.03, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 135.43, s: 2, f: 5, sure: high}
+      - {t: 135.43, s: 3, f: 5, sure: high}
+      - {t: 135.43, s: 4, f: 5, sure: high}
+      - {t: 135.63, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 135.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 136.04, s: 2, f: 5, sure: high}
+      - {t: 136.04, s: 3, f: 5, sure: high}
+      - {t: 136.04, s: 4, f: 5, sure: high}
+      - {t: 136.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 136.45, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 136.65, s: 2, f: 6, sure: high}
+      - {t: 136.65, s: 3, f: 5, sure: high}
+      - {t: 136.65, s: 4, f: 7, sure: high}
+      - {t: 136.85, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 137.05, s: 2, f: 6, sure: high}
+      - {t: 137.05, s: 3, f: 5, sure: high}
+      - {t: 137.05, s: 4, f: 7, sure: high}
+      - {t: 137.26, s: 2, f: 5, sure: high}
+      - {t: 137.26, s: 3, f: 5, sure: high}
+      - {t: 137.26, s: 4, f: 5, sure: high}
+      - {t: 137.46, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 137.66, s: 2, f: 3, sure: high}
+      - {t: 137.66, s: 3, f: 3, sure: high}
+      - {t: 137.66, s: 4, f: 3, sure: high}
+      - {t: 138.47, s: 3, f: 3, sure: high}
+      - {t: 138.47, s: 4, f: 3, sure: high}
+      - {t: 138.67, s: 4, f: 3, sure: high}
+      - {t: 138.67, s: 5, f: 5, sure: high}
+      - {t: 139.08, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 139.08, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 139.08, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 139.28, s: 2, f: 3, sure: high}
+      - {t: 139.28, s: 3, f: 3, sure: high}
+      - {t: 139.28, s: 4, f: 3, sure: high}
+      - {t: 139.49, s: 3, f: 3, sure: high}
+      - {t: 139.49, s: 4, f: 3, sure: high}
+      - {t: 139.49, s: 5, f: 5, sure: high}
+      - {t: 139.49, s: 6, f: 6, sure: high}
+      - {t: 139.69, s: 2, f: 3, sure: high}
+      - {t: 139.69, s: 3, f: 3, sure: high}
+      - {t: 139.69, s: 4, f: 3, sure: high}
+      - {t: 139.89, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 139.89, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 139.89, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 140.09, s: 2, f: 3, sure: high}
+      - {t: 140.09, s: 3, f: 3, sure: high}
+      - {t: 140.09, s: 4, f: 3, sure: high}
+      - {t: 140.3, s: 3, f: 3, sure: high}
+      - {t: 140.3, s: 4, f: 3, sure: high}
+      - {t: 140.3, s: 5, f: 5, sure: high}
+      - {t: 140.3, s: 6, f: 6, sure: high}
+      - {t: 140.5, s: 2, f: 3, sure: high}
+      - {t: 140.5, s: 3, f: 3, sure: high}
+      - {t: 140.5, s: 4, f: 3, sure: high}
+      - {t: 140.7, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 140.7, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 140.7, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 141.11, s: 4, f: 5, sure: high}
+      - {t: 141.31, s: 4, f: 7, sure: high, tech: "/"}
+      - {t: 141.51, s: 3, f: 7, sure: high}
+      - {t: 141.72, s: 4, f: 7, sure: high}
+      - {t: 141.92, s: 3, f: 10, sure: high}
+      - {t: 142.12, s: 3, f: 9, sure: high}
+      - {t: 142.32, s: 3, f: 8, sure: high, tech: "\\"}
+      - {t: 142.53, s: 3, f: 7, sure: high, vib: true}
+      - {t: 143.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 143.13, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 143.13, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 143.34, s: 2, f: 3, sure: high}
+      - {t: 143.34, s: 3, f: 3, sure: high}
+      - {t: 143.34, s: 4, f: 3, sure: high}
+      - {t: 143.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 143.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 143.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 143.74, s: 2, f: 6, sure: high}
+      - {t: 143.74, s: 3, f: 3, sure: high}
+      - {t: 143.74, s: 4, f: 3, sure: high}
+      - {t: 143.94, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 143.94, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 143.94, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 144.15, s: 2, f: 3, sure: high}
+      - {t: 144.15, s: 3, f: 3, sure: high}
+      - {t: 144.15, s: 4, f: 3, sure: high}
+      - {t: 144.35, s: 2, f: 3, sure: high}
+      - {t: 144.35, s: 3, f: 3, sure: high}
+      - {t: 144.35, s: 4, f: 3, sure: high}
+      - {t: 144.55, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 144.55, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 144.55, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 144.76, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 144.76, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 144.76, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 144.96, s: 2, f: 5, sure: high}
+      - {t: 144.96, s: 3, f: 5, sure: high}
+      - {t: 144.96, s: 4, f: 5, sure: high}
+      - {t: 145.16, s: 2, f: 5, sure: high}
+      - {t: 145.16, s: 3, f: 5, sure: high}
+      - {t: 145.16, s: 4, f: 5, sure: high}
+      - {t: 145.36, s: 2, f: 5, sure: high}
+      - {t: 145.36, s: 3, f: 5, sure: high}
+      - {t: 145.36, s: 4, f: 5, sure: high}
+      - {t: 145.57, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 145.57, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 145.57, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 145.77, s: 2, f: 5, sure: high}
+      - {t: 145.77, s: 3, f: 5, sure: high}
+      - {t: 145.77, s: 4, f: 5, sure: high}
+      - {t: 145.97, s: 3, f: 5, sure: high}
+      - {t: 145.97, s: 4, f: 5, sure: high}
+      - {t: 145.97, s: 5, f: 7, sure: high}
+      - {t: 146.17, s: 2, f: 5, sure: high}
+      - {t: 146.17, s: 3, f: 5, sure: high}
+      - {t: 146.17, s: 4, f: 5, sure: high}
+      - {t: 146.38, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 146.38, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 146.38, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 146.58, s: 2, f: 3, sure: high}
+      - {t: 146.58, s: 3, f: 3, sure: high}
+      - {t: 146.58, s: 4, f: 3, sure: high}
+      - {t: 146.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 146.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 146.78, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 146.99, s: 2, f: 6, sure: high}
+      - {t: 146.99, s: 3, f: 3, sure: high}
+      - {t: 146.99, s: 4, f: 3, sure: high}
+      - {t: 147.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 147.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 147.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 147.39, s: 2, f: 3, sure: high}
+      - {t: 147.39, s: 3, f: 3, sure: high}
+      - {t: 147.39, s: 4, f: 3, sure: high}
+      - {t: 147.59, s: 2, f: 3, sure: high}
+      - {t: 147.59, s: 3, f: 3, sure: high}
+      - {t: 147.59, s: 4, f: 3, sure: high}
+      - {t: 147.8, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 147.8, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 147.8, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 148.0, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 148.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 148.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 148.2, s: 2, f: 5, sure: high}
+      - {t: 148.2, s: 3, f: 5, sure: high}
+      - {t: 148.2, s: 4, f: 5, sure: high}
+      - {t: 148.4, s: 2, f: 5, sure: high}
+      - {t: 148.4, s: 3, f: 5, sure: high}
+      - {t: 148.4, s: 4, f: 5, sure: high}
+      - {t: 148.61, s: 2, f: 5, sure: high}
+      - {t: 148.61, s: 3, f: 5, sure: high}
+      - {t: 148.61, s: 4, f: 5, sure: high}
+      - {t: 148.81, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 148.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 148.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 149.01, s: 2, f: 5, sure: high}
+      - {t: 149.01, s: 3, f: 5, sure: high}
+      - {t: 149.01, s: 4, f: 5, sure: high}
+      - {t: 149.22, s: 2, f: 6, sure: high}
+      - {t: 149.22, s: 3, f: 5, sure: high}
+      - {t: 149.22, s: 4, f: 5, sure: high}
+      - {t: 149.42, s: 2, f: 5, sure: high}
+      - {t: 149.42, s: 3, f: 5, sure: high}
+      - {t: 149.42, s: 4, f: 5, sure: high}
+      - {t: 149.62, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 149.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 149.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 149.82, s: 2, f: 5, sure: high}
+      - {t: 149.82, s: 3, f: 5, sure: high}
+      - {t: 149.82, s: 4, f: 5, sure: high}
+      - {t: 150.03, s: 2, f: 6, sure: high}
+      - {t: 150.03, s: 3, f: 5, sure: high}
+      - {t: 150.03, s: 4, f: 5, sure: high}
+      - {t: 150.23, s: 2, f: 5, sure: high}
+      - {t: 150.23, s: 3, f: 5, sure: high}
+      - {t: 150.23, s: 4, f: 5, sure: high}
+      - {t: 150.43, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 150.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 150.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 150.63, s: 3, f: 0, sure: high}
+      - {t: 150.63, s: 4, f: 0, sure: high}
+  - name: Riff 2
+    bars: 94 to 101
+    position: Frets 0 to 10
+    how: "Play riff 1 again. Keep the muted hits short, so that the riff stays light."
+    notes:
+      - {t: 150.84, s: 3, f: 7, sure: high}
+      - {t: 150.84, s: 4, f: 7, sure: high}
+      - {t: 150.84, s: 5, f: 5, sure: high}
+      - {t: 151.04, s: 2, f: 6, sure: high}
+      - {t: 151.04, s: 3, f: 7, sure: high}
+      - {t: 151.04, s: 4, f: 7, sure: high}
+      - {t: 151.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 151.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 151.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 151.44, s: 3, f: 7, sure: high}
+      - {t: 151.44, s: 4, f: 7, sure: high}
+      - {t: 151.44, s: 5, f: 5, sure: high}
+      - {t: 151.65, s: 2, f: 6, sure: high}
+      - {t: 151.65, s: 3, f: 7, sure: high}
+      - {t: 151.65, s: 4, f: 7, sure: high}
+      - {t: 151.85, s: 2, f: 5, sure: high}
+      - {t: 151.85, s: 3, f: 5, sure: high}
+      - {t: 151.85, s: 4, f: 5, sure: high}
+      - {t: 152.26, s: 2, f: 3, sure: high}
+      - {t: 152.26, s: 3, f: 3, sure: high}
+      - {t: 152.26, s: 4, f: 3, sure: high}
+      - {t: 153.07, s: 2, f: 3, sure: high}
+      - {t: 153.07, s: 3, f: 3, sure: high}
+      - {t: 153.07, s: 4, f: 3, sure: high}
+      - {t: 153.27, s: 4, f: 3, sure: high}
+      - {t: 153.27, s: 5, f: 5, sure: high}
+      - {t: 153.47, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 153.67, s: 2, f: 6, sure: high}
+      - {t: 153.67, s: 3, f: 5, sure: high}
+      - {t: 153.67, s: 4, f: 7, sure: high}
+      - {t: 153.88, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 154.08, s: 2, f: 6, sure: high}
+      - {t: 154.08, s: 3, f: 5, sure: high}
+      - {t: 154.08, s: 4, f: 7, sure: high}
+      - {t: 154.28, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 154.28, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 154.49, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 154.69, s: 2, f: 5, sure: high}
+      - {t: 154.69, s: 3, f: 5, sure: high}
+      - {t: 154.69, s: 4, f: 5, sure: high}
+      - {t: 155.09, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 155.09, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 155.3, s: 3, f: 3, sure: high}
+      - {t: 155.3, s: 4, f: 3, sure: high}
+      - {t: 155.7, s: 2, f: 10, sure: high}
+      - {t: 155.7, s: 3, f: 10, sure: high}
+      - {t: 155.7, s: 4, f: 10, sure: high}
+      - {t: 155.9, s: 2, f: 8, sure: high}
+      - {t: 156.11, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 156.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 156.38, s: 2, f: 8, sure: high}
+      - {t: 156.38, s: 3, f: 9, sure: high}
+      - {t: 156.38, s: 4, f: 10, sure: high}
+      - {t: 156.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 156.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 157.22, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 157.22, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 157.32, s: 3, f: 7, sure: high}
+      - {t: 157.32, s: 4, f: 7, sure: high}
+      - {t: 157.32, s: 5, f: 5, sure: high}
+      - {t: 157.53, s: 2, f: 6, sure: high}
+      - {t: 157.53, s: 3, f: 7, sure: high}
+      - {t: 157.53, s: 4, f: 7, sure: high}
+      - {t: 157.73, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 157.73, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 157.73, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 157.93, s: 3, f: 7, sure: high}
+      - {t: 157.93, s: 4, f: 7, sure: high}
+      - {t: 157.93, s: 5, f: 5, sure: high}
+      - {t: 158.13, s: 2, f: 6, sure: high}
+      - {t: 158.13, s: 3, f: 7, sure: high}
+      - {t: 158.13, s: 4, f: 7, sure: high}
+      - {t: 158.34, s: 2, f: 5, sure: high}
+      - {t: 158.34, s: 3, f: 5, sure: high}
+      - {t: 158.34, s: 4, f: 5, sure: high}
+      - {t: 158.54, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 158.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 158.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 158.74, s: 2, f: 3, sure: high}
+      - {t: 158.74, s: 3, f: 3, sure: high}
+      - {t: 158.74, s: 4, f: 3, sure: high}
+      - {t: 159.55, s: 2, f: 3, sure: high}
+      - {t: 159.55, s: 3, f: 3, sure: high}
+      - {t: 159.55, s: 4, f: 3, sure: high}
+      - {t: 159.76, s: 4, f: 3, sure: high}
+      - {t: 159.76, s: 5, f: 5, sure: high}
+      - {t: 159.96, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 160.16, s: 2, f: 6, sure: high}
+      - {t: 160.16, s: 3, f: 5, sure: high}
+      - {t: 160.16, s: 4, f: 7, sure: high}
+      - {t: 160.36, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 160.57, s: 2, f: 6, sure: high}
+      - {t: 160.57, s: 3, f: 5, sure: high}
+      - {t: 160.57, s: 4, f: 7, sure: high}
+      - {t: 160.77, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 160.77, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 160.97, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 161.17, s: 2, f: 5, sure: high}
+      - {t: 161.17, s: 3, f: 5, sure: high}
+      - {t: 161.17, s: 4, f: 5, sure: high}
+      - {t: 161.58, s: 2, f: 5, sure: high}
+      - {t: 161.58, s: 3, f: 5, sure: high}
+      - {t: 161.78, s: 3, f: 5, sure: high}
+      - {t: 161.78, s: 4, f: 5, sure: high}
+      - {t: 161.99, s: 3, f: 0, sure: high}
+      - {t: 161.99, s: 4, f: 0, sure: high}
+      - {t: 162.19, s: 5, f: 7, sure: high}
+      - {t: 162.39, s: 4, f: 5, sure: high}
+      - {t: 162.59, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 162.8, s: 3, f: 5, sure: high}
+      - {t: 163.2, s: 3, f: 5, sure: high}
+      - {t: 163.4, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 163.4, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 163.4, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 163.61, s: 3, f: 0, sure: high}
+  - name: Verse 5
+    bars: 102 to 121
+    position: Frets 0 to 14
+    how: "In bars 104 to 106, jump to fret 12 and bend the B string a whole step. Then slide to fret 14 on the G string and return to the chord at fret 5."
+    notes:
+      - {t: 163.81, s: 3, f: 7, sure: high}
+      - {t: 163.81, s: 4, f: 7, sure: high}
+      - {t: 163.81, s: 5, f: 5, sure: high}
+      - {t: 164.01, s: 2, f: 6, sure: high}
+      - {t: 164.01, s: 3, f: 7, sure: high}
+      - {t: 164.01, s: 4, f: 7, sure: high}
+      - {t: 164.21, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 164.21, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 164.21, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 164.42, s: 2, f: 6, sure: high}
+      - {t: 164.42, s: 3, f: 7, sure: high}
+      - {t: 164.42, s: 4, f: 7, sure: high}
+      - {t: 164.62, s: 3, f: 7, sure: high}
+      - {t: 164.62, s: 4, f: 7, sure: high}
+      - {t: 164.62, s: 5, f: 5, sure: high}
+      - {t: 164.82, s: 2, f: 6, sure: high}
+      - {t: 164.82, s: 3, f: 7, sure: high}
+      - {t: 164.82, s: 4, f: 7, sure: high}
+      - {t: 165.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 165.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 165.03, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 165.23, s: 2, f: 5, sure: high}
+      - {t: 165.23, s: 3, f: 5, sure: high}
+      - {t: 165.23, s: 4, f: 5, sure: high}
+      - {t: 165.43, s: 3, f: 5, sure: high}
+      - {t: 165.43, s: 4, f: 5, sure: high}
+      - {t: 165.43, s: 5, f: 3, sure: high}
+      - {t: 165.63, s: 2, f: 5, sure: high}
+      - {t: 165.63, s: 3, f: 5, sure: high}
+      - {t: 165.63, s: 4, f: 5, sure: high}
+      - {t: 165.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 165.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 165.84, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 166.04, s: 2, f: 3, sure: high}
+      - {t: 166.04, s: 3, f: 3, sure: high}
+      - {t: 166.04, s: 4, f: 3, sure: high}
+      - {t: 166.24, s: 3, f: 3, sure: high}
+      - {t: 166.24, s: 4, f: 3, sure: high}
+      - {t: 166.24, s: 5, f: 1, sure: high}
+      - {t: 166.44, s: 2, f: 3, sure: high}
+      - {t: 166.44, s: 3, f: 3, sure: high}
+      - {t: 166.44, s: 4, f: 3, sure: high}
+      - {t: 166.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 166.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 166.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 166.85, s: 2, f: 2, sure: high}
+      - {t: 166.85, s: 3, f: 2, sure: high}
+      - {t: 166.85, s: 4, f: 2, sure: high}
+      - {t: 167.05, s: 2, f: 2, sure: high}
+      - {t: 167.05, s: 3, f: 2, sure: high}
+      - {t: 167.05, s: 4, f: 2, sure: high}
+      - {t: 167.05, s: 5, f: 0, sure: high}
+      - {t: 167.46, s: 2, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 168.67, s: 1, f: 12, sure: high}
+      - {t: 168.98, s: 2, f: 12, sure: high, bend: 2, hold: 0.35}
+      - {t: 169.69, s: 2, f: 10, sure: high}
+      - {t: 169.89, s: 3, f: 0, sure: high}
+      - {t: 170.09, s: 3, f: 14, sure: high, tech: "/", from: 12}
+      - {t: 170.5, s: 1, f: 13, sure: high, vib: true}
+      - {t: 171.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 171.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 171.51, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 171.71, s: 2, f: 5, sure: high}
+      - {t: 171.71, s: 3, f: 5, sure: high}
+      - {t: 171.71, s: 4, f: 5, sure: high}
+      - {t: 171.92, s: 3, f: 5, sure: high}
+      - {t: 171.92, s: 4, f: 5, sure: high}
+      - {t: 171.92, s: 5, f: 3, sure: high}
+      - {t: 172.12, s: 2, f: 5, sure: high}
+      - {t: 172.12, s: 3, f: 5, sure: high}
+      - {t: 172.12, s: 4, f: 5, sure: high}
+      - {t: 172.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 172.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 172.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 172.53, s: 2, f: 3, sure: high}
+      - {t: 172.53, s: 3, f: 3, sure: high}
+      - {t: 172.53, s: 4, f: 3, sure: high}
+      - {t: 172.73, s: 3, f: 3, sure: high}
+      - {t: 172.73, s: 4, f: 3, sure: high}
+      - {t: 172.73, s: 5, f: 1, sure: high}
+      - {t: 172.93, s: 2, f: 3, sure: high}
+      - {t: 172.93, s: 3, f: 3, sure: high}
+      - {t: 172.93, s: 4, f: 3, sure: high}
+      - {t: 173.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 173.13, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 173.13, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 173.54, s: 1, f: 12, sure: high}
+      - {t: 173.74, s: 1, f: 9, sure: high, tech: "p"}
+      - {t: 173.98, s: 2, f: 10, sure: high}
+      - {t: 174.15, s: 3, f: 9, sure: high}
+      - {t: 174.55, s: 3, f: 9, sure: high}
+      - {t: 174.76, s: 3, f: 9, sure: high}
+      - {t: 175.16, s: 3, f: 7, sure: high}
+      - {t: 175.36, s: 3, f: 6, sure: high}
+      - {t: 175.77, s: 1, f: 5, sure: high}
+      - {t: 176.38, s: 1, f: 8, sure: high}
+      - {t: 176.38, s: 2, f: 8, sure: high, bend: 2, hold: 0.5}
+      - {t: 178.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 178.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 178.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 178.2, s: 2, f: 6, sure: high}
+      - {t: 178.2, s: 3, f: 5, sure: high}
+      - {t: 178.2, s: 4, f: 7, sure: high}
+      - {t: 178.4, s: 3, f: 5, sure: high}
+      - {t: 178.4, s: 4, f: 7, sure: high}
+      - {t: 178.4, s: 5, f: 8, sure: high}
+      - {t: 178.61, s: 2, f: 6, sure: high}
+      - {t: 178.61, s: 3, f: 5, sure: high}
+      - {t: 178.61, s: 4, f: 7, sure: high}
+      - {t: 178.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 178.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 178.81, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 179.01, s: 2, f: 6, sure: high}
+      - {t: 179.01, s: 3, f: 5, sure: high}
+      - {t: 179.01, s: 4, f: 7, sure: high}
+      - {t: 179.21, s: 3, f: 5, sure: high}
+      - {t: 179.21, s: 4, f: 7, sure: high}
+      - {t: 179.21, s: 5, f: 8, sure: high}
+      - {t: 179.42, s: 3, f: 5, sure: high}
+      - {t: 179.42, s: 4, f: 7, sure: high}
+      - {t: 179.42, s: 5, f: 8, sure: high}
+      - {t: 179.52, s: 2, f: 6, sure: high}
+      - {t: 179.52, s: 3, f: 5, sure: high}
+      - {t: 179.52, s: 4, f: 7, sure: high}
+      - {t: 179.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 179.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 179.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 179.82, s: 2, f: 0, sure: high}
+      - {t: 179.82, s: 3, f: 0, sure: high}
+      - {t: 179.82, s: 4, f: 0, sure: high}
+      - {t: 180.03, s: 3, f: 5, sure: high}
+      - {t: 180.03, s: 4, f: 5, sure: high}
+      - {t: 180.03, s: 5, f: 7, sure: high}
+      - {t: 180.23, s: 2, f: 5, sure: high}
+      - {t: 180.23, s: 3, f: 5, sure: high}
+      - {t: 180.23, s: 4, f: 5, sure: high}
+      - {t: 180.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 180.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 180.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 180.63, s: 2, f: 5, sure: high}
+      - {t: 180.63, s: 3, f: 5, sure: high}
+      - {t: 180.63, s: 4, f: 5, sure: high}
+      - {t: 180.84, s: 3, f: 5, sure: high}
+      - {t: 180.84, s: 4, f: 5, sure: high}
+      - {t: 180.84, s: 5, f: 7, sure: high}
+      - {t: 181.04, s: 2, f: 5, sure: high}
+      - {t: 181.04, s: 3, f: 5, sure: high}
+      - {t: 181.04, s: 4, f: 5, sure: high}
+      - {t: 181.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 181.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 181.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 181.44, s: 2, f: 5, sure: high}
+      - {t: 181.44, s: 3, f: 5, sure: high}
+      - {t: 181.44, s: 4, f: 5, sure: high}
+      - {t: 181.65, s: 3, f: 7, sure: high}
+      - {t: 181.85, s: 3, f: 9, sure: high, tech: "/"}
+      - {t: 182.05, s: 2, f: 7, sure: high}
+      - {t: 182.26, s: 3, f: 9, sure: high}
+      - {t: 182.46, s: 3, f: 7, sure: high, tech: "\\"}
+      - {t: 182.76, s: 2, f: 6, sure: high}
+      - {t: 182.76, s: 3, f: 7, sure: high}
+      - {t: 182.96, s: 2, f: 6, sure: high}
+      - {t: 182.96, s: 3, f: 7, sure: high}
+      - {t: 183.27, s: 2, f: 6, sure: high, vib: true}
+      - {t: 183.27, s: 3, f: 7, sure: high}
+      - {t: 183.88, s: 2, f: 3, sure: high}
+      - {t: 183.88, s: 3, f: 3, sure: high}
+      - {t: 183.88, s: 4, f: 3, sure: high}
+      - {t: 184.08, s: 4, f: 3, sure: high}
+      - {t: 184.08, s: 5, f: 5, sure: high}
+      - {t: 184.08, s: 6, f: 6, sure: high}
+      - {t: 184.28, s: 2, f: 3, sure: high}
+      - {t: 184.28, s: 3, f: 3, sure: high}
+      - {t: 184.28, s: 4, f: 3, sure: high}
+      - {t: 184.48, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 184.48, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 184.48, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 184.69, s: 2, f: 3, sure: high}
+      - {t: 184.69, s: 3, f: 3, sure: high}
+      - {t: 184.69, s: 4, f: 3, sure: high}
+      - {t: 184.89, s: 4, f: 3, sure: high}
+      - {t: 184.89, s: 5, f: 5, sure: high}
+      - {t: 184.89, s: 6, f: 6, sure: high}
+      - {t: 185.09, s: 2, f: 3, sure: high}
+      - {t: 185.09, s: 3, f: 3, sure: high}
+      - {t: 185.09, s: 4, f: 3, sure: high}
+      - {t: 185.3, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 185.3, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 185.3, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 185.5, s: 2, f: 3, sure: high}
+      - {t: 185.5, s: 3, f: 3, sure: high}
+      - {t: 185.5, s: 4, f: 3, sure: high}
+      - {t: 185.7, s: 4, f: 3, sure: high}
+      - {t: 185.7, s: 5, f: 5, sure: high}
+      - {t: 185.7, s: 6, f: 6, sure: high}
+      - {t: 185.9, s: 2, f: 3, sure: high}
+      - {t: 185.9, s: 3, f: 3, sure: high}
+      - {t: 185.9, s: 4, f: 3, sure: high}
+      - {t: 186.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 186.11, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 186.11, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 186.51, s: 3, f: 7, sure: high}
+      - {t: 186.51, s: 4, f: 7, sure: high}
+      - {t: 186.51, s: 5, f: 5, sure: high}
+      - {t: 186.71, s: 2, f: 6, sure: high}
+      - {t: 186.71, s: 3, f: 7, sure: high}
+      - {t: 186.71, s: 4, f: 7, sure: high}
+      - {t: 186.92, s: 4, f: 5, sure: high}
+      - {t: 187.12, s: 4, f: 7, sure: high, tech: "/"}
+      - {t: 187.32, s: 3, f: 7, sure: high}
+      - {t: 187.53, s: 4, f: 7, sure: high}
+      - {t: 187.73, s: 3, f: 10, sure: high}
+      - {t: 187.93, s: 3, f: 7, sure: high}
+      - {t: 188.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 188.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 188.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 188.74, s: 2, f: 3, sure: high}
+      - {t: 188.74, s: 3, f: 3, sure: high}
+      - {t: 188.74, s: 4, f: 3, sure: high}
+      - {t: 188.94, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 188.94, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 188.94, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 189.15, s: 2, f: 6, sure: high}
+      - {t: 189.15, s: 3, f: 3, sure: high}
+      - {t: 189.15, s: 4, f: 3, sure: high}
+      - {t: 189.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 189.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 189.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 189.55, s: 2, f: 3, sure: high}
+      - {t: 189.55, s: 3, f: 3, sure: high}
+      - {t: 189.55, s: 4, f: 3, sure: high}
+      - {t: 189.76, s: 2, f: 3, sure: high}
+      - {t: 189.76, s: 3, f: 3, sure: high}
+      - {t: 189.76, s: 4, f: 3, sure: high}
+      - {t: 189.96, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 189.96, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 189.96, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 190.16, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 190.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 190.16, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 190.36, s: 2, f: 5, sure: high}
+      - {t: 190.36, s: 3, f: 5, sure: high}
+      - {t: 190.36, s: 4, f: 5, sure: high}
+      - {t: 190.57, s: 2, f: 5, sure: high}
+      - {t: 190.57, s: 3, f: 5, sure: high}
+      - {t: 190.57, s: 4, f: 5, sure: high}
+      - {t: 190.77, s: 2, f: 5, sure: high}
+      - {t: 190.77, s: 3, f: 5, sure: high}
+      - {t: 190.77, s: 4, f: 5, sure: high}
+      - {t: 190.97, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 190.97, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 190.97, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 191.17, s: 2, f: 5, sure: high}
+      - {t: 191.17, s: 3, f: 5, sure: high}
+      - {t: 191.17, s: 4, f: 5, sure: high}
+      - {t: 191.38, s: 2, f: 5, sure: high}
+      - {t: 191.38, s: 3, f: 5, sure: high}
+      - {t: 191.38, s: 4, f: 5, sure: high}
+      - {t: 191.58, s: 2, f: 5, sure: high}
+      - {t: 191.58, s: 3, f: 5, sure: high}
+      - {t: 191.58, s: 4, f: 5, sure: high}
+      - {t: 191.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 191.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 191.78, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 191.98, s: 2, f: 3, sure: high}
+      - {t: 191.98, s: 3, f: 3, sure: high}
+      - {t: 191.98, s: 4, f: 3, sure: high}
+      - {t: 192.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 192.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 192.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 192.39, s: 2, f: 6, sure: high}
+      - {t: 192.39, s: 3, f: 3, sure: high}
+      - {t: 192.39, s: 4, f: 3, sure: high}
+      - {t: 192.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 192.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 192.59, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 192.8, s: 2, f: 3, sure: high}
+      - {t: 192.8, s: 3, f: 3, sure: high}
+      - {t: 192.8, s: 4, f: 3, sure: high}
+      - {t: 193.0, s: 2, f: 3, sure: high}
+      - {t: 193.0, s: 3, f: 3, sure: high}
+      - {t: 193.0, s: 4, f: 3, sure: high}
+      - {t: 193.2, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 193.2, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 193.2, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 193.4, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 193.4, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 193.4, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 193.61, s: 2, f: 5, sure: high}
+      - {t: 193.61, s: 3, f: 5, sure: high}
+      - {t: 193.61, s: 4, f: 5, sure: high}
+      - {t: 193.81, s: 2, f: 5, sure: high}
+      - {t: 193.81, s: 3, f: 5, sure: high}
+      - {t: 193.81, s: 4, f: 5, sure: high}
+      - {t: 194.01, s: 2, f: 5, sure: high}
+      - {t: 194.01, s: 3, f: 5, sure: high}
+      - {t: 194.01, s: 4, f: 5, sure: high}
+      - {t: 194.21, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 194.21, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 194.21, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 194.42, s: 2, f: 5, sure: high}
+      - {t: 194.42, s: 3, f: 5, sure: high}
+      - {t: 194.42, s: 4, f: 5, sure: high}
+      - {t: 194.62, s: 2, f: 5, sure: high}
+      - {t: 194.62, s: 3, f: 5, sure: high}
+      - {t: 194.62, s: 4, f: 5, sure: high}
+      - {t: 194.82, s: 2, f: 5, sure: high}
+      - {t: 194.82, s: 3, f: 5, sure: high}
+      - {t: 194.82, s: 4, f: 5, sure: high}
+      - {t: 195.03, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 195.03, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 195.03, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 195.23, s: 2, f: 5, sure: high}
+      - {t: 195.23, s: 3, f: 5, sure: high}
+      - {t: 195.23, s: 4, f: 5, sure: high}
+      - {t: 195.43, s: 2, f: 5, sure: high}
+      - {t: 195.43, s: 3, f: 5, sure: high}
+      - {t: 195.43, s: 4, f: 5, sure: high}
+      - {t: 195.63, s: 2, f: 5, sure: high}
+      - {t: 195.63, s: 3, f: 5, sure: high}
+      - {t: 195.63, s: 4, f: 5, sure: high}
+      - {t: 195.84, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 195.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 195.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 196.04, s: 3, f: 0, sure: high}
+      - {t: 196.04, s: 4, f: 0, sure: high}
+  - name: Riff 3
+    bars: 122 to 129
+    position: Frets 0 to 10
+    how: "Play the riff again. Use the last two muted hits to move the hand to fret 12 for the solo."
+    notes:
+      - {t: 196.24, s: 3, f: 7, sure: high}
+      - {t: 196.24, s: 4, f: 7, sure: high}
+      - {t: 196.24, s: 5, f: 5, sure: high}
+      - {t: 196.44, s: 2, f: 6, sure: high}
+      - {t: 196.44, s: 3, f: 7, sure: high}
+      - {t: 196.44, s: 4, f: 7, sure: high}
+      - {t: 196.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 196.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 196.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 196.85, s: 4, f: 7, sure: high}
+      - {t: 196.85, s: 5, f: 5, sure: high}
+      - {t: 197.05, s: 2, f: 6, sure: high}
+      - {t: 197.05, s: 3, f: 7, sure: high}
+      - {t: 197.05, s: 4, f: 7, sure: high}
+      - {t: 197.26, s: 2, f: 5, sure: high}
+      - {t: 197.26, s: 3, f: 5, sure: high}
+      - {t: 197.26, s: 4, f: 5, sure: high}
+      - {t: 197.66, s: 2, f: 3, sure: high}
+      - {t: 197.66, s: 3, f: 3, sure: high}
+      - {t: 197.66, s: 4, f: 3, sure: high}
+      - {t: 198.47, s: 2, f: 3, sure: high}
+      - {t: 198.47, s: 3, f: 3, sure: high}
+      - {t: 198.47, s: 4, f: 3, sure: high}
+      - {t: 198.67, s: 4, f: 3, sure: high}
+      - {t: 198.67, s: 5, f: 5, sure: high}
+      - {t: 198.88, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 199.08, s: 2, f: 6, sure: high}
+      - {t: 199.08, s: 3, f: 5, sure: high}
+      - {t: 199.08, s: 4, f: 7, sure: high}
+      - {t: 199.28, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 199.48, s: 2, f: 6, sure: high}
+      - {t: 199.48, s: 3, f: 5, sure: high}
+      - {t: 199.48, s: 4, f: 7, sure: high}
+      - {t: 199.69, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 199.69, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 199.89, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 200.09, s: 2, f: 5, sure: high}
+      - {t: 200.09, s: 3, f: 5, sure: high}
+      - {t: 200.09, s: 4, f: 5, sure: high}
+      - {t: 200.5, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 200.7, s: 3, f: 3, sure: high}
+      - {t: 200.7, s: 4, f: 3, sure: high}
+      - {t: 201.11, s: 2, f: 10, sure: high}
+      - {t: 201.31, s: 2, f: 8, sure: high}
+      - {t: 201.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 201.51, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 201.78, s: 2, f: 8, sure: high}
+      - {t: 201.78, s: 3, f: 9, sure: high}
+      - {t: 201.78, s: 4, f: 10, sure: high}
+      - {t: 202.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 202.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 202.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 202.53, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 202.53, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 202.53, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 202.73, s: 3, f: 7, sure: high}
+      - {t: 202.73, s: 4, f: 7, sure: high}
+      - {t: 202.73, s: 5, f: 5, sure: high}
+      - {t: 202.93, s: 2, f: 6, sure: high}
+      - {t: 202.93, s: 3, f: 7, sure: high}
+      - {t: 202.93, s: 4, f: 7, sure: high}
+      - {t: 203.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 203.13, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 203.13, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 203.34, s: 4, f: 7, sure: high}
+      - {t: 203.34, s: 5, f: 5, sure: high}
+      - {t: 203.54, s: 2, f: 6, sure: high}
+      - {t: 203.54, s: 3, f: 7, sure: high}
+      - {t: 203.54, s: 4, f: 7, sure: high}
+      - {t: 203.74, s: 2, f: 5, sure: high}
+      - {t: 203.74, s: 3, f: 5, sure: high}
+      - {t: 203.74, s: 4, f: 5, sure: high}
+      - {t: 203.94, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 203.94, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 203.94, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 204.15, s: 2, f: 3, sure: high}
+      - {t: 204.15, s: 3, f: 3, sure: high}
+      - {t: 204.15, s: 4, f: 3, sure: high}
+      - {t: 204.62, s: 2, f: 3, sure: high}
+      - {t: 204.62, s: 3, f: 3, sure: high}
+      - {t: 204.62, s: 4, f: 3, sure: high}
+      - {t: 204.75, s: 4, f: 3, sure: high}
+      - {t: 204.75, s: 5, f: 5, sure: high}
+      - {t: 204.96, s: 2, f: 3, sure: high}
+      - {t: 204.96, s: 3, f: 3, sure: high}
+      - {t: 204.96, s: 4, f: 3, sure: high}
+      - {t: 205.16, s: 4, f: 3, sure: high}
+      - {t: 205.16, s: 5, f: 5, sure: high}
+      - {t: 205.36, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 205.57, s: 2, f: 6, sure: high}
+      - {t: 205.57, s: 3, f: 5, sure: high}
+      - {t: 205.57, s: 4, f: 7, sure: high}
+      - {t: 205.77, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 205.97, s: 2, f: 6, sure: high}
+      - {t: 205.97, s: 3, f: 5, sure: high}
+      - {t: 205.97, s: 4, f: 7, sure: high}
+      - {t: 206.17, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 206.17, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 206.38, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 206.58, s: 2, f: 5, sure: high}
+      - {t: 206.58, s: 3, f: 5, sure: high}
+      - {t: 206.58, s: 4, f: 5, sure: high}
+      - {t: 206.98, s: 2, f: 5, sure: high}
+      - {t: 206.98, s: 3, f: 5, sure: high}
+      - {t: 207.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 207.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 207.39, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 207.39, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 207.59, s: 5, f: 7, sure: high}
+      - {t: 207.8, s: 4, f: 5, sure: high}
+      - {t: 208.0, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 208.2, s: 3, f: 5, sure: high}
+      - {t: 208.61, s: 3, f: 5, sure: high}
+      - {t: 208.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 209.01, s: 3, f: 0, tech: "x", sure: high}
+  - name: First solo, part 1
+    bars: 130 to 139
+    position: Frets 9 to 13
+    how: "Bend fret 12 of the G string a whole step with three fingers. In bars 132 to 134, play the arpeggios one finger for each string. Let the notes at frets 9 and 10 speak clearly."
+    notes:
+      - {t: 209.32, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 210.33, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 210.57, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 210.9, s: 3, f: 12, sure: high, bend: 2, hold: 0.25}
+      - {t: 211.44, s: 3, f: 10, sure: high}
+      - {t: 211.55, s: 3, f: 12, sure: high, tech: "h"}
+      - {t: 211.71, s: 3, f: 10, sure: high, tech: "p", vib: true}
+      - {t: 212.25, s: 3, f: 9, sure: high}
+      - {t: 212.36, s: 3, f: 10, sure: high, tech: "h"}
+      - {t: 212.46, s: 3, f: 9, sure: high, vib: true, tech: "p"}
+      - {t: 213.27, s: 4, f: 0, sure: high}
+      - {t: 213.47, s: 6, f: 12, sure: high}
+      - {t: 213.67, s: 5, f: 12, sure: high}
+      - {t: 213.88, s: 4, f: 11, sure: high}
+      - {t: 214.08, s: 3, f: 9, sure: high}
+      - {t: 214.35, s: 2, f: 10, sure: high}
+      - {t: 214.69, s: 1, f: 9, sure: high}
+      - {t: 214.96, s: 1, f: 12, sure: high, bend: 1, hold: 0.2}
+      - {t: 215.7, s: 1, f: 10, sure: high}
+      - {t: 216.0, s: 2, f: 10, sure: high}
+      - {t: 216.31, s: 3, f: 10, sure: high}
+      - {t: 216.58, s: 4, f: 12, sure: high}
+      - {t: 217.12, s: 2, f: 10, sure: high}
+      - {t: 217.39, s: 2, f: 13, sure: high, vib: true}
+      - {t: 217.93, s: 2, f: 11, sure: high}
+      - {t: 218.03, s: 2, f: 13, sure: high, tech: "h"}
+      - {t: 218.17, s: 2, f: 11, sure: high, tech: "p", vib: true}
+      - {t: 218.74, s: 2, f: 9, sure: high}
+      - {t: 219.05, s: 2, f: 10, sure: high, vib: true}
+      - {t: 219.75, s: 3, f: 0, sure: high}
+      - {t: 219.96, s: 2, f: 11, sure: high}
+      - {t: 220.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 220.36, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 220.57, s: 2, f: 9, sure: high}
+      - {t: 220.84, s: 2, f: 10, sure: high}
+      - {t: 221.24, s: 2, f: 10, sure: high}
+      - {t: 221.44, s: 2, f: 10, sure: high}
+      - {t: 221.65, s: 2, f: 10, sure: high}
+      - {t: 221.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 221.98, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 222.25, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 222.59, s: 2, f: 13, sure: high}
+      - {t: 222.86, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 223.2, s: 1, f: 13, sure: high}
+      - {t: 223.4, s: 2, f: 13, sure: high}
+      - {t: 223.61, s: 3, f: 12, sure: high, bend: 2, hold: 0.2}
+      - {t: 224.08, s: 3, f: 10, sure: high, vib: true}
+      - {t: 224.48, s: 3, f: 10, sure: high}
+      - {t: 225.02, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 225.23, s: 2, f: 0, tech: "x", sure: high}
+  - name: First solo, part 2
+    bars: 140 to 149
+    position: Frets 3 to 14
+    how: "Bend fret 13 of the B string a whole step. In bars 145 to 148, move down to fret 3 and play the B flat and C arpeggios. End with the bends at fret 7."
+    notes:
+      - {t: 225.5, s: 1, f: 13, sure: high}
+      - {t: 225.73, s: 1, f: 12, sure: high}
+      - {t: 226.04, s: 2, f: 13, sure: high}
+      - {t: 226.24, s: 3, f: 12, sure: high}
+      - {t: 226.51, s: 3, f: 14, sure: high}
+      - {t: 226.85, s: 3, f: 12, sure: high, tech: "p"}
+      - {t: 227.05, s: 2, f: 13, sure: high}
+      - {t: 227.32, s: 2, f: 13, sure: high, vib: true}
+      - {t: 227.73, s: 2, f: 13, sure: high}
+      - {t: 228.07, s: 3, f: 0, sure: high}
+      - {t: 228.27, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 228.47, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 228.77, s: 2, f: 13, sure: high, bend: 2, hold: 9}
+      - {t: 229.55, s: 2, f: 13, sure: high, bend: 2, hold: 0.2}
+      - {t: 229.89, s: 2, f: 11, sure: high}
+      - {t: 230.09, s: 2, f: 13, sure: high, bend: 2, hold: 9}
+      - {t: 230.6, s: 2, f: 13, sure: high, bend: 2, hold: 0.5}
+      - {t: 231.71, s: 2, f: 10, sure: high}
+      - {t: 231.92, s: 1, f: 13, sure: high}
+      - {t: 232.12, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 232.32, s: 2, f: 10, sure: high}
+      - {t: 232.52, s: 1, f: 10, sure: high}
+      - {t: 232.73, s: 2, f: 13, sure: high, bend: 2, hold: 9}
+      - {t: 233.13, s: 2, f: 10, sure: high}
+      - {t: 233.34, s: 2, f: 10, sure: high}
+      - {t: 233.54, s: 3, f: 12, sure: high}
+      - {t: 233.74, s: 3, f: 10, sure: high}
+      - {t: 234.15, s: 4, f: 3, sure: high}
+      - {t: 234.35, s: 3, f: 3, sure: high}
+      - {t: 234.55, s: 2, f: 3, sure: high}
+      - {t: 234.75, s: 2, f: 6, sure: high}
+      - {t: 234.96, s: 2, f: 3, sure: high}
+      - {t: 235.16, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 235.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 235.16, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 235.36, s: 4, f: 5, sure: high}
+      - {t: 235.46, s: 3, f: 5, sure: high}
+      - {t: 235.57, s: 2, f: 5, sure: high}
+      - {t: 235.77, s: 2, f: 6, sure: high}
+      - {t: 235.97, s: 2, f: 8, sure: high, tech: "/"}
+      - {t: 236.17, s: 2, f: 6, sure: high}
+      - {t: 236.58, s: 2, f: 5, sure: high}
+      - {t: 236.78, s: 2, f: 6, sure: high}
+      - {t: 236.98, s: 2, f: 8, sure: high, tech: "/"}
+      - {t: 237.19, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 237.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 237.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 237.39, s: 4, f: 3, sure: high}
+      - {t: 237.59, s: 3, f: 3, sure: high}
+      - {t: 237.8, s: 2, f: 3, sure: high}
+      - {t: 238.0, s: 2, f: 6, sure: high}
+      - {t: 238.2, s: 2, f: 3, sure: high}
+      - {t: 238.4, s: 4, f: 5, sure: high}
+      - {t: 238.61, s: 2, f: 5, sure: high}
+      - {t: 238.81, s: 4, f: 5, sure: high}
+      - {t: 239.01, s: 3, f: 5, sure: high}
+      - {t: 239.42, s: 3, f: 7, sure: high}
+      - {t: 239.82, s: 3, f: 5, sure: high}
+      - {t: 240.02, s: 3, f: 7, sure: high, bend: 2, hold: 9}
+      - {t: 240.43, s: 2, f: 8, sure: high}
+      - {t: 240.63, s: 3, f: 7, sure: high, bend: 2, hold: 0.15}
+      - {t: 241.04, s: 3, f: 5, sure: high}
+      - {t: 241.24, s: 3, f: 7, sure: high, vib: true}
+      - {t: 241.44, s: 3, f: 7, sure: high}
+  - name: Riff 4
+    bars: 150 to 157
+    position: Frets 0 to 10
+    how: "Slide down from the last solo note into a muted hit. Then play the riff again."
+    notes:
+      - {t: 241.71, s: 3, f: 7, sure: high}
+      - {t: 242.05, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 242.05, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 242.05, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 242.46, s: 2, f: 6, sure: high}
+      - {t: 242.46, s: 3, f: 7, sure: high}
+      - {t: 242.46, s: 4, f: 7, sure: high}
+      - {t: 242.66, s: 2, f: 5, sure: high}
+      - {t: 242.66, s: 3, f: 5, sure: high}
+      - {t: 242.66, s: 4, f: 5, sure: high}
+      - {t: 243.07, s: 2, f: 3, sure: high}
+      - {t: 243.07, s: 3, f: 3, sure: high}
+      - {t: 243.07, s: 4, f: 3, sure: high}
+      - {t: 243.88, s: 2, f: 3, sure: high}
+      - {t: 243.88, s: 3, f: 3, sure: high}
+      - {t: 243.88, s: 4, f: 3, sure: high}
+      - {t: 244.08, s: 4, f: 3, sure: high}
+      - {t: 244.08, s: 5, f: 5, sure: high}
+      - {t: 244.28, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 244.48, s: 2, f: 6, sure: high}
+      - {t: 244.48, s: 3, f: 5, sure: high}
+      - {t: 244.48, s: 4, f: 7, sure: high}
+      - {t: 244.69, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 244.89, s: 2, f: 6, sure: high}
+      - {t: 244.89, s: 3, f: 5, sure: high}
+      - {t: 244.89, s: 4, f: 7, sure: high}
+      - {t: 245.09, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 245.09, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 245.29, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 245.29, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 245.29, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 245.5, s: 2, f: 5, sure: high}
+      - {t: 245.5, s: 3, f: 5, sure: high}
+      - {t: 245.5, s: 4, f: 5, sure: high}
+      - {t: 245.9, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 245.9, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 246.11, s: 2, f: 3, sure: high}
+      - {t: 246.11, s: 3, f: 3, sure: high}
+      - {t: 246.11, s: 4, f: 3, sure: high}
+      - {t: 246.51, s: 2, f: 10, sure: high}
+      - {t: 246.51, s: 3, f: 10, sure: high}
+      - {t: 246.51, s: 4, f: 10, sure: high}
+      - {t: 246.71, s: 2, f: 8, sure: high}
+      - {t: 246.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 246.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 247.12, s: 2, f: 8, sure: high}
+      - {t: 247.12, s: 3, f: 9, sure: high}
+      - {t: 247.73, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 247.73, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 247.73, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 247.93, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 247.93, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 247.93, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 248.13, s: 3, f: 7, sure: high}
+      - {t: 248.13, s: 4, f: 7, sure: high}
+      - {t: 248.13, s: 5, f: 5, sure: high}
+      - {t: 248.34, s: 2, f: 6, sure: high}
+      - {t: 248.34, s: 3, f: 7, sure: high}
+      - {t: 248.34, s: 4, f: 7, sure: high}
+      - {t: 248.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 248.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 248.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 248.74, s: 3, f: 7, sure: high}
+      - {t: 248.74, s: 4, f: 7, sure: high}
+      - {t: 248.74, s: 5, f: 5, sure: high}
+      - {t: 248.94, s: 2, f: 6, sure: high}
+      - {t: 248.94, s: 3, f: 7, sure: high}
+      - {t: 248.94, s: 4, f: 7, sure: high}
+      - {t: 249.15, s: 2, f: 5, sure: high}
+      - {t: 249.15, s: 3, f: 5, sure: high}
+      - {t: 249.15, s: 4, f: 5, sure: high}
+      - {t: 249.35, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 249.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 249.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 249.55, s: 2, f: 3, sure: high}
+      - {t: 249.55, s: 3, f: 3, sure: high}
+      - {t: 249.55, s: 4, f: 3, sure: high}
+      - {t: 250.36, s: 2, f: 3, sure: high}
+      - {t: 250.36, s: 3, f: 3, sure: high}
+      - {t: 250.36, s: 4, f: 3, sure: high}
+      - {t: 250.57, s: 4, f: 3, sure: high}
+      - {t: 250.57, s: 5, f: 5, sure: high}
+      - {t: 250.77, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 250.97, s: 2, f: 6, sure: high}
+      - {t: 250.97, s: 3, f: 5, sure: high}
+      - {t: 250.97, s: 4, f: 7, sure: high}
+      - {t: 251.17, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 251.38, s: 2, f: 6, sure: high}
+      - {t: 251.38, s: 3, f: 5, sure: high}
+      - {t: 251.38, s: 4, f: 7, sure: high}
+      - {t: 251.58, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 251.58, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 251.78, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 251.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 251.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 251.98, s: 2, f: 5, sure: high}
+      - {t: 251.98, s: 3, f: 5, sure: high}
+      - {t: 251.98, s: 4, f: 5, sure: high}
+      - {t: 252.39, s: 2, f: 5, sure: high}
+      - {t: 252.39, s: 3, f: 5, sure: high}
+      - {t: 252.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 252.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 252.79, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 252.79, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 253.0, s: 5, f: 7, sure: high}
+      - {t: 253.13, s: 4, f: 5, sure: high}
+      - {t: 253.34, s: 3, f: 5, sure: high}
+      - {t: 253.4, s: 4, f: 7, sure: high}
+      - {t: 253.61, s: 3, f: 5, sure: high}
+      - {t: 254.01, s: 3, f: 5, sure: high}
+      - {t: 254.21, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 254.21, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 254.42, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 254.42, s: 4, f: 0, tech: "x", sure: high}
+  - name: Verse 6
+    bars: 158 to 177
+    position: Frets 0 to 17
+    how: "In bars 160 to 162, slide the pair on the B and D strings from fret 12 to 14 and then to 17. Use the first and third fingers."
+    notes:
+      - {t: 254.62, s: 3, f: 7, sure: high}
+      - {t: 254.62, s: 4, f: 7, sure: high}
+      - {t: 254.62, s: 5, f: 5, sure: high}
+      - {t: 254.82, s: 2, f: 6, sure: high}
+      - {t: 254.82, s: 3, f: 7, sure: high}
+      - {t: 254.82, s: 4, f: 7, sure: high}
+      - {t: 255.02, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 255.02, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 255.02, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 255.23, s: 2, f: 6, sure: high}
+      - {t: 255.23, s: 3, f: 7, sure: high}
+      - {t: 255.23, s: 4, f: 7, sure: high}
+      - {t: 255.43, s: 3, f: 5, sure: high}
+      - {t: 255.43, s: 4, f: 5, sure: high}
+      - {t: 255.43, s: 5, f: 5, sure: high}
+      - {t: 255.63, s: 3, f: 7, sure: high}
+      - {t: 255.63, s: 4, f: 7, sure: high}
+      - {t: 255.63, s: 5, f: 5, sure: high}
+      - {t: 255.84, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 255.84, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 255.84, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 256.04, s: 2, f: 5, sure: high}
+      - {t: 256.04, s: 3, f: 5, sure: high}
+      - {t: 256.04, s: 4, f: 5, sure: high}
+      - {t: 256.24, s: 3, f: 5, sure: high}
+      - {t: 256.24, s: 4, f: 5, sure: high}
+      - {t: 256.24, s: 5, f: 3, sure: high}
+      - {t: 256.44, s: 2, f: 5, sure: high}
+      - {t: 256.44, s: 3, f: 5, sure: high}
+      - {t: 256.44, s: 4, f: 5, sure: high}
+      - {t: 256.65, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 256.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 256.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 256.85, s: 2, f: 3, sure: high}
+      - {t: 256.85, s: 3, f: 3, sure: high}
+      - {t: 256.85, s: 4, f: 3, sure: high}
+      - {t: 257.05, s: 3, f: 3, sure: high}
+      - {t: 257.05, s: 4, f: 3, sure: high}
+      - {t: 257.05, s: 5, f: 1, sure: high}
+      - {t: 257.25, s: 2, f: 3, sure: high}
+      - {t: 257.25, s: 3, f: 3, sure: high}
+      - {t: 257.25, s: 4, f: 3, sure: high}
+      - {t: 257.46, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 257.46, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 257.46, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 257.66, s: 2, f: 2, sure: high}
+      - {t: 257.66, s: 3, f: 2, sure: high}
+      - {t: 257.66, s: 4, f: 2, sure: high}
+      - {t: 257.86, s: 3, f: 2, sure: high}
+      - {t: 257.86, s: 4, f: 2, sure: high}
+      - {t: 257.86, s: 5, f: 0, sure: high}
+      - {t: 258.07, s: 2, f: 2, sure: high}
+      - {t: 258.07, s: 3, f: 2, sure: high}
+      - {t: 258.07, s: 4, f: 2, sure: high}
+      - {t: 258.27, s: 4, f: 5, sure: high}
+      - {t: 258.47, s: 4, f: 11, sure: high, tech: "/"}
+      - {t: 258.67, s: 2, f: 10, sure: high}
+      - {t: 258.88, s: 4, f: 11, sure: high}
+      - {t: 259.08, s: 2, f: 12, sure: high}
+      - {t: 259.28, s: 4, f: 12, sure: high}
+      - {t: 259.48, s: 2, f: 14, sure: high}
+      - {t: 259.48, s: 4, f: 14, sure: high, tech: "/"}
+      - {t: 259.75, s: 2, f: 14, sure: high}
+      - {t: 259.75, s: 4, f: 14, sure: high}
+      - {t: 260.09, s: 2, f: 14, sure: high}
+      - {t: 260.09, s: 4, f: 14, sure: high}
+      - {t: 260.29, s: 2, f: 17, sure: high, tech: "/"}
+      - {t: 260.29, s: 4, f: 17, sure: high, tech: "/"}
+      - {t: 260.57, s: 2, f: 17, sure: high}
+      - {t: 260.9, s: 4, f: 15, sure: high}
+      - {t: 261.21, s: 2, f: 15, sure: high}
+      - {t: 262.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 262.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 262.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 262.52, s: 2, f: 5, sure: high}
+      - {t: 262.52, s: 3, f: 5, sure: high}
+      - {t: 262.52, s: 4, f: 5, sure: high}
+      - {t: 262.73, s: 3, f: 5, sure: high}
+      - {t: 262.73, s: 4, f: 5, sure: high}
+      - {t: 262.73, s: 5, f: 3, sure: high}
+      - {t: 262.93, s: 2, f: 5, sure: high}
+      - {t: 262.93, s: 3, f: 5, sure: high}
+      - {t: 262.93, s: 4, f: 5, sure: high}
+      - {t: 263.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 263.13, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 263.13, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 263.34, s: 2, f: 3, sure: high}
+      - {t: 263.34, s: 3, f: 3, sure: high}
+      - {t: 263.34, s: 4, f: 3, sure: high}
+      - {t: 263.54, s: 3, f: 3, sure: high}
+      - {t: 263.54, s: 4, f: 3, sure: high}
+      - {t: 263.54, s: 5, f: 1, sure: high}
+      - {t: 263.74, s: 2, f: 3, sure: high}
+      - {t: 263.74, s: 3, f: 3, sure: high}
+      - {t: 263.74, s: 4, f: 3, sure: high}
+      - {t: 263.74, s: 5, f: 1, sure: high}
+      - {t: 263.94, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 263.94, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 263.94, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 264.15, s: 2, f: 2, sure: high}
+      - {t: 264.15, s: 3, f: 2, sure: high}
+      - {t: 264.15, s: 4, f: 2, sure: high}
+      - {t: 264.35, s: 2, f: 2, sure: high}
+      - {t: 264.35, s: 3, f: 2, sure: high}
+      - {t: 264.35, s: 4, f: 2, sure: high}
+      - {t: 264.35, s: 5, f: 0, sure: high}
+      - {t: 264.55, s: 2, f: 2, sure: high}
+      - {t: 264.55, s: 3, f: 2, sure: high}
+      - {t: 264.55, s: 4, f: 2, sure: high}
+      - {t: 264.75, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 264.75, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 264.75, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 264.96, s: 1, f: 9, sure: high}
+      - {t: 264.96, s: 2, f: 8, sure: high}
+      - {t: 264.96, s: 3, f: 9, sure: high}
+      - {t: 265.06, s: 1, f: 9, sure: high}
+      - {t: 265.06, s: 2, f: 8, sure: high}
+      - {t: 265.06, s: 3, f: 9, sure: high}
+      - {t: 265.16, s: 1, f: 9, sure: high}
+      - {t: 265.16, s: 2, f: 8, sure: high}
+      - {t: 265.16, s: 3, f: 9, sure: high}
+      - {t: 266.07, s: 2, f: 8, sure: high}
+      - {t: 266.07, s: 3, f: 9, sure: high}
+      - {t: 267.39, s: 2, f: 6, sure: high}
+      - {t: 267.39, s: 3, f: 5, sure: high}
+      - {t: 267.39, s: 4, f: 7, sure: high}
+      - {t: 267.49, s: 2, f: 6, sure: high}
+      - {t: 267.49, s: 3, f: 5, sure: high}
+      - {t: 267.49, s: 4, f: 7, sure: high}
+      - {t: 267.59, s: 2, f: 6, sure: high}
+      - {t: 267.59, s: 3, f: 5, sure: high}
+      - {t: 267.59, s: 4, f: 7, sure: high}
+      - {t: 267.59, s: 5, f: 8, sure: high}
+      - {t: 268.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 268.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 268.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 268.2, s: 2, f: 6, sure: high}
+      - {t: 268.2, s: 3, f: 5, sure: high}
+      - {t: 268.2, s: 4, f: 7, sure: high}
+      - {t: 268.4, s: 3, f: 5, sure: high}
+      - {t: 268.4, s: 4, f: 7, sure: high}
+      - {t: 268.4, s: 5, f: 8, sure: high}
+      - {t: 268.61, s: 2, f: 6, sure: high}
+      - {t: 268.61, s: 3, f: 5, sure: high}
+      - {t: 268.61, s: 4, f: 7, sure: high}
+      - {t: 268.81, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 268.81, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 268.81, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 269.01, s: 2, f: 6, sure: high}
+      - {t: 269.01, s: 3, f: 5, sure: high}
+      - {t: 269.01, s: 4, f: 7, sure: high}
+      - {t: 269.21, s: 3, f: 5, sure: high}
+      - {t: 269.21, s: 4, f: 7, sure: high}
+      - {t: 269.21, s: 5, f: 8, sure: high}
+      - {t: 269.31, s: 2, f: 6, sure: high}
+      - {t: 269.31, s: 3, f: 5, sure: high}
+      - {t: 269.31, s: 4, f: 7, sure: high}
+      - {t: 269.42, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 269.42, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 269.42, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 269.62, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 269.62, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 269.62, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 269.82, s: 2, f: 6, sure: high}
+      - {t: 269.82, s: 3, f: 5, sure: high}
+      - {t: 269.82, s: 4, f: 7, sure: high}
+      - {t: 270.02, s: 3, f: 5, sure: high}
+      - {t: 270.02, s: 4, f: 7, sure: high}
+      - {t: 270.02, s: 5, f: 8, sure: high}
+      - {t: 270.23, s: 2, f: 6, sure: high}
+      - {t: 270.23, s: 3, f: 5, sure: high}
+      - {t: 270.23, s: 4, f: 7, sure: high}
+      - {t: 270.43, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 270.43, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 270.43, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 270.63, s: 2, f: 5, sure: high}
+      - {t: 270.63, s: 3, f: 5, sure: high}
+      - {t: 270.63, s: 4, f: 5, sure: high}
+      - {t: 270.84, s: 3, f: 5, sure: high}
+      - {t: 270.84, s: 4, f: 5, sure: high}
+      - {t: 270.84, s: 5, f: 7, sure: high}
+      - {t: 271.04, s: 2, f: 5, sure: high}
+      - {t: 271.04, s: 3, f: 5, sure: high}
+      - {t: 271.04, s: 4, f: 5, sure: high}
+      - {t: 271.24, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 271.24, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 271.24, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 271.44, s: 2, f: 5, sure: high}
+      - {t: 271.44, s: 3, f: 5, sure: high}
+      - {t: 271.44, s: 4, f: 5, sure: high}
+      - {t: 271.65, s: 3, f: 5, sure: high}
+      - {t: 271.65, s: 4, f: 5, sure: high}
+      - {t: 271.65, s: 5, f: 7, sure: high}
+      - {t: 271.85, s: 2, f: 5, sure: high}
+      - {t: 271.85, s: 3, f: 5, sure: high}
+      - {t: 271.85, s: 4, f: 5, sure: high}
+      - {t: 272.05, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 272.05, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 272.05, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 272.25, s: 2, f: 5, sure: high}
+      - {t: 272.25, s: 3, f: 5, sure: high}
+      - {t: 272.25, s: 4, f: 5, sure: high}
+      - {t: 272.46, s: 3, f: 7, sure: high}
+      - {t: 272.66, s: 3, f: 9, sure: high, tech: "/"}
+      - {t: 272.86, s: 2, f: 8, sure: high}
+      - {t: 273.06, s: 3, f: 9, sure: high}
+      - {t: 273.27, s: 2, f: 8, sure: high}
+      - {t: 273.47, s: 3, f: 9, sure: high}
+      - {t: 273.67, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 273.67, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 273.67, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 273.88, s: 2, f: 3, sure: high}
+      - {t: 273.88, s: 3, f: 3, sure: high}
+      - {t: 273.88, s: 4, f: 3, sure: high}
+      - {t: 274.28, s: 2, f: 3, sure: high}
+      - {t: 274.28, s: 3, f: 3, sure: high}
+      - {t: 274.28, s: 4, f: 3, sure: high}
+      - {t: 274.48, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 274.48, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 274.48, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 274.69, s: 2, f: 6, sure: high}
+      - {t: 274.89, s: 1, f: 6, sure: high}
+      - {t: 276.11, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 276.11, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 276.11, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 276.31, s: 2, f: 3, sure: high}
+      - {t: 276.31, s: 3, f: 3, sure: high}
+      - {t: 276.31, s: 4, f: 3, sure: high}
+      - {t: 276.51, s: 3, f: 3, sure: high}
+      - {t: 276.51, s: 4, f: 3, sure: high}
+      - {t: 276.51, s: 5, f: 5, sure: high}
+      - {t: 276.51, s: 6, f: 6, sure: high}
+      - {t: 276.71, s: 2, f: 3, sure: high}
+      - {t: 276.71, s: 3, f: 3, sure: high}
+      - {t: 276.71, s: 4, f: 3, sure: high}
+      - {t: 276.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 276.92, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 277.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 277.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 277.32, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 277.52, s: 4, f: 5, sure: high}
+      - {t: 277.63, s: 4, f: 7, sure: high, tech: "/"}
+      - {t: 277.73, s: 3, f: 7, sure: high}
+      - {t: 277.93, s: 4, f: 7, sure: high}
+      - {t: 278.13, s: 3, f: 10, sure: high}
+      - {t: 278.34, s: 4, f: 7, sure: high}
+      - {t: 278.54, s: 3, f: 10, sure: high}
+      - {t: 278.74, s: 3, f: 7, sure: high}
+      - {t: 279.01, s: 3, f: 7, sure: high}
+      - {t: 279.15, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 279.15, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 279.15, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 279.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 279.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 279.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 279.55, s: 2, f: 3, sure: high}
+      - {t: 279.55, s: 3, f: 3, sure: high}
+      - {t: 279.55, s: 4, f: 3, sure: high}
+      - {t: 279.75, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 279.75, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 279.75, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 279.96, s: 2, f: 6, sure: high}
+      - {t: 279.96, s: 3, f: 3, sure: high}
+      - {t: 279.96, s: 4, f: 3, sure: high}
+      - {t: 280.16, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 280.16, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 280.16, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 280.36, s: 2, f: 3, sure: high}
+      - {t: 280.36, s: 3, f: 3, sure: high}
+      - {t: 280.36, s: 4, f: 3, sure: high}
+      - {t: 280.56, s: 2, f: 3, sure: high}
+      - {t: 280.56, s: 3, f: 3, sure: high}
+      - {t: 280.56, s: 4, f: 3, sure: high}
+      - {t: 280.77, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 280.77, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 280.77, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 280.97, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 280.97, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 280.97, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 281.17, s: 2, f: 5, sure: high}
+      - {t: 281.17, s: 3, f: 5, sure: high}
+      - {t: 281.17, s: 4, f: 5, sure: high}
+      - {t: 281.38, s: 3, f: 5, sure: high}
+      - {t: 281.38, s: 4, f: 5, sure: high}
+      - {t: 281.38, s: 5, f: 7, sure: high}
+      - {t: 281.78, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 281.78, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 281.78, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 281.98, s: 2, f: 5, sure: high}
+      - {t: 281.98, s: 3, f: 5, sure: high}
+      - {t: 281.98, s: 4, f: 5, sure: high}
+      - {t: 282.19, s: 3, f: 5, sure: high}
+      - {t: 282.19, s: 4, f: 5, sure: high}
+      - {t: 282.19, s: 5, f: 7, sure: high}
+      - {t: 282.19, s: 6, f: 8, sure: high}
+      - {t: 282.39, s: 2, f: 5, sure: high}
+      - {t: 282.39, s: 3, f: 5, sure: high}
+      - {t: 282.39, s: 4, f: 5, sure: high}
+      - {t: 282.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 282.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 282.59, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 282.79, s: 2, f: 3, sure: high}
+      - {t: 282.79, s: 3, f: 3, sure: high}
+      - {t: 282.79, s: 4, f: 3, sure: high}
+      - {t: 283.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 283.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 283.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 283.2, s: 2, f: 6, sure: high}
+      - {t: 283.2, s: 3, f: 3, sure: high}
+      - {t: 283.2, s: 4, f: 3, sure: high}
+      - {t: 283.4, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 283.4, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 283.4, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 283.61, s: 2, f: 3, sure: high}
+      - {t: 283.61, s: 3, f: 3, sure: high}
+      - {t: 283.61, s: 4, f: 3, sure: high}
+      - {t: 283.81, s: 2, f: 3, sure: high}
+      - {t: 283.81, s: 3, f: 3, sure: high}
+      - {t: 283.81, s: 4, f: 3, sure: high}
+      - {t: 283.91, s: 2, f: 5, sure: high, tech: "/"}
+      - {t: 283.91, s: 3, f: 5, sure: high, tech: "/"}
+      - {t: 283.91, s: 4, f: 5, sure: high, tech: "/"}
+      - {t: 284.08, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 284.08, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 284.08, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 284.21, s: 2, f: 5, sure: high}
+      - {t: 284.21, s: 3, f: 5, sure: high}
+      - {t: 284.21, s: 4, f: 5, sure: high}
+      - {t: 284.42, s: 2, f: 5, sure: high}
+      - {t: 284.42, s: 3, f: 5, sure: high}
+      - {t: 284.42, s: 4, f: 5, sure: high}
+      - {t: 284.62, s: 3, f: 5, sure: high}
+      - {t: 284.62, s: 4, f: 5, sure: high}
+      - {t: 284.62, s: 5, f: 7, sure: high}
+      - {t: 284.62, s: 6, f: 8, sure: high}
+      - {t: 284.82, s: 2, f: 5, sure: high}
+      - {t: 284.82, s: 3, f: 5, sure: high}
+      - {t: 284.82, s: 4, f: 5, sure: high}
+      - {t: 285.02, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 285.02, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 285.02, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 285.23, s: 2, f: 5, sure: high}
+      - {t: 285.23, s: 3, f: 5, sure: high}
+      - {t: 285.23, s: 4, f: 5, sure: high}
+      - {t: 285.43, s: 3, f: 5, sure: high}
+      - {t: 285.43, s: 4, f: 5, sure: high}
+      - {t: 285.43, s: 5, f: 7, sure: high}
+      - {t: 285.43, s: 6, f: 8, sure: high}
+      - {t: 285.63, s: 2, f: 5, sure: high}
+      - {t: 285.63, s: 3, f: 5, sure: high}
+      - {t: 285.63, s: 4, f: 5, sure: high}
+      - {t: 285.83, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 285.83, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 285.83, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 286.04, s: 2, f: 5, sure: high}
+      - {t: 286.04, s: 3, f: 5, sure: high}
+      - {t: 286.04, s: 4, f: 5, sure: high}
+      - {t: 286.24, s: 3, f: 5, sure: high}
+      - {t: 286.24, s: 4, f: 5, sure: high}
+      - {t: 286.24, s: 5, f: 7, sure: high}
+      - {t: 286.24, s: 6, f: 8, sure: high}
+      - {t: 286.44, s: 2, f: 5, sure: high}
+      - {t: 286.44, s: 3, f: 5, sure: high}
+      - {t: 286.44, s: 4, f: 5, sure: high}
+      - {t: 286.65, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 286.65, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 286.65, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 286.85, s: 2, f: 0, sure: high}
+      - {t: 286.85, s: 3, f: 0, sure: high}
+      - {t: 286.85, s: 4, f: 0, sure: high}
+  - name: Riff 5
+    bars: 178 to 185
+    position: Frets 0 to 10
+    how: "Play the riff again and move to fret 12 at the end."
+    notes:
+      - {t: 287.05, s: 3, f: 7, sure: high}
+      - {t: 287.05, s: 4, f: 7, sure: high}
+      - {t: 287.05, s: 5, f: 5, sure: high}
+      - {t: 287.25, s: 2, f: 6, sure: high}
+      - {t: 287.25, s: 3, f: 7, sure: high}
+      - {t: 287.25, s: 4, f: 7, sure: high}
+      - {t: 287.46, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 287.46, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 287.46, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 287.66, s: 3, f: 7, sure: high}
+      - {t: 287.66, s: 4, f: 7, sure: high}
+      - {t: 287.66, s: 5, f: 5, sure: high}
+      - {t: 287.86, s: 2, f: 6, sure: high}
+      - {t: 287.86, s: 3, f: 7, sure: high}
+      - {t: 287.86, s: 4, f: 7, sure: high}
+      - {t: 288.06, s: 2, f: 5, sure: high}
+      - {t: 288.06, s: 3, f: 5, sure: high}
+      - {t: 288.06, s: 4, f: 5, sure: high}
+      - {t: 288.47, s: 2, f: 3, sure: high}
+      - {t: 288.47, s: 3, f: 3, sure: high}
+      - {t: 288.47, s: 4, f: 3, sure: high}
+      - {t: 289.08, s: 2, f: 3, sure: high}
+      - {t: 289.08, s: 3, f: 3, sure: high}
+      - {t: 289.08, s: 4, f: 3, sure: high}
+      - {t: 289.28, s: 2, f: 3, sure: high}
+      - {t: 289.28, s: 3, f: 3, sure: high}
+      - {t: 289.28, s: 4, f: 3, sure: high}
+      - {t: 289.48, s: 4, f: 3, sure: high}
+      - {t: 289.48, s: 5, f: 5, sure: high}
+      - {t: 289.69, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 289.89, s: 2, f: 6, sure: high}
+      - {t: 289.89, s: 3, f: 5, sure: high}
+      - {t: 289.89, s: 4, f: 7, sure: high}
+      - {t: 290.09, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 290.29, s: 2, f: 6, sure: high}
+      - {t: 290.29, s: 3, f: 5, sure: high}
+      - {t: 290.29, s: 4, f: 7, sure: high}
+      - {t: 290.5, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 290.5, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 290.7, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 290.7, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 290.7, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 290.9, s: 2, f: 5, sure: high}
+      - {t: 290.9, s: 3, f: 5, sure: high}
+      - {t: 290.9, s: 4, f: 5, sure: high}
+      - {t: 291.31, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 291.31, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 291.51, s: 3, f: 3, sure: high}
+      - {t: 291.51, s: 4, f: 3, sure: high}
+      - {t: 291.92, s: 2, f: 10, sure: high}
+      - {t: 291.92, s: 3, f: 10, sure: high}
+      - {t: 291.92, s: 4, f: 10, sure: high}
+      - {t: 292.12, s: 3, f: 0, sure: high}
+      - {t: 292.32, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 292.32, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 292.59, s: 2, f: 8, sure: high}
+      - {t: 292.59, s: 3, f: 9, sure: high}
+      - {t: 292.59, s: 4, f: 10, sure: high}
+      - {t: 293.13, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 293.13, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 293.13, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 293.33, s: 3, f: 0, sure: high}
+      - {t: 293.33, s: 4, f: 0, sure: high}
+      - {t: 293.54, s: 3, f: 7, sure: high}
+      - {t: 293.54, s: 4, f: 7, sure: high}
+      - {t: 293.54, s: 5, f: 5, sure: high}
+      - {t: 293.74, s: 2, f: 6, sure: high}
+      - {t: 293.74, s: 3, f: 7, sure: high}
+      - {t: 293.74, s: 4, f: 7, sure: high}
+      - {t: 293.94, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 293.94, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 293.94, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 294.15, s: 4, f: 7, sure: high}
+      - {t: 294.15, s: 5, f: 5, sure: high}
+      - {t: 294.35, s: 2, f: 6, sure: high}
+      - {t: 294.35, s: 3, f: 7, sure: high}
+      - {t: 294.35, s: 4, f: 7, sure: high}
+      - {t: 294.55, s: 2, f: 5, sure: high}
+      - {t: 294.55, s: 3, f: 5, sure: high}
+      - {t: 294.55, s: 4, f: 5, sure: high}
+      - {t: 294.75, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 294.75, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 294.75, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 294.96, s: 2, f: 3, sure: high}
+      - {t: 294.96, s: 3, f: 3, sure: high}
+      - {t: 294.96, s: 4, f: 3, sure: high}
+      - {t: 295.77, s: 2, f: 3, sure: high}
+      - {t: 295.77, s: 3, f: 3, sure: high}
+      - {t: 295.77, s: 4, f: 3, sure: high}
+      - {t: 295.97, s: 4, f: 3, sure: high}
+      - {t: 295.97, s: 5, f: 5, sure: high}
+      - {t: 296.17, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 296.38, s: 2, f: 6, sure: high}
+      - {t: 296.38, s: 3, f: 5, sure: high}
+      - {t: 296.38, s: 4, f: 7, sure: high}
+      - {t: 296.58, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 296.78, s: 2, f: 6, sure: high}
+      - {t: 296.78, s: 3, f: 5, sure: high}
+      - {t: 296.78, s: 4, f: 7, sure: high}
+      - {t: 296.98, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 296.98, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 297.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 297.19, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 297.19, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 297.19, s: 6, f: 0, tech: "x", sure: high}
+      - {t: 297.39, s: 2, f: 5, sure: high}
+      - {t: 297.39, s: 3, f: 5, sure: high}
+      - {t: 297.39, s: 4, f: 5, sure: high}
+      - {t: 297.79, s: 2, f: 5, sure: high}
+      - {t: 297.79, s: 3, f: 5, sure: high}
+      - {t: 297.79, s: 4, f: 5, sure: high}
+      - {t: 298.0, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 298.0, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 298.0, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 298.2, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 298.2, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 298.2, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 298.4, s: 5, f: 7, sure: high}
+      - {t: 298.61, s: 4, f: 5, sure: high}
+      - {t: 298.81, s: 4, f: 7, sure: high, tech: "h"}
+      - {t: 299.01, s: 3, f: 5, sure: high}
+      - {t: 299.42, s: 3, f: 5, sure: high}
+      - {t: 299.69, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 299.82, s: 3, f: 0, tech: "x", sure: high}
+  - name: Last solo, start
+    bars: 186 to 197
+    position: Frets 3 to 13
+    how: "The first bends are at fret 12 of the G string. In bars 188 and 189, use hammer-ons and pull-offs and move down one string at a time. In bars 192 and 193, repeat the four-note group at frets 8 to 10 with even time."
+    notes:
+      - {t: 300.13, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 300.9, s: 3, f: 12, sure: high, bend: 1, hold: 0.2}
+      - {t: 301.24, s: 3, f: 10, sure: high}
+      - {t: 301.44, s: 3, f: 12, sure: high}
+      - {t: 301.65, s: 3, f: 10, sure: high}
+      - {t: 301.92, s: 4, f: 12, sure: high, vib: true}
+      - {t: 302.25, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 302.46, s: 3, f: 10, sure: high}
+      - {t: 302.73, s: 3, f: 10, sure: high}
+      - {t: 303.06, s: 3, f: 12, sure: high, bend: 2, hold: 0.4}
+      - {t: 303.67, s: 3, f: 12, sure: high}
+      - {t: 303.88, s: 3, f: 9, sure: high}
+      - {t: 303.98, s: 3, f: 12, sure: high, tech: "h"}
+      - {t: 304.08, s: 3, f: 9, sure: high, tech: "p"}
+      - {t: 304.28, s: 3, f: 7, sure: high}
+      - {t: 304.38, s: 3, f: 9, sure: high}
+      - {t: 304.48, s: 3, f: 7, sure: high}
+      - {t: 304.69, s: 3, f: 5, sure: high, tech: "p"}
+      - {t: 304.79, s: 3, f: 7, sure: high, tech: "h"}
+      - {t: 304.89, s: 3, f: 5, sure: high, tech: "p"}
+      - {t: 305.09, s: 4, f: 5, sure: high}
+      - {t: 305.19, s: 4, f: 7, sure: high}
+      - {t: 305.29, s: 4, f: 5, sure: high}
+      - {t: 305.5, s: 5, f: 5, sure: high}
+      - {t: 305.6, s: 5, f: 7, sure: high}
+      - {t: 305.7, s: 5, f: 5, sure: high}
+      - {t: 305.9, s: 5, f: 3, sure: high}
+      - {t: 306.11, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 306.31, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 306.51, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 306.71, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 306.92, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 307.12, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 307.22, s: 2, f: 8, sure: high}
+      - {t: 307.32, s: 2, f: 10, sure: high, tech: "h"}
+      - {t: 307.42, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 307.52, s: 3, f: 10, sure: high}
+      - {t: 307.63, s: 2, f: 8, sure: high}
+      - {t: 307.73, s: 3, f: 10, sure: high}
+      - {t: 307.93, s: 3, f: 7, sure: high, vib: true}
+      - {t: 308.33, s: 2, f: 8, sure: high}
+      - {t: 308.47, s: 2, f: 6, sure: high, tech: "p"}
+      - {t: 308.74, s: 3, f: 7, sure: high}
+      - {t: 308.94, s: 2, f: 6, sure: high}
+      - {t: 309.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 309.55, s: 3, f: 7, sure: high}
+      - {t: 309.65, s: 3, f: 9, sure: high, tech: "/"}
+      - {t: 309.75, s: 2, f: 8, sure: high}
+      - {t: 309.85, s: 2, f: 10, sure: high}
+      - {t: 309.96, s: 2, f: 8, sure: high}
+      - {t: 310.06, s: 3, f: 9, sure: high}
+      - {t: 310.16, s: 1, f: 8, sure: high}
+      - {t: 310.26, s: 2, f: 10, sure: high}
+      - {t: 310.36, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 310.46, s: 3, f: 9, sure: high}
+      - {t: 310.56, s: 1, f: 8, sure: high}
+      - {t: 310.67, s: 2, f: 10, sure: high}
+      - {t: 310.77, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 310.87, s: 3, f: 9, sure: high}
+      - {t: 310.97, s: 1, f: 8, sure: high}
+      - {t: 311.07, s: 2, f: 10, sure: high}
+      - {t: 311.17, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 311.27, s: 3, f: 9, sure: high}
+      - {t: 311.38, s: 1, f: 8, sure: high}
+      - {t: 311.48, s: 2, f: 10, sure: high}
+      - {t: 311.58, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 311.68, s: 3, f: 9, sure: high}
+      - {t: 311.78, s: 1, f: 8, sure: high}
+      - {t: 311.85, s: 2, f: 10, sure: high}
+      - {t: 311.98, s: 2, f: 8, sure: high, tech: "p"}
+      - {t: 312.19, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 312.39, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 312.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 312.79, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 313.0, s: 3, f: 12, sure: high, bend: 2, hold: 9}
+      - {t: 313.2, s: 2, f: 10, sure: high}
+      - {t: 313.3, s: 1, f: 10, sure: high}
+      - {t: 313.4, s: 2, f: 13, sure: high}
+      - {t: 313.5, s: 2, f: 10, sure: high, tech: "p"}
+      - {t: 313.6, s: 3, f: 12, sure: high}
+      - {t: 313.71, s: 2, f: 10, sure: high}
+      - {t: 313.81, s: 3, f: 12, sure: high}
+      - {t: 313.91, s: 3, f: 10, sure: high, tech: "p"}
+      - {t: 314.01, s: 4, f: 12, sure: high}
+      - {t: 314.11, s: 3, f: 10, sure: high}
+      - {t: 314.21, s: 4, f: 10, sure: high}
+      - {t: 314.31, s: 4, f: 12, sure: high, tech: "h"}
+      - {t: 314.42, s: 3, f: 10, sure: high}
+      - {t: 314.52, s: 2, f: 10, sure: high}
+      - {t: 314.62, s: 3, f: 12, sure: high, vib: true}
+      - {t: 315.02, s: 3, f: 10, sure: high}
+      - {t: 315.23, s: 3, f: 12, sure: high}
+      - {t: 315.43, s: 3, f: 10, sure: high}
+      - {t: 315.63, s: 3, f: 0, sure: high}
+      - {t: 315.83, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 316.04, s: 4, f: 10, sure: high}
+      - {t: 316.1, s: 3, f: 9, sure: high}
+      - {t: 316.14, s: 2, f: 8, sure: high}
+      - {t: 316.24, s: 2, f: 10, sure: high, vib: true}
+      - {t: 316.85, s: 4, f: 10, sure: high}
+      - {t: 316.92, s: 3, f: 9, sure: high}
+      - {t: 316.95, s: 2, f: 8, sure: high}
+      - {t: 317.05, s: 2, f: 11, sure: high, vib: true}
+      - {t: 317.46, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 317.46, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 317.66, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 317.86, s: 2, f: 11, sure: high, bend: 2, hold: 9}
+      - {t: 318.27, s: 1, f: 12, sure: high}
+      - {t: 318.47, s: 2, f: 11, sure: high, bend: 2, hold: 0.2}
+      - {t: 318.88, s: 1, f: 10, sure: high}
+      - {t: 319.08, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 319.28, s: 2, f: 0, tech: "x", sure: high}
+  - name: Last solo, fast arpeggios
+    bars: 198 to 205
+    position: Frets 10 to 15
+    how: "This is the famous run. Each beat has four notes: pick the high note, pull off, then play the B string and the thin string. Play D minor at frets 10 to 13, B flat with fret 11, then C at frets 12 to 15. Start at 90 BPM and add 5 BPM when all notes are clear."
+    notes:
+      - {t: 319.48, s: 1, f: 13, sure: high}
+      - {t: 319.58, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 319.69, s: 2, f: 10, sure: high}
+      - {t: 319.79, s: 1, f: 10, sure: high}
+      - {t: 319.89, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 319.99, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 320.09, s: 2, f: 10, sure: high}
+      - {t: 320.19, s: 1, f: 10, sure: high}
+      - {t: 320.29, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 320.4, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 320.5, s: 2, f: 10, sure: high}
+      - {t: 320.6, s: 1, f: 10, sure: high}
+      - {t: 320.7, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 320.8, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 320.9, s: 2, f: 10, sure: high}
+      - {t: 321.0, s: 1, f: 10, sure: high}
+      - {t: 321.1, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 321.21, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 321.31, s: 2, f: 11, sure: high}
+      - {t: 321.41, s: 1, f: 10, sure: high}
+      - {t: 321.51, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 321.61, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 321.71, s: 2, f: 11, sure: high}
+      - {t: 321.81, s: 1, f: 10, sure: high}
+      - {t: 321.92, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 322.02, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 322.12, s: 2, f: 11, sure: high}
+      - {t: 322.22, s: 1, f: 10, sure: high}
+      - {t: 322.32, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 322.42, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 322.52, s: 2, f: 13, sure: high}
+      - {t: 322.63, s: 1, f: 12, sure: high}
+      - {t: 322.73, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 322.83, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 322.93, s: 2, f: 13, sure: high}
+      - {t: 323.03, s: 1, f: 12, sure: high}
+      - {t: 323.13, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 323.23, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 323.33, s: 2, f: 13, sure: high}
+      - {t: 323.44, s: 1, f: 12, sure: high}
+      - {t: 323.54, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 323.64, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 323.74, s: 2, f: 13, sure: high}
+      - {t: 323.84, s: 1, f: 12, sure: high}
+      - {t: 323.94, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 324.04, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 324.15, s: 2, f: 13, sure: high}
+      - {t: 324.25, s: 1, f: 12, sure: high}
+      - {t: 324.35, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 324.45, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 324.55, s: 2, f: 13, sure: high}
+      - {t: 324.65, s: 1, f: 12, sure: high}
+      - {t: 324.75, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 324.85, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 324.96, s: 2, f: 13, sure: high}
+      - {t: 325.06, s: 1, f: 12, sure: high}
+      - {t: 325.16, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 325.26, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 325.36, s: 2, f: 13, sure: high}
+      - {t: 325.46, s: 1, f: 12, sure: high}
+      - {t: 325.56, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 325.67, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 325.77, s: 2, f: 10, sure: high}
+      - {t: 325.87, s: 1, f: 10, sure: high}
+      - {t: 325.97, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 326.07, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 326.17, s: 2, f: 10, sure: high}
+      - {t: 326.27, s: 1, f: 10, sure: high}
+      - {t: 326.38, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 326.48, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 326.58, s: 2, f: 10, sure: high}
+      - {t: 326.68, s: 1, f: 10, sure: high}
+      - {t: 326.78, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 326.88, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 326.98, s: 2, f: 10, sure: high}
+      - {t: 327.08, s: 1, f: 10, sure: high}
+      - {t: 327.19, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 327.29, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 327.39, s: 2, f: 10, sure: high}
+      - {t: 327.49, s: 1, f: 10, sure: high}
+      - {t: 327.59, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 327.69, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 327.79, s: 2, f: 11, sure: high}
+      - {t: 327.9, s: 1, f: 10, sure: high}
+      - {t: 328.0, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 328.1, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 328.2, s: 2, f: 11, sure: high}
+      - {t: 328.3, s: 1, f: 10, sure: high}
+      - {t: 328.4, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 328.5, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 328.6, s: 2, f: 11, sure: high}
+      - {t: 328.71, s: 1, f: 10, sure: high}
+      - {t: 328.81, s: 1, f: 13, sure: high, tech: "h"}
+      - {t: 328.91, s: 1, f: 10, sure: high, tech: "p"}
+      - {t: 329.01, s: 2, f: 13, sure: high}
+      - {t: 329.11, s: 1, f: 12, sure: high}
+      - {t: 329.21, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 329.31, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 329.42, s: 2, f: 13, sure: high}
+      - {t: 329.52, s: 1, f: 12, sure: high}
+      - {t: 329.62, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 329.72, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 329.82, s: 2, f: 13, sure: high}
+      - {t: 329.92, s: 1, f: 12, sure: high}
+      - {t: 330.02, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 330.12, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 330.23, s: 2, f: 13, sure: high}
+      - {t: 330.33, s: 1, f: 12, sure: high}
+      - {t: 330.43, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 330.53, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 330.63, s: 2, f: 13, sure: high}
+      - {t: 330.73, s: 1, f: 12, sure: high}
+      - {t: 330.83, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 330.94, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 331.04, s: 2, f: 13, sure: high}
+      - {t: 331.14, s: 1, f: 12, sure: high}
+      - {t: 331.24, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 331.34, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 331.44, s: 2, f: 13, sure: high}
+      - {t: 331.54, s: 1, f: 12, sure: high}
+      - {t: 331.65, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 331.75, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 331.85, s: 2, f: 13, sure: high}
+      - {t: 331.95, s: 1, f: 12, sure: high}
+      - {t: 332.05, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 332.15, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 332.25, s: 2, f: 12, sure: high}
+  - name: Last solo, end
+    bars: 206 to 209
+    position: Frets 9 to 15
+    how: "Bend fret 15 of the thin string a whole step. Then come down with hammer-ons and pull-offs across the strings."
+    notes:
+      - {t: 332.52, s: 1, f: 15, sure: high, bend: 2, hold: 9}
+      - {t: 333.33, s: 1, f: 15, sure: high, bend: 2, hold: 0.15}
+      - {t: 333.67, s: 1, f: 13, sure: high}
+      - {t: 333.87, s: 1, f: 15, sure: high}
+      - {t: 334.08, s: 1, f: 13, sure: high}
+      - {t: 334.35, s: 2, f: 15, sure: high, vib: true}
+      - {t: 335.09, s: 1, f: 13, sure: high}
+      - {t: 335.29, s: 2, f: 13, sure: high}
+      - {t: 335.5, s: 1, f: 15, sure: high, bend: 2, hold: 0.35}
+      - {t: 335.97, s: 1, f: 15, sure: high, bend: 1, hold: 0.15}
+      - {t: 336.31, s: 1, f: 12, sure: high}
+      - {t: 336.41, s: 1, f: 15, sure: high, tech: "h"}
+      - {t: 336.51, s: 1, f: 12, sure: high, tech: "p"}
+      - {t: 336.71, s: 2, f: 13, sure: high}
+      - {t: 336.81, s: 2, f: 15, sure: high, tech: "h"}
+      - {t: 336.92, s: 2, f: 13, sure: high, tech: "p"}
+      - {t: 337.12, s: 2, f: 10, sure: high, tech: "p"}
+      - {t: 337.22, s: 2, f: 13, sure: high, tech: "h"}
+      - {t: 337.32, s: 2, f: 10, sure: high, tech: "p"}
+      - {t: 337.52, s: 3, f: 9, sure: high}
+      - {t: 337.62, s: 3, f: 12, sure: high, tech: "h"}
+      - {t: 337.73, s: 3, f: 9, sure: high, tech: "p"}
+      - {t: 337.93, s: 4, f: 10, sure: high}
+      - {t: 338.33, s: 3, f: 0, sure: high}
+      - {t: 338.33, s: 4, f: 0, sure: high, tech: "\\"}
+      - {t: 338.54, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 338.54, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 338.54, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 338.74, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 338.74, s: 4, f: 0, tech: "x", sure: high}
+  - name: Ending riff
+    bars: 210 to 213
+    position: Frets 0 to 10
+    how: "Play the riff one more time while the song fades."
+    notes:
+      - {t: 338.94, s: 3, f: 7, sure: high}
+      - {t: 338.94, s: 4, f: 7, sure: high}
+      - {t: 338.94, s: 5, f: 5, sure: high}
+      - {t: 339.15, s: 2, f: 6, sure: high}
+      - {t: 339.15, s: 3, f: 7, sure: high}
+      - {t: 339.15, s: 4, f: 7, sure: high}
+      - {t: 339.35, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 339.35, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 339.35, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 339.55, s: 4, f: 7, sure: high}
+      - {t: 339.55, s: 5, f: 5, sure: high}
+      - {t: 339.75, s: 2, f: 6, sure: high}
+      - {t: 339.75, s: 3, f: 7, sure: high}
+      - {t: 339.75, s: 4, f: 7, sure: high}
+      - {t: 339.96, s: 2, f: 5, sure: high}
+      - {t: 339.96, s: 3, f: 5, sure: high}
+      - {t: 339.96, s: 4, f: 5, sure: high}
+      - {t: 340.36, s: 2, f: 3, sure: high}
+      - {t: 340.36, s: 3, f: 3, sure: high}
+      - {t: 340.36, s: 4, f: 3, sure: high}
+      - {t: 341.17, s: 2, f: 3, sure: high}
+      - {t: 341.17, s: 3, f: 3, sure: high}
+      - {t: 341.17, s: 4, f: 3, sure: high}
+      - {t: 341.37, s: 4, f: 3, sure: high}
+      - {t: 341.37, s: 5, f: 5, sure: high}
+      - {t: 341.48, s: 2, f: 3, sure: high}
+      - {t: 341.48, s: 3, f: 3, sure: high}
+      - {t: 341.58, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 341.58, s: 5, f: 5, sure: high}
+      - {t: 341.78, s: 2, f: 6, sure: high}
+      - {t: 341.78, s: 3, f: 5, sure: high}
+      - {t: 341.78, s: 4, f: 7, sure: high}
+      - {t: 341.98, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 342.19, s: 2, f: 6, sure: high}
+      - {t: 342.19, s: 3, f: 5, sure: high}
+      - {t: 342.19, s: 4, f: 7, sure: high}
+      - {t: 342.39, s: 2, f: 5, sure: high, tech: "p"}
+      - {t: 342.39, s: 4, f: 5, sure: high, tech: "p"}
+      - {t: 342.59, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 342.59, s: 4, f: 0, tech: "x", sure: high}
+      - {t: 342.59, s: 5, f: 0, tech: "x", sure: high}
+      - {t: 342.79, s: 2, f: 5, sure: high}
+      - {t: 342.79, s: 3, f: 5, sure: high}
+      - {t: 342.79, s: 4, f: 5, sure: high}
+      - {t: 343.2, s: 2, f: 0, tech: "x", sure: high}
+      - {t: 343.2, s: 3, f: 0, tech: "x", sure: high}
+      - {t: 343.4, s: 3, f: 3, sure: high}
+      - {t: 343.4, s: 4, f: 3, sure: high}
+      - {t: 343.81, s: 2, f: 10, sure: high}
+      - {t: 343.81, s: 3, f: 10, sure: high}
+      - {t: 343.81, s: 4, f: 10, sure: high}
+      - {t: 344.01, s: 2, f: 8, sure: high}
 
 pickup_short: Bridge and middle
 tone_knob: "8 to 10"
