@@ -13,9 +13,30 @@ def note_to_midi(name: str) -> int:
     return NAMES.index(pitch) + 12 * (int(name[len(pitch):]) + 1)
 
 
+def expand(entry: dict) -> list[dict]:
+    """Turn a strummed chord into notes with the same time. Other notes stay as they are.
+
+    `shape` gives one fret for each string, from string 6 to string 1. An `x` is a string that does not sound.
+    An up stroke (`stroke: U`) sounds only strings 4 to 1.
+    """
+    if "shape" not in entry:
+        return [entry]
+    shape = str(entry["shape"])
+    if len(shape) != 6:
+        raise ValueError(f"{entry['t']} s: the shape {shape} must have 6 characters")
+    low = 4 if entry.get("stroke") == "U" else 6
+    frets = [(6 - i, int(f)) for i, f in enumerate(shape) if f != "x" and 6 - i <= low]
+    notes = [{"t": entry["t"], "s": s, "f": f, "sure": entry["sure"]} for s, f in reversed(frets)]
+    # The first note of the chord holds the labels.
+    notes[0] |= {k: entry[k] for k in ("chord", "stroke") if k in entry}
+    return notes
+
+
 def load(path: Path) -> dict:
     """Load song.yaml and add the MIDI pitch, the length and the beat of each note."""
     song = yaml.safe_load(path.read_text())
+    for section in song["sections"]:
+        section["notes"] = [note for entry in section["notes"] for note in expand(entry)]
     strings = [note_to_midi(n) for n in song["tuning"]]
     beat = 60 / song["bpm"]
     notes = [n for section in song["sections"] for n in section["notes"]]

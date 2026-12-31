@@ -1,17 +1,387 @@
-# A song to learn. It has no tab yet, so its page shows the tutorial and the tone.
 title: Give Me Love
 artist: Ed Sheeran
-version: Studio version
-key: Bb minor (A minor shapes, capo 1)
-bpm: 117
-level: Your request
+version: Full rhythm guitar part, as played by GuitarZero2Hero Express
+url: https://www.youtube.com/watch?v=N1qIBBeOlLE
 added: 2026-12-31
-tuning_name: Standard (E A D G B E)
+level: Your request
+# The capo is on fret 1, so each string sounds one semitone higher. Fret 0 is the capo.
+tuning: [F4, C4, "G#3", "D#3", "A#2", F2]
+tuning_name: Standard, capo 1
+key: Bb minor (A minor shapes, capo 1)
+# The song counts 6 in a bar. One beat here is 3 counts.
+bpm: 116.68
+bar_one: 51.455
+beats_per_bar: 2
+chords:
+  - "Verse, 8 bars: Am (2), F (2), C (4, with Cma9/B at the end)"
+  - "Prechorus, 20 bars: Dm (4), F (4), C (4), G/B (4), Dm (2), F (2)"
+  - "Chorus, 16 bars: C, Dm, F, F three times, then Am, G, F, F"
+  - "Outro: Am (2), F (2), C (4), then Am, F and C with one strum each"
 tutorial:
   title: "Give Me Love, Guitar Lesson (Standard Tuning)"
   by: Let'sPlayGuitar!
   url: https://www.youtube.com/watch?v=6gqRuuvx33E
   why: "It is a full lesson of 23 minutes in standard tuning."
+
+# One pass of each part. The verse to the post-chorus use the times of the video (0:51 to 2:01).
+# The bridge and the outro come from later in the video. They stand here directly after the post-chorus, and `video` gives their real time.
+# The video shows the chord shape and the direction of each stroke. The strings of each stroke are the usual ones: all for a down stroke, 4 to 1 for an up stroke.
+sections:
+  - name: Verse
+    bars: 1 to 8
+    position: Open chords and F barre
+    how: "Strum down on beat 1, then up, down, up from beat 2. Count each bar as 1 2 3, 4 5 6 and strum on 1, 4, 5 and 6. Play 2 bars of Am, 2 bars of F and 4 bars of C. In the last bar, lift the ring finger and put the middle finger on fret 2 of the A string for Cma9/B. The hammer-on in the video at bar 6 is optional, and this tab does not show it."
+    notes:
+      - {t: 51.46, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 51.97, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 52.14, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 52.31, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 52.48, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 53.00, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 53.17, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 53.34, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 53.51, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 54.03, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 54.20, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 54.37, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 54.54, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 55.05, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 55.23, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 55.40, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 55.57, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 56.08, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 56.25, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 56.43, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 56.60, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 57.11, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 57.28, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 57.45, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 57.63, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 58.14, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 58.31, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 58.48, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 58.65, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 59.00, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 59.34, chord: "Cma9/B", shape: "x20010", stroke: D, sure: high}
+  - name: Verse ending
+    bars: 9 to 16
+    position: Open chords and F barre
+    how: "Play the same chords, but keep C in the last bar. Play three even down strokes in that bar to lead into the next part."
+    notes:
+      - {t: 59.68, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 60.20, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 60.37, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 60.54, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 60.71, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 61.23, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 61.40, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 61.57, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 61.74, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 62.25, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 62.43, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 62.60, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 62.77, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 63.28, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 63.45, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 63.62, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 63.80, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 64.31, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 64.48, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 64.65, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 64.82, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 65.34, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 65.51, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 65.68, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 65.85, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 66.37, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 66.54, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 66.71, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 66.88, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 67.22, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 67.57, chord: "C", shape: "x32010", stroke: D, sure: high}
+  - name: Prechorus
+    bars: 17 to 36
+    position: Open chords and F barre
+    how: "Play 4 bars of each chord: Dm, F, C and G/B. Then play 2 bars of Dm. Strum the last F one time and let it sound for 2 bars."
+    notes:
+      - {t: 67.91, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 68.42, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 68.60, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 68.77, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 68.94, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 69.45, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 69.62, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 69.80, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 69.97, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 70.48, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 70.65, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 70.82, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 71.00, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 71.51, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 71.68, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 71.85, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 72.02, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 72.54, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 72.71, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 72.88, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 73.05, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 73.57, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 73.74, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 73.91, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 74.08, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 74.60, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 74.77, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 74.94, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 75.11, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 75.62, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 75.79, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 75.97, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 76.14, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 76.65, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 76.82, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 76.99, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 77.17, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 77.68, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 77.85, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 78.02, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 78.19, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 78.71, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 78.88, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 79.05, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 79.22, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 79.74, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 79.91, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 80.08, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 80.25, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 80.77, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 80.94, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 81.11, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 81.28, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 81.79, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 81.97, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 82.14, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 82.31, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 82.82, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 82.99, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 83.17, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 83.34, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 83.85, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 84.02, chord: "G/B", shape: "x20033", stroke: D, sure: high}
+      - {t: 84.19, chord: "G/B", shape: "x20033", stroke: U, sure: high}
+      - {t: 84.37, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 84.88, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 85.05, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 85.22, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 85.39, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 85.91, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 86.08, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 86.25, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 86.42, chord: "F", shape: "133211", stroke: D, sure: high}
+  - name: Chorus
+    bars: 37 to 52
+    position: Open chords and F barre
+    how: "The chord changes on each bar now. Play C, Dm, F, F three times. Then play Am, G, F, F. Move the hand on the last up stroke, so that the new chord is ready on beat 1."
+    notes:
+      - {t: 88.48, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 88.99, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 89.16, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 89.34, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 89.51, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 90.02, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 90.19, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 90.36, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 90.54, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 91.05, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 91.22, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 91.39, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 91.56, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 92.08, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 92.25, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 92.42, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 92.59, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 93.11, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 93.28, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 93.45, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 93.62, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 94.14, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 94.31, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 94.48, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 94.65, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 95.16, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 95.34, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 95.51, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 95.68, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 96.19, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 96.36, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 96.54, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 96.71, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 97.22, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 97.39, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 97.56, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 97.73, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 98.25, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 98.42, chord: "Dm", shape: "xx0231", stroke: D, sure: high}
+      - {t: 98.59, chord: "Dm", shape: "xx0231", stroke: U, sure: high}
+      - {t: 98.76, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 99.28, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 99.45, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 99.62, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 99.79, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 100.31, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 100.48, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 100.65, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 100.82, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 101.33, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 101.51, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 101.68, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 101.85, chord: "G", shape: "320033", stroke: D, sure: high}
+      - {t: 102.36, chord: "G", shape: "320033", stroke: U, sure: high}
+      - {t: 102.53, chord: "G", shape: "320033", stroke: D, sure: high}
+      - {t: 102.71, chord: "G", shape: "320033", stroke: U, sure: high}
+      - {t: 102.88, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 103.39, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 103.56, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 103.73, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 103.91, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 104.42, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 104.59, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 104.76, chord: "F", shape: "133211", stroke: U, sure: high}
+  - name: Post-chorus bass line
+    bars: 53 to 68
+    position: Frets 1 to 5
+    how: "Play single notes with down strokes, three even notes in each bar. Use the ring finger for fret 5 of the low E string and the index finger for fret 1. Mute the thin strings with the free fingers."
+    notes:
+      - {t: 104.93, s: 6, f: 5, sure: high}
+      - {t: 105.28, s: 6, f: 5, sure: high}
+      - {t: 105.62, s: 6, f: 5, sure: high}
+      - {t: 105.96, s: 6, f: 1, sure: high}
+      - {t: 106.31, s: 6, f: 1, sure: high}
+      - {t: 106.65, s: 6, f: 1, sure: high}
+      - {t: 106.99, s: 5, f: 3, sure: high}
+      - {t: 107.33, s: 5, f: 3, sure: high}
+      - {t: 107.68, s: 5, f: 3, sure: high}
+      - {t: 108.02, s: 5, f: 3, sure: high}
+      - {t: 108.36, s: 5, f: 3, sure: high}
+      - {t: 108.70, s: 5, f: 3, sure: high}
+      - {t: 109.05, s: 6, f: 5, sure: high}
+      - {t: 109.39, s: 6, f: 5, sure: high}
+      - {t: 109.73, s: 6, f: 5, sure: high}
+      - {t: 110.08, s: 6, f: 1, sure: high}
+      - {t: 110.42, s: 6, f: 1, sure: high}
+      - {t: 110.76, s: 6, f: 1, sure: high}
+      - {t: 111.10, s: 5, f: 3, sure: high}
+      - {t: 111.45, s: 5, f: 3, sure: high}
+      - {t: 111.79, s: 5, f: 3, sure: high}
+      - {t: 112.13, s: 5, f: 3, sure: high}
+      - {t: 112.48, s: 5, f: 3, sure: high}
+      - {t: 112.82, s: 5, f: 3, sure: high}
+      - {t: 113.16, s: 6, f: 5, sure: high}
+      - {t: 113.50, s: 6, f: 5, sure: high}
+      - {t: 113.85, s: 6, f: 5, sure: high}
+      - {t: 114.19, s: 6, f: 1, sure: high}
+      - {t: 114.53, s: 6, f: 1, sure: high}
+      - {t: 114.88, s: 6, f: 1, sure: high}
+      - {t: 115.22, s: 5, f: 3, sure: high}
+      - {t: 115.56, s: 5, f: 3, sure: high}
+      - {t: 115.90, s: 5, f: 3, sure: high}
+      - {t: 116.25, s: 5, f: 3, sure: high}
+      - {t: 116.59, s: 5, f: 3, sure: high}
+      - {t: 116.93, s: 5, f: 3, sure: high}
+      - {t: 117.28, s: 6, f: 5, sure: high}
+      - {t: 117.62, s: 6, f: 5, sure: high}
+      - {t: 117.96, s: 6, f: 5, sure: high}
+      - {t: 118.30, s: 6, f: 1, sure: high}
+      - {t: 118.65, s: 6, f: 1, sure: high}
+      - {t: 118.99, s: 6, f: 1, sure: high}
+      - {t: 119.33, s: 5, f: 3, sure: high}
+      - {t: 119.67, s: 5, f: 3, sure: high}
+      - {t: 120.02, s: 5, f: 3, sure: high}
+      - {t: 120.36, s: 5, f: 3, sure: high}
+      - {t: 120.70, s: 5, f: 3, sure: high}
+      - {t: 121.05, s: 5, f: 3, sure: high}
+  - name: Bridge riff
+    bars: 69 to 76
+    position: Frets 3 to 5
+    how: "Play the riff on the low E string only. Use the ring finger for fret 5 and the index finger for fret 3. The stroke order is down, then down, up, down, up. The video repeats these 4 bars 12 times and grows louder."
+    video: 224.23
+    notes:
+      - {t: 121.39, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 121.73, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 121.90, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 122.07, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 122.25, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 122.42, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 122.76, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 122.93, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 123.10, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 123.27, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 123.45, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 123.79, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 123.96, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 124.13, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 124.30, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 124.47, s: 6, f: 3, stroke: D, sure: high}
+      - {t: 124.82, s: 6, f: 3, stroke: D, sure: high}
+      - {t: 125.16, s: 6, f: 3, stroke: D, sure: high}
+      - {t: 125.50, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 125.85, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 126.02, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 126.19, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 126.36, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 126.53, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 126.87, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 127.05, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 127.22, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 127.39, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 127.56, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 127.90, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 128.07, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 128.25, s: 6, f: 5, stroke: D, sure: high}
+      - {t: 128.42, s: 6, f: 5, stroke: U, sure: high}
+      - {t: 128.59, s: 6, f: 3, stroke: D, sure: high}
+      - {t: 128.93, s: 6, f: 3, stroke: D, sure: high}
+      - {t: 129.27, s: 6, f: 3, stroke: D, sure: high}
+  - name: Outro
+    bars: 77 to 90
+    position: Open chords and F barre
+    how: "Play the verse chords again and grow softer. At the end, strum Am, F and C one time each. Let each chord sound for 2 bars."
+    video: 273.60
+    notes:
+      - {t: 129.62, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 130.13, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 130.30, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 130.47, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 130.65, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 131.16, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 131.33, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 131.50, chord: "Am", shape: "x02210", stroke: U, sure: high}
+      - {t: 131.67, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 132.19, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 132.36, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 132.53, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 132.70, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 133.22, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 133.39, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 133.56, chord: "F", shape: "133211", stroke: U, sure: high}
+      - {t: 133.73, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 134.24, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 134.42, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 134.59, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 134.76, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 135.27, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 135.44, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 135.62, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 135.79, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 136.30, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 136.47, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 136.64, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 136.82, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 137.33, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 137.50, chord: "C", shape: "x32010", stroke: D, sure: high}
+      - {t: 137.67, chord: "C", shape: "x32010", stroke: U, sure: high}
+      - {t: 137.84, chord: "Am", shape: "x02210", stroke: D, sure: high}
+      - {t: 139.90, chord: "F", shape: "133211", stroke: D, sure: high}
+      - {t: 141.96, chord: "C", shape: "x32010", stroke: D, sure: high}
 
 pickup_short: Neck and middle
 tone_knob: "7"
